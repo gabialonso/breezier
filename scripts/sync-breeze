@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+shopt -s nullglob
+mkdir -p build
+tmp=$(mktemp -d build/sync.XXXXXX)
+target=$PWD/$tmp/breeze
+chameleon=$PWD/upstream
+version=$(rpm -q --qf '%{VERSION}' breeze-icon-theme)
+
+mkdir "$target"
+(
+    cd /usr/share/icons/breeze
+    cp -a --parents actions/{12,16,22,24,32} {status,devices}/{16,22,24,32} places/{16,22,24} \
+        emblems/{8,16,22,24} applets/{16,22,24} applets/48/*-symbolic.svg {apps,preferences}/{16,22,24}/*-symbolic.svg "$target"
+)
+
+cd "$target"
+find . -xtype l -printf '%P\0' | while IFS= read -rd '' link; do
+    cp -L --remove-destination "/usr/share/icons/breeze/$link" "$link"
+done
+
+# Chameleon keeps some of these names in other folders, where they would win
+for icon in "$chameleon"/{dark,light}/{*/symbolic/*,{actions,status}/{16,22,24,32}/*,*/{16,22,24,32}/*-symbolic}.svg; do
+    name=${icon##*/} folder=${icon%/*}
+    folder=${folder#"$chameleon"/*/}
+    if [[ -e $folder/$name ]]; then continue; fi
+    for file in {"${folder%/*}",*}/{"${folder#*/}",22,16}/"$name"; do
+        if [[ -e $file ]]; then
+            mkdir -p "$folder"
+            ln -s "../../$file" "$folder/$name"
+            break
+        fi
+    done
+done
+cd "$chameleon/.."
+
+if [[ -d upstream/breeze ]]; then mv upstream/breeze "$tmp/breeze.old"; fi
+mv "$target" upstream/breeze
+echo "$version" > upstream/breeze.version

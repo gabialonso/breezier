@@ -50,7 +50,7 @@ An AI draws the icon from the app's own logo, following [this guide](AGENTS.md):
 icons/new        app icons drawn for this project
 icons/restored   app icons recovered from earlier packs
 icons/symbolic   launcher categories, from Breeze
-upstream/        Breeze Chameleon, the base
+upstream/        Breeze Chameleon, the base, and Breeze's symbolic icons
 docs/            images of this page
 scripts/         checks, previews, packages and upstream sync
 install.sh       installer
@@ -59,7 +59,7 @@ install.sh       installer
 ## Credits
 
 - [Breeze Chameleon](https://github.com/L4ki/Breeze-Chameleon-Icons) by L4ki, the base of this theme. You can [support the author](https://www.paypal.com/paypalme/VesnaLazic).
-- [Breeze](https://invent.kde.org/frameworks/breeze-icons) by the KDE Visual Design Group, where the style comes from.
+- [Breeze](https://invent.kde.org/frameworks/breeze-icons) by the KDE Visual Design Group, where the style and the symbolic icons come from.
 - [Simple Icons](https://simpleicons.org), the main source of the logos used as templates for new icons.
 
 ## License

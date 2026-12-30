@@ -79,7 +79,7 @@ def rect(x, y, w, h, fill, radius=0, extra=""):
 
 def icon(name, x, y, size, theme=DARK):
     """Inlines an icon of the theme, with its own ids and the colors of the scheme."""
-    folders = "icons/*", "upstream/dark/apps/48", "upstream/dark/*/48", "upstream/dark/*/64", "upstream/dark/*/22"
+    folders = "icons/*", "upstream/dark/apps/48", "upstream/dark/*/48", "upstream/dark/*/64", "upstream/breeze/*/22"
     source = next(path for folder in folders for path in sorted(ROOT.glob(f"{folder}/{name}.svg")))
     svg = ElementTree.parse(source).getroot()
     icon.count += 1

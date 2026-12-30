@@ -3,7 +3,8 @@
 - `icons/new`: icons drawn for this project.
 - `icons/restored`: icons recovered or renamed from Breeze Chameleon or Breeze, unchanged.
 - `icons/symbolic`: launcher category icons taken from the original Breeze. One color, with straight thin lines, `currentColor` and the `ColorScheme-Text` class. When Breeze and Chameleon differ, prefer Breeze's own shape: Chameleon's is rounder.
-- `upstream`: Breeze Chameleon. Never edit it by hand, `scripts/sync-upstream` replaces it.
+- `upstream/dark` and `upstream/light`: Breeze Chameleon. Never edit them by hand, `scripts/sync-upstream` replaces them.
+- `upstream/breeze`: the symbolic icons of the original Breeze, which go over Chameleon's. Never edit it by hand, `scripts/sync-breeze` replaces it.
 
 ## Before drawing an app icon
 
@@ -37,6 +38,7 @@ Run `scripts/check` and `scripts/preview`, then look at `build/preview.png`. Com
 - `scripts/preview`: draws the new icons in `build/preview.png`.
 - `scripts/package`: runs the check and packs both themes in `dist/` for the KDE Store.
 - `scripts/sync-upstream`: brings the latest Breeze Chameleon from the KDE Store.
+- `scripts/sync-breeze`: brings the symbolic icons from the installed `breeze-icon-theme` package. Run it after `scripts/sync-upstream`.
 - `scripts/draw-docs`: draws the README images. They show well-known apps, not Spotify, Spotifast, ZapFast, Yapfast or Polaris360.
 
 `README.md` and `README.es.md` say the same: change both together. In `install.sh`, a new text goes in every language of `translate`, in the same order.
