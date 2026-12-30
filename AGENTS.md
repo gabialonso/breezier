@@ -1,10 +1,11 @@
-# Drawing an icon
+# Breezier
 
 - `icons/new`: icons drawn for this project.
 - `icons/restored`: icons recovered or renamed from Breeze Chameleon or Breeze, unchanged.
-- `upstream`: the original pack. Never edit it by hand, `make sync` overwrites it.
+- `icons/symbolic`: launcher category icons taken from the original Breeze. One color, with straight thin lines, `currentColor` and the `ColorScheme-Text` class. When Breeze and Chameleon differ, prefer Breeze's own shape: Chameleon's is rounder.
+- `upstream`: Breeze Chameleon. Never edit it by hand, `scripts/sync-upstream` replaces it.
 
-## Before drawing
+## Before drawing an app icon
 
 1. Check that Breeze Chameleon does not already have the icon under another name. If it does, copy that file to `icons/restored` under the name the app uses. Look in the git history too: some icons were removed.
 2. Take the file name from `Icon=` in the app's `.desktop` file, exactly as written.
@@ -28,14 +29,15 @@
 
 ## Before finishing
 
-Run `make check preview` and look at `docs/preview.png`. Compare the icon with the original logo, and make sure it reads at 22 px. A person approves every icon by eye before it is merged.
+Run `scripts/check` and `scripts/preview`, then look at `build/preview.png`. Compare the icon with the original logo, and make sure it reads at 22 px. A person approves every icon by eye before it is merged.
 
 ## Commands
 
-- `make check`: checks the icons and the links.
-- `make preview`: draws `docs/preview.png`.
-- `make sync`: brings the latest Breeze Chameleon from the KDE Store.
-- `make dist`: packs both themes for the KDE Store.
+- `scripts/check`: builds both themes in `build/` and checks the icons and the links.
+- `scripts/preview`: draws the new icons in `build/preview.png`.
+- `scripts/package`: runs the check and packs both themes in `dist/` for the KDE Store.
+- `scripts/sync-upstream`: brings the latest Breeze Chameleon from the KDE Store.
+- `scripts/draw-docs`: draws the README images. They show well-known apps, not Spotify, Spotifast, ZapFast, Yapfast or Polaris360.
 
 `README.md` and `README.es.md` say the same: change both together. In `install.sh`, a new text goes in every language of `translate`, in the same order.
 

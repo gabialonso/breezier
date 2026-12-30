@@ -7,6 +7,6 @@ jobs:
     runs-on: ubuntu-latest
     container: fedora:latest
     steps:
-      - run: dnf install -y git make findutils libxml2 ImageMagick
+      - run: dnf install -y git findutils libxml2 ImageMagick
       - uses: actions/checkout@v7
-      - run: make check
+      - run: scripts/check

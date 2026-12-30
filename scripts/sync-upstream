@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-tmp=$(mktemp -d)
+mkdir -p build
+tmp=$(mktemp -d build/sync.XXXXXX)
 
 sync() {
     local id=$1 variant=$2 theme=$3 xml md5 date
@@ -13,7 +14,10 @@ sync() {
 
     curl -fsSL --retry 3 "$(field downloadlink1)" -o "$tmp/$variant.tar.xz"
     md5sum --check --quiet <<< "$md5  $tmp/$variant.tar.xz"
-    tar --warning=no-unknown-keyword -xf "$tmp/$variant.tar.xz" -C "upstream/$variant" --strip-components=1 "$theme"
+    mkdir "$tmp/$variant"
+    tar --warning=no-unknown-keyword -xf "$tmp/$variant.tar.xz" -C "$tmp/$variant" --strip-components=1 "$theme"
+    mv "upstream/$variant" "$tmp/$variant.old"
+    mv "$tmp/$variant" "upstream/$variant"
     echo "${date%%T*}" > "upstream/$variant.version"
     echo "$theme: ${date%%T*}"
 }

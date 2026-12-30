@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+mkdir -p build
+for size in 128 48 32 22; do
+    magick montage -background '#1b1e20' -density 384 icons/new/*.svg -resize "${size}x$size" -geometry "136x$((size + 16))" -tile x1 miff:-
+done | magick - -append +repage build/preview.png

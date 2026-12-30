@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+scripts/check
+mkdir -p dist
+tar --owner=0 --group=0 -cJf dist/breezier-dark.tar.xz -C build breezier-dark &
+tar --owner=0 --group=0 -cJf dist/breezier-light.tar.xz -C build breezier-light
+wait $!

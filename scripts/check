@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+shopt -s nullglob
+
+themes=(build/breezier-dark build/breezier-light)
+icons=(icons/*/*.svg)
+
+none() {
+    [[ ! $2 ]] || { printf '%s:\n%s\n' "$1" "$2" >&2; exit 1; }
+}
+
+xmllint --noout "${icons[@]}"
+none "Forbidden element or external link" "$(grep -lE '<(image|script|foreignObject|text)|href="[^#]' icons/{new,symbolic}/*.svg || true)"
+
+shapes=$(magick -background none "${icons[@]}" -format '%[fx:w==h] %d/%f\n' info:)
+none "Not square" "$(sed -n 's/^0 //p' <<< "$shapes")"
+
+start=$EPOCHSECONDS
+./install.sh --build build
+none "Left over from an older build, delete it" "$(find "${themes[@]}" ! -type d ! -newerct "@$((start - 1))")"
+none "Broken link" "$(find "${themes[@]}" -xtype l -lname '[!/]*')"
+
+echo "${#icons[@]} icons ok"
