@@ -8,7 +8,9 @@
 
 1. Check that Breeze Chameleon does not already have the icon under another name. If it does, copy that file to `icons/restored` under the name the app uses. Look in the git history too: some icons were removed.
 2. Take the file name from `Icon=` in the app's `.desktop` file, exactly as written.
-3. Start from the official SVG logo: the project's repository first, then its brand page. Never redraw a logo from memory. Note the source in the commit message.
+3. Take the logo from [Simple Icons](https://github.com/simple-icons/simple-icons) and use its path as the template. If the app is not there, use the SVG from the project's repository or brand page. Never redraw a logo from memory.
+4. Simple Icons has one color. Take the other colors and the outer shape from the app's own icon.
+5. Note the source in the commit message, and check in Simple Icons whether that logo has its own license or guidelines.
 
 ## Rules
 
@@ -27,6 +29,15 @@
 ## Before finishing
 
 Run `make check preview` and look at `docs/preview.png`. Compare the icon with the original logo, and make sure it reads at 22 px. A person approves every icon by eye before it is merged.
+
+## Commands
+
+- `make check`: checks the icons and the links.
+- `make preview`: draws `docs/preview.png`.
+- `make sync`: brings the latest Breeze Chameleon from the KDE Store.
+- `make dist`: packs both themes for the KDE Store.
+
+`README.md` and `README.es.md` say the same: change both together. The same goes for the two languages of `install.sh`.
 
 ## Commits
 

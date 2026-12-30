@@ -4,86 +4,78 @@
 
 # Breeze Chameleon Extras
 
-**El tema de íconos Breeze para KDE Plasma, ampliado para apps de terceros con ayuda de IA.**
+El tema de íconos Breeze para KDE Plasma, ampliado para apps de terceros<br>con ayuda de IA.
 
-[English](README.md) · Español
+<a href="README.md"><img src="docs/lang-en.png" height="34" alt="English"></a> <a href="README.es.md"><img src="docs/lang-es-on.png" height="34" alt="Español"></a>
+
+<sub>Fork de <a href="https://github.com/L4ki/Breeze-Chameleon-Icons">Breeze Chameleon</a> · Dark y Light · Las carpetas siguen tu esquema de colores</sub>
+
+<br>
 
 <img src="docs/hero.png" width="100%" alt="Íconos de 36 apps con el mismo estilo Breeze, como Firefox, Steam, Blender, OpenCode y DBeaver">
 
 </div>
 
-Es un fork de [Breeze Chameleon](https://github.com/L4ki/Breeze-Chameleon-Icons), de L4ki. Mantiene el pack completo, con carpetas que siguen tu esquema de colores, y agrega los íconos de apps que faltan.
-
 ## Qué agrega
 
-- **Íconos nuevos**, dibujados a partir del logo oficial de cada app.
-- **Íconos que se habían perdido.** Algunas apps tenían ícono en una versión anterior del pack, o solo en una de sus dos variantes. Volvieron a las dos.
-- **Nombres corregidos.** Algunos íconos existían con un nombre que la app no usa, o apuntaban a otra app.
-- **Íconos a pedido.** [Pedí el tuyo](../../issues/new?template=icon-request.yml).
+- **Íconos nuevos** para apps que Breeze Chameleon no cubre.
+- **Íconos perdidos**, como los de Telegram, Unity o WezTerm, de vuelta en las dos versiones.
+- **Íconos corregidos** que tenían mal el nombre o mostraban otra app.
 
-<img src="docs/preview.png" alt="Los íconos nuevos en 128, 48, 32 y 22 píxeles">
+<div align="center">
+<img src="docs/preview.png" alt="Íconos nuevos en 128, 48, 32 y 22 píxeles">
+</div>
 
 ## Instalar
-
-Necesitás `git` y `make`. La descarga ocupa unos 250 MB en disco.
 
 ```sh
 git clone --depth 1 https://github.com/gabialonso/breeze-chameleon-extras.git
 cd breeze-chameleon-extras
-make install
+./install.sh
 ```
 
-Después abrí Preferencias del sistema → Iconos y elegí **Breeze Chameleon Extras Dark** o **Light**. No hace falta tener el pack original.
+<div align="center">
+<img src="docs/install-es.png" width="560" alt="El instalador pregunta qué versión quieres: Dark, Light o las dos">
+</div>
 
-Para actualizar, ejecutá `git pull && make install`.
+El instalador nunca pide permisos de administrador. Copia los íconos a `~/.local/share/icons` y, si quieres, los aplica.
 
-## Pedir un ícono
-
-[Abrí un issue](../../issues/new?template=icon-request.yml) con:
-
-1. el nombre de la app;
-2. la línea `Icon=` de su archivo `.desktop`;
-3. un enlace a su logo oficial en SVG.
-
-## Cómo se hacen los íconos
-
-Una IA dibuja cada ícono a partir del logo oficial, siguiendo [una guía escrita](AGENTS.md): conservar la forma y los colores del logo, y sumar solo el relieve de Breeze. Una persona compara cada ícono con el original antes de agregarlo. Los commits que agregan íconos dibujados con IA lo dicen.
-
-Los íconos que vienen de Breeze Chameleon y de Breeze no los hizo este proyecto.
+> [!NOTE]
+> Probado en Plasma 6.8 (Fedora 45). Otras versiones 6.x deberían funcionar, pero no están probadas.
 
 <details>
-<summary>Cómo está organizado el repositorio</summary>
+<summary>Actualizar o desinstalar</summary>
 
 <br>
 
-| | |
-|---|---|
-| `icons/new` | Íconos dibujados para este proyecto |
-| `icons/restored` | Íconos recuperados o renombrados de Breeze Chameleon y Breeze |
-| `upstream` | Breeze Chameleon tal como se publica en la KDE Store, sin cambios |
-| `docs` | Imágenes de este README |
+Para actualizar, ejecuta `git pull && ./install.sh` en la misma carpeta.
 
-`make` los une en `build`. Los íconos de `icons` tienen prioridad sobre los de `upstream`.
-
-| | |
-|---|---|
-| `make check` | Controla los íconos y los enlaces |
-| `make preview` | Dibuja la vista previa de los íconos nuevos |
-| `make dist` | Empaqueta los dos temas |
-| `make sync` | Trae el último Breeze Chameleon de la KDE Store |
-
-`make check` y `make preview` necesitan `xmllint` e ImageMagick.
+Para desinstalar, abre Preferencias del sistema → Iconos, elige otro tema y borra este desde ahí.
 
 </details>
 
+## Pedir un ícono
+
+[Abre un issue](../../issues/new?template=icon-request.yml) con el nombre de la app y la línea `Icon=` de su archivo `.desktop`.
+
+Una IA adapta el logo al estilo Breeze siguiendo [esta guía](AGENTS.md): conserva la forma y los colores, y agrega solo el sombreado. Una persona revisa cada ícono antes de sumarlo.
+
+## Qué hay adentro
+
+```text
+icons/new        íconos dibujados para este proyecto
+icons/restored   íconos recuperados de Breeze Chameleon y Breeze
+upstream/        Breeze Chameleon, sin cambios
+install.sh       instalador
+```
+
 ## Créditos
 
-- **[L4ki](https://github.com/L4ki)**, autor de Breeze Chameleon, la base de este proyecto. El historial de este repositorio conserva ese trabajo desde 2019. Los packs originales [Dark](https://store.kde.org/p/1281798) y [Light](https://store.kde.org/p/1298508) están en la KDE Store, y podés [apoyar al autor](https://www.paypal.com/paypalme/VesnaLazic).
-- **[KDE Visual Design Group](https://invent.kde.org/frameworks/breeze-icons)**, autores de Breeze: Uri Herrera, Ken Vermette, Andrew Lake, Alexey Varfolomeev, Alessandro Longo, varlesh, Andreas Kainz y otros.
-- **[Simple Icons](https://simpleicons.org)**, por el contorno del logo de DBeaver.
+- [Breeze Chameleon](https://github.com/L4ki/Breeze-Chameleon-Icons), de L4ki, la base de este tema. Puedes [apoyar al autor](https://www.paypal.com/paypalme/VesnaLazic).
+- [Breeze](https://invent.kde.org/frameworks/breeze-icons), del KDE Visual Design Group, de donde viene el estilo.
+- [Simple Icons](https://simpleicons.org), la fuente principal de los logos que sirven de plantilla para los íconos nuevos.
 
-## Licencia
-
-[GPL-3.0](LICENSE), igual que Breeze Chameleon. Breeze es LGPL-3.0 o posterior.
-
-Los logos y los nombres son de sus dueños, y este proyecto no tiene relación con ellos. Si un logo es tuyo y querés que se saque, abrí un issue.
+<div align="center">
+<br>
+<sub>Licencia <a href="LICENSE">GPL-3.0</a>. Los logos y los nombres son de sus dueños, que no tienen relación con este proyecto.</sub>
+</div>

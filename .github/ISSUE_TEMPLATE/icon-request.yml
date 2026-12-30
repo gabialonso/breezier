@@ -22,6 +22,4 @@ body:
     id: logo
     attributes:
       label: Official logo
-      description: Link to the SVG, from the project's repository or brand page
-    validations:
-      required: true
+      description: Only if the app is not on simpleicons.org. Link to the SVG
