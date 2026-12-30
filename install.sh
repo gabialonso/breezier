@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 
-name=breeze-chameleon-extras
+name=breezier
 icons=${XDG_DATA_HOME:-$HOME/.local/share}/icons
 
 build() {
@@ -10,7 +10,7 @@ build() {
     mkdir -p "$theme" &&
         cp -av --remove-destination "upstream/$variant/." "$theme/" &&
         cp -v --remove-destination icons/*/*.svg "$theme/apps/48/" &&
-        sed -i -E "s/^(Name[^=]*)=.*/\1=Breeze Chameleon Extras ${variant^}/
+        sed -i -E "s/^(Name[^=]*)=.*/\1=Breezier ${variant^}/
             s/^(Comment[^=]*)=.*/\1=Breeze icons for KDE Plasma, expanded for third-party apps/
             s/^Inherits=.*/Inherits=breeze,hicolor/" "$theme/index.theme"
 }
@@ -64,21 +64,25 @@ for ((i = 0; i < 6; i++)); do
 done
 
 art=(
-    "╔╗ ╦═╗╔═╗╔═╗╔═╗╔═╗  ╔═╗╦ ╦╔═╗╔╦╗╔═╗╦  ╔═╗╔═╗╔╗╔"
-    "╠╩╗╠╦╝║╣ ║╣ ╔═╝║╣   ║  ╠═╣╠═╣║║║║╣ ║  ║╣ ║ ║║║║"
-    "╚═╝╩╚═╚═╝╚═╝╚═╝╚═╝  ╚═╝╩ ╩╩ ╩╩ ╩╚═╝╩═╝╚═╝╚═╝╝╚╝"
+    "██████╗ ██████╗ ███████╗███████╗███████╗██╗███████╗██████╗ "
+    "██╔══██╗██╔══██╗██╔════╝██╔════╝╚══███╔╝██║██╔════╝██╔══██╗"
+    "██████╔╝██████╔╝█████╗  █████╗    ███╔╝ ██║█████╗  ██████╔╝"
+    "██╔══██╗██╔══██╗██╔══╝  ██╔══╝   ███╔╝  ██║██╔══╝  ██╔══██╗"
+    "██████╔╝██║  ██║███████╗███████╗███████╗██║███████╗██║  ██║"
+    "╚═════╝ ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═╝╚══════╝╚═╝  ╚═╝"
 )
 phase=0
 
 header() {
-    local row x
+    local row x y=0
     screen=$'\e[H\e[K\n'
     for row in "${art[@]}"; do
         screen+="  $bold"
-        for ((x = 0; x < ${#row}; x++)); do screen+=${hue[(x + phase) % 72]}${row:x:1}; done
+        for ((x = 0; x < ${#row}; x++)); do screen+=${hue[(x + y + phase) % 72]}${row:x:1}; done
+        y=$((y + 2))
         screen+="$off"$'\e[K\n'
     done
-    screen+="  $bold${white}E X T R A S$off  ${dim}Breeze icons, expanded for 3rd-party apps$off"$'\e[K\n\e[K\n'
+    screen+="  ${dim}Breeze icons for KDE Plasma, expanded for 3rd-party apps$off"$'\e[K\n\e[K\n'
 }
 
 read_key() {

@@ -1,5 +1,5 @@
 SHELL := bash
-name := breeze-chameleon-extras
+name := breezier
 themes := build/$(name)-dark build/$(name)-light
 new := $(sort $(wildcard icons/new/*.svg))
 shown := $(filter-out %.polaris360.svg,$(new))

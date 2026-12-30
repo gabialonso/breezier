@@ -2,13 +2,13 @@
 
 <img src="icons/new/io.dbeaver.DBeaverCommunity.svg" width="72" alt=""> <img src="icons/new/opencode.svg" width="72" alt=""> <img src="icons/restored/org.telegram.desktop.svg" width="72" alt="">
 
-# Breeze Chameleon Extras
+# Breezier
 
 Breeze icon theme for KDE Plasma, expanded for 3rd-party apps,<br>powered by AI.
 
 <a href="README.md"><img src="docs/lang-en-on.png" height="34" alt="English"></a> <a href="README.es.md"><img src="docs/lang-es.png" height="34" alt="Español"></a>
 
-<sub>Fork of <a href="https://github.com/L4ki/Breeze-Chameleon-Icons">Breeze Chameleon</a> · Dark and Light · Folders follow your color scheme</sub>
+<sub>Dark and Light · Thousands of icons · Folders follow your color scheme</sub>
 
 <br>
 
@@ -16,11 +16,11 @@ Breeze icon theme for KDE Plasma, expanded for 3rd-party apps,<br>powered by AI.
 
 </div>
 
-## What it adds
+Breezier is Breeze with more apps. It keeps the look of KDE and brings your other apps into it, so the menu and the panel look like one set.
 
-- **New icons** for apps that Breeze Chameleon does not cover.
-- **Lost icons**, such as Telegram, Unity or WezTerm, back in both versions.
-- **Fixed icons** that had the wrong name or showed another app.
+- **More apps.** New icons are drawn from the logo of each app.
+- **On request.** If yours is missing, [ask for it](#request-an-icon).
+- **Complete.** It is a full theme, with folders, file types and system icons, based on Breeze Chameleon.
 
 <div align="center">
 <img src="docs/preview.png" alt="New icons at 128, 48, 32 and 22 pixels">
@@ -29,8 +29,8 @@ Breeze icon theme for KDE Plasma, expanded for 3rd-party apps,<br>powered by AI.
 ## Install
 
 ```sh
-git clone --depth 1 https://github.com/gabialonso/breeze-chameleon-extras.git
-cd breeze-chameleon-extras
+git clone --depth 1 https://github.com/gabialonso/breezier.git
+cd breezier
 ./install.sh
 ```
 
@@ -64,8 +64,8 @@ An AI adapts the logo to the Breeze style, following [this guide](AGENTS.md): it
 
 ```text
 icons/new        icons drawn for this project
-icons/restored   icons recovered from Breeze Chameleon and Breeze
-upstream/        Breeze Chameleon, unchanged
+icons/restored   icons recovered from earlier packs
+upstream/        Breeze Chameleon, the base
 install.sh       installer
 ```
 

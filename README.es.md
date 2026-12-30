@@ -2,13 +2,13 @@
 
 <img src="icons/new/io.dbeaver.DBeaverCommunity.svg" width="72" alt=""> <img src="icons/new/opencode.svg" width="72" alt=""> <img src="icons/restored/org.telegram.desktop.svg" width="72" alt="">
 
-# Breeze Chameleon Extras
+# Breezier
 
 El tema de íconos Breeze para KDE Plasma, ampliado para apps de terceros<br>con ayuda de IA.
 
 <a href="README.md"><img src="docs/lang-en.png" height="34" alt="English"></a> <a href="README.es.md"><img src="docs/lang-es-on.png" height="34" alt="Español"></a>
 
-<sub>Fork de <a href="https://github.com/L4ki/Breeze-Chameleon-Icons">Breeze Chameleon</a> · Dark y Light · Las carpetas siguen tu esquema de colores</sub>
+<sub>Dark y Light · Miles de íconos · Las carpetas siguen tu esquema de colores</sub>
 
 <br>
 
@@ -16,11 +16,11 @@ El tema de íconos Breeze para KDE Plasma, ampliado para apps de terceros<br>con
 
 </div>
 
-## Qué agrega
+Breezier es Breeze con más apps. Mantiene el aspecto de KDE y suma a tus otras apps, para que el menú y el panel se vean como un solo conjunto.
 
-- **Íconos nuevos** para apps que Breeze Chameleon no cubre.
-- **Íconos perdidos**, como los de Telegram, Unity o WezTerm, de vuelta en las dos versiones.
-- **Íconos corregidos** que tenían mal el nombre o mostraban otra app.
+- **Más apps.** Los íconos nuevos se dibujan a partir del logo de cada app.
+- **A pedido.** Si falta la tuya, [pídela](#pedir-un-ícono).
+- **Completo.** Es un tema entero, con carpetas, tipos de archivo e íconos del sistema, basado en Breeze Chameleon.
 
 <div align="center">
 <img src="docs/preview.png" alt="Íconos nuevos en 128, 48, 32 y 22 píxeles">
@@ -29,8 +29,8 @@ El tema de íconos Breeze para KDE Plasma, ampliado para apps de terceros<br>con
 ## Instalar
 
 ```sh
-git clone --depth 1 https://github.com/gabialonso/breeze-chameleon-extras.git
-cd breeze-chameleon-extras
+git clone --depth 1 https://github.com/gabialonso/breezier.git
+cd breezier
 ./install.sh
 ```
 
@@ -64,8 +64,8 @@ Una IA adapta el logo al estilo Breeze siguiendo [esta guía](AGENTS.md): conser
 
 ```text
 icons/new        íconos dibujados para este proyecto
-icons/restored   íconos recuperados de Breeze Chameleon y Breeze
-upstream/        Breeze Chameleon, sin cambios
+icons/restored   íconos recuperados de packs anteriores
+upstream/        Breeze Chameleon, la base
 install.sh       instalador
 ```
 
