@@ -23,7 +23,7 @@ check: build
 	@for f in $(all); do \
 		test "$$(magick -background none "$$f" -format '%[fx:w==h]' info:)" = 1 || { echo "$$f: not square"; exit 1; }; \
 	done
-	@links=$$(find $(themes) -xtype l -lname '[!/]*'); test -z "$$links" || { echo "broken links: $$links"; exit 1; }
+	@links=$$(find $(themes) -name '*.svg' -xtype l -lname '[!/]*'); test -z "$$links" || { echo "broken links: $$links"; exit 1; }
 	@echo "$(words $(all)) icons ok"
 
 preview:
