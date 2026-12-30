@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+tmp=$(mktemp -d)
+
+sync() {
+    local id=$1 variant=$2 theme=$3 xml md5 date
+    xml=$(curl -fsSL --retry 3 "https://api.kde-look.org/ocs/v1/content/data/$id")
+    field() { xmllint --xpath "string(//$1)" - <<< "$xml"; }
+    md5=$(field downloadmd5sum1)
+    [[ $md5 =~ ^[0-9a-f]{32}$ ]]
+    date=$(field changed)
+
+    curl -fsSL --retry 3 "$(field downloadlink1)" -o "$tmp/$variant.tar.xz"
+    md5sum --check --quiet <<< "$md5  $tmp/$variant.tar.xz"
+    tar --warning=no-unknown-keyword -xf "$tmp/$variant.tar.xz" -C "upstream/$variant" --strip-components=1 "$theme"
+    echo "${date%%T*}" > "upstream/$variant.version"
+    echo "$theme: ${date%%T*}"
+}
+
+sync 1281798 dark "Breeze Chameleon Dark"
+sync 1298508 light "Breeze-Chameleon Light"
+git status --short upstream | tail -n 20

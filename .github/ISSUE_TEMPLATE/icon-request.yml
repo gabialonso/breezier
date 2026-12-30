@@ -1,0 +1,27 @@
+name: Icon request
+description: Ask for an app icon
+title: "Icon: "
+labels: [icon request]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Name and website
+    validations:
+      required: true
+  - type: input
+    id: icon
+    attributes:
+      label: Icon name
+      description: The Icon= line of the app's .desktop file
+      placeholder: Icon=org.example.App
+    validations:
+      required: true
+  - type: input
+    id: logo
+    attributes:
+      label: Official logo
+      description: Link to the SVG, from the project's repository or brand page
+    validations:
+      required: true
