@@ -1,30 +1,21 @@
 <div align="center">
 
-<img src="icons/new/io.dbeaver.DBeaverCommunity.svg" width="72" alt=""> <img src="icons/new/opencode.svg" width="72" alt=""> <img src="icons/restored/org.telegram.desktop.svg" width="72" alt="">
+<img src="docs/banner.svg" width="100%" alt="Breezier: Breeze icon theme for KDE Plasma, expanded for 3rd-party apps, powered by AI">
 
-# Breezier
-
-Breeze icon theme for KDE Plasma, expanded for 3rd-party apps,<br>powered by AI.
-
-<a href="README.md"><img src="docs/lang-en-on.png" height="34" alt="English"></a> <a href="README.es.md"><img src="docs/lang-es.png" height="34" alt="Español"></a>
-
-<sub>Dark and Light · Thousands of icons · Folders follow your color scheme</sub>
-
-<br>
-
-<img src="docs/hero.png" width="100%" alt="Icons of 36 apps in the same Breeze style, such as Firefox, Steam, Blender, OpenCode and DBeaver">
+<a href="README.md"><img src="docs/lang-en-on.svg" alt="English"></a> <a href="README.es.md"><img src="docs/lang-es.svg" alt="Español"></a>
 
 </div>
 
-Breezier is Breeze with more apps. It keeps the look of KDE and brings your other apps into it, so the menu and the panel look like one set.
+Breezier brings the apps you install into the look of KDE Plasma, so the launcher and the panel read as one set. It is a complete theme in Dark and Light, based on Breeze Chameleon, with folders, file types and system icons. If an app is missing, you can [ask for it](#request-an-icon).
 
-- **More apps.** New icons are drawn from the logo of each app.
-- **On request.** If yours is missing, [ask for it](#request-an-icon).
-- **Complete.** It is a full theme, with folders, file types and system icons, based on Breeze Chameleon.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="docs/apps-light.svg">
+  <img src="docs/apps-dark.svg" width="100%" alt="An application launcher with 30 icons in the same style, among them Firefox, Telegram, Discord, Steam, OBS Studio, Blender, GIMP, VS Code, Docker, DBeaver, OpenCode and Dolphin">
+</picture>
 
-<div align="center">
-<img src="docs/preview.png" alt="New icons at 128, 48, 32 and 22 pixels">
-</div>
+Folders take the accent color of your Plasma color scheme.
+
+<img src="docs/folders.svg" width="100%" alt="Two Dolphin windows with the same folders: blue on the dark theme, purple on the light theme">
 
 ## Install
 
@@ -35,7 +26,7 @@ cd breezier
 ```
 
 <div align="center">
-<img src="docs/install.webp" width="620" alt="The installer: choose a language, choose Dark, Light or both, and watch the icons install">
+<img src="docs/install.svg" alt="The installer in Konsole: choose a language, choose Dark, Light or both, and watch the icons install">
 </div>
 
 The installer speaks 11 languages and never asks for root. It copies the icons to `~/.local/share/icons` and, if you want, applies them.
@@ -43,29 +34,25 @@ The installer speaks 11 languages and never asks for root. It copies the icons t
 > [!NOTE]
 > Tested on Plasma 6.8 (Fedora 45). Other 6.x versions should work, but are untested.
 
-<details>
-<summary>Update or uninstall</summary>
+**Update:** run `git pull && ./install.sh` in the same folder.
 
-<br>
-
-To update, run `git pull && ./install.sh` in the same folder.
-
-To uninstall, open System Settings → Icons, choose another theme and delete this one there.
-
-</details>
+**Uninstall:** open System Settings → Icons, choose another theme and delete this one there.
 
 ## Request an icon
 
 [Open an issue](../../issues/new?template=icon-request.yml) with the name of the app and the `Icon=` line of its `.desktop` file.
 
-An AI adapts the logo to the Breeze style, following [this guide](AGENTS.md): it keeps the shape and colors, and adds only the shading. A person checks every icon before it is added.
+An AI draws the icon from the app's own logo, following [this guide](AGENTS.md): the shape and colors stay, and Breeze's shading is added. A person approves every icon before it goes in.
 
 ## What's inside
 
 ```text
-icons/new        icons drawn for this project
-icons/restored   icons recovered from earlier packs
+icons/new        app icons drawn for this project
+icons/restored   app icons recovered from earlier packs
+icons/symbolic   launcher categories, from Breeze
 upstream/        Breeze Chameleon, the base
+docs/            images of this page
+scripts/         checks, previews, packages and upstream sync
 install.sh       installer
 ```
 
@@ -75,7 +62,6 @@ install.sh       installer
 - [Breeze](https://invent.kde.org/frameworks/breeze-icons) by the KDE Visual Design Group, where the style comes from.
 - [Simple Icons](https://simpleicons.org), the main source of the logos used as templates for new icons.
 
-<div align="center">
-<br>
-<sub>Licensed under <a href="LICENSE">GPL-3.0</a>. Logos and names belong to their owners, who are not affiliated with this project.</sub>
-</div>
+## License
+
+[GPL-3.0](LICENSE). Logos and names belong to their owners, who are not affiliated with this project.

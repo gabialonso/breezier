@@ -1,0 +1,337 @@
+#!/usr/bin/env python3
+"""Draws the README images in docs/. Needs PyGObject, Pango, pycairo and the Noto fonts."""
+import re
+import shlex
+from html import escape
+from pathlib import Path
+from xml.etree import ElementTree
+
+import cairo
+import gi
+
+gi.require_version("Pango", "1.0")
+gi.require_version("PangoCairo", "1.0")
+from gi.repository import Pango, PangoCairo
+
+ROOT = Path(__file__).resolve().parent.parent
+SVG = "http://www.w3.org/2000/svg"
+XLINK = "http://www.w3.org/1999/xlink"
+ElementTree.register_namespace("", SVG)
+ElementTree.register_namespace("xlink", XLINK)
+
+ACCENT = "#3daee9"
+DARK = dict(window="#202326", header="#292c30", title="#272c31", view="#141618", text="#fcfcfc",
+            dim="#a1a9b1", line="#fff", accent=ACCENT)
+LIGHT = dict(window="#eff0f1", header="#dee0e2", title="#e3e5e7", view="#fff", text="#232629",
+             dim="#707d8a", line="#000", accent=ACCENT)
+BUTTONS = (  # breeze-icons: window-minimize, window-maximize, window-close
+    "M8 11.707l-6-6L2.707 5 8 10.293 13.293 5l.707.707-6 6z",
+    "M8 4.293l-6 6 .707.707L8 5.707 13.293 11l.707-.707-6-6z",
+    "M4 3.152 3.152 4l4 4-4 4 .848.848 4-4 4 4 .848-.848-4-4 4-4L12 3.152l-4 4z",
+)
+
+context = cairo.Context(cairo.RecordingSurface(cairo.CONTENT_ALPHA, None))
+layout = PangoCairo.create_layout(context)
+options = cairo.FontOptions()
+options.set_hint_style(cairo.HINT_STYLE_NONE)
+options.set_hint_metrics(cairo.HINT_METRICS_OFF)
+PangoCairo.context_set_font_options(layout.get_context(), options)
+
+
+def number(value):
+    return f"{value:.2f}".rstrip("0").rstrip(".").replace("-0.", "-.").removeprefix("0") or "0"
+
+
+def outline(string, x, y, size, weight=400, anchor=0, family="Noto Sans"):
+    """Returns the text as path data, with the baseline at y."""
+    font = Pango.FontDescription(family)
+    font.set_absolute_size(size * Pango.SCALE)
+    font.set_weight(weight)
+    layout.set_font_description(font)
+    layout.set_text(string)
+    context.new_path()
+    context.move_to(x - anchor * layout.get_size()[0] / Pango.SCALE, y - layout.get_baseline() / Pango.SCALE)
+    PangoCairo.layout_path(context, layout)
+    data, at = "", (0, 0)
+    for kind, points in context.copy_path():
+        points = [round(value, 2) for value in points]
+        if kind == cairo.PATH_CLOSE_PATH:
+            data += "z"
+            at = start
+            continue
+        if kind == cairo.PATH_MOVE_TO:
+            start = points
+            data += "M" + " ".join(map(number, points))
+        else:
+            data += "l" if kind == cairo.PATH_LINE_TO else "c"
+            data += " ".join(number(value - at[i % 2]) for i, value in enumerate(points))
+        at = points[-2:]
+    return data.replace(" -", "-")
+
+
+def text(string, x, y, size, fill, *args, **kwargs):
+    return f'<path fill="{fill}" d="{outline(string, x, y, size, *args, **kwargs)}"/>'
+
+
+def rect(x, y, w, h, fill, radius=0, extra=""):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{fill}" {extra}/>'
+
+
+def icon(name, x, y, size, theme=DARK):
+    """Inlines an icon of the theme, with its own ids and the colors of the scheme."""
+    folders = "icons/*", "upstream/dark/apps/48", "upstream/dark/*/48", "upstream/dark/*/64", "upstream/dark/*/22"
+    source = next(path for folder in folders for path in sorted(ROOT.glob(f"{folder}/{name}.svg")))
+    svg = ElementTree.parse(source).getroot()
+    icon.count += 1
+    prefix = f"i{icon.count}-"
+
+    css = "".join(style.text or "" for style in svg.iter(f"{{{SVG}}}style"))
+    rules = dict(re.findall(r"\.([\w-]+)\s*\{([^}]*)\}", css))
+    rules |= {"ColorScheme-Text": f"color:{theme['text']}", "ColorScheme-Accent": f"color:{theme['accent']}"}
+    for parent in list(svg.iter()):
+        for child in list(parent):
+            if not child.tag.startswith(f"{{{SVG}}}") or child.tag.endswith(("}style", "}metadata", "}title")):
+                parent.remove(child)
+    used = set(re.findall(r"#([^)\"']+)", ElementTree.tostring(svg, "unicode")))
+    for element in svg.iter():
+        element.text = element.tail = None
+        styles = [rules.get(name, "") for name in element.attrib.pop("class", "").split()]
+        if any(styles):
+            element.set("style", ";".join(styles + [element.get("style", "")]))
+        for key, value in list(element.attrib.items()):
+            if key == "id":
+                value = prefix + value if value in used else None
+            elif key == f"{{{XLINK}}}href" or key == "href":
+                value = value.replace("#", f"#{prefix}")
+            elif key.startswith("{"):
+                value = None
+            elif key == "d":
+                value = re.sub(r"\d*\.\d{4,}(e-?\d+)?", lambda n: f"{float(n[0]):.3f}", " ".join(value.split()))
+            else:
+                value = re.sub(r"url\([\"']?#", f"url(#{prefix}", " ".join(value.split()))
+            if value is None:
+                del element.attrib[key]
+            else:
+                element.set(key, value)
+    box = svg.get("viewBox") or "0 0 {} {}".format(*(svg.get(side).removesuffix("px") for side in ("width", "height")))
+    svg.attrib = {key: svg.get(key) for key in ("fill", "style") if svg.get(key)}
+    for key, value in dict(x=x, y=y, width=size, height=size, viewBox=box).items():
+        svg.set(key, str(value))
+    return ElementTree.tostring(svg, "unicode")
+
+
+icon.count = 0
+
+
+def save(name, width, height, body):
+    (ROOT / "docs" / name).write_text(
+        f'<svg xmlns="{SVG}" width="{width}" height="{height}" viewBox="0 0 {width} {height}">{body}</svg>\n')
+
+
+def frame(x, y, w, h, theme):
+    """A Breeze surface: shadow, 5 px corners and outline."""
+    shadow = f'<filter id="shadow{x}"><feGaussianBlur stdDeviation="9"/></filter>'
+    return (shadow + rect(x + 3, y + 7, w - 6, h - 4, "#000", 5, f'opacity=".35" filter="url(#shadow{x})"')
+            + rect(x, y, w, h, theme["window"], 5)
+            + rect(x - .5, y - .5, w + 1, h + 1, "none", 5.5, f'stroke="{theme["line"]}" stroke-opacity=".2"'))
+
+
+def window(x, y, w, h, title, symbol, theme):
+    body = frame(x, y, w, h, theme)
+    body += f'<path fill="{theme["title"]}" d="M{x} {y + 30}v-25a5 5 0 0 1 5-5h{w - 10}a5 5 0 0 1 5 5v25z"/>'
+    body += rect(x, y + 30, w, 1, theme["line"], 0, 'opacity=".12"')
+    body += icon(symbol, x + 8, y + 7, 16) + text(title, x + w / 2, y + 20, 13.33, theme["text"], anchor=.5)
+    for i, button in enumerate(BUTTONS):
+        body += f'<path fill="{theme["text"]}" transform="translate({x + w - 76 + i * 26} {y + 7})" d="{button}"/>'
+    return body
+
+
+def banner():
+    rows = (
+        "vivaldi krita github-desktop insomnia element chromium",
+        "firefox org.telegram.desktop docker steam figma",
+        "discord vscode obs google-chrome neovim",
+        "io.dbeaver.DBeaverCommunity android-studio thunderbird inkscape",
+        "darktable bitwarden org.kde.kate brave-browser",
+        "nextcloud lutris syncthing",
+    )
+    body = f'''<defs><clipPath id="card">{rect(0, 0, 1280, 400, "#000", 12)}</clipPath>
+<linearGradient id="sky" x2="1" y2=".6"><stop stop-color="#1b1e20"/><stop offset=".45" stop-color="#1f2a32"/>
+<stop offset="1" stop-color="#1d5a7c"/></linearGradient>
+<linearGradient id="cast"><stop stop-opacity=".3"/><stop offset="1" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#card)">{rect(0, 0, 1280, 400, "url(#sky)")}
+<path fill="{ACCENT}" opacity=".05" d="M420 0h860v400H820z"/><path fill="{ACCENT}" opacity=".06" d="M760 0h520v400h-120z"/>'''
+    places = [(480 + 160 * column + 80 * row, 80 * row, name)
+              for row, names in enumerate(rows) for column, name in enumerate(names.split())]
+    for x, y, _ in places:
+        body += rect(0, -52, 240, 104, "url(#cast)", 0, f'transform="translate({x} {y}) rotate(45)"')
+    for x, y, name in places:
+        body += icon(name, x - 60, y - 60, 120)
+    body += text("Breezier", 72, 206, 104, "#fcfcfc", 600)
+    body += text("Breeze icon theme for KDE Plasma, expanded", 77, 258, 24, "#eff0f1")
+    body += text("for 3rd-party apps, powered by AI", 77, 292, 24, "#eff0f1")
+    save("banner.svg", 1280, 400, body + "</g>")
+
+
+def launcher(name, theme):
+    apps = """firefox=Firefox google-chrome=Chrome thunderbird=Thunderbird org.telegram.desktop=Telegram
+        discord=Discord signal-desktop=Signal slack=Slack zoom=Zoom steam=Steam vlc=VLC obs=OBS_Studio
+        kdenlive=Kdenlive blender=Blender gimp=GIMP krita=Krita inkscape=Inkscape darktable=darktable
+        audacity=Audacity vscode=VS_Code docker=Docker android-studio=Android_Studio godot=Godot
+        io.dbeaver.DBeaverCommunity=DBeaver opencode=OpenCode libreoffice-writer=Writer obsidian=Obsidian
+        bitwarden=Bitwarden org.kde.dolphin=Dolphin utilities-terminal=Konsole org.kde.kate=Kate""".split()
+    places = """bookmarks=Favorites applications-all-symbolic=All_Applications applications-development-symbolic=Development
+        applications-education-symbolic=Education applications-games-symbolic=Games applications-graphics-symbolic=Graphics
+        applications-internet-symbolic=Internet applications-multimedia-symbolic=Multimedia applications-office-symbolic=Office
+        applications-science-symbolic=Science_&_Math preferences-system-symbolic=Settings applications-system-symbolic=System
+        applications-utilities-symbolic=Utilities""".split()
+    x, y, w, h, side = 20, 14, 840, 580, 196
+    body = frame(x, y, w, h, theme)
+    body += f'<path fill="{theme["header"]}" d="M{x} {y + 50}v-45a5 5 0 0 1 5-5h{w - 10}a5 5 0 0 1 5 5v45z"/>'
+    body += rect(x, y + 50, w, 1, theme["line"], 0, 'opacity=".12"')
+    body += rect(x + side, y + 51, 1, h - 51, theme["line"], 0, 'opacity=".12"')
+    body += icon("start-here-kde", x + 14, y + 14, 22, theme) + text("Breezier", x + 46, y + 30, 14.5, theme["text"], 600)
+    body += rect(x + side + 12.5, y + 9.5, w - side - 25, 31, theme["view"], 5, f'stroke="{theme["accent"]}"')
+    body += icon("edit-find-symbolic", x + side + 21, y + 17, 16, theme) + text("Search…", x + side + 45, y + 30, 13.33, theme["dim"])
+    for i, place in enumerate(places):
+        symbol, label = place.replace("_", " ").split("=")
+        top = y + 61 + i * 39
+        if i == 0:
+            body += rect(x + 8.5, top + .5, side - 17, 33, theme["accent"], 5, f'fill-opacity=".3" stroke="{theme["accent"]}"')
+        body += icon(symbol, x + 18, top + 6, 22, theme) + text(label, x + 50, top + 22, 13.33, theme["text"])
+    for i, app in enumerate(apps):
+        symbol, label = app.replace("_", " ").split("=")
+        left, top = x + side + 12 + i % 6 * 103.5, y + 66 + i // 6 * 102
+        body += icon(symbol, left + 19.75, top, 64, theme)
+        body += text(label, left + 51.75, top + 82, 13.33, theme["text"], anchor=.5)
+    save(name, 880, 620, body)
+
+
+def folders():
+    places = """folder-documents=Documents folder-download=Downloads folder-music=Music
+        folder-pictures=Pictures folder-videos=Videos folder-games=Games folder-git=Projects folder-cloud=Cloud""".split()
+    body = ""
+    for x, theme in (20, DARK), (450, LIGHT | {"accent": "#9b59b6"}):
+        body += window(x, 14, 410, 256, "Home — Dolphin", "org.kde.dolphin", theme)
+        body += f'<path fill="{theme["view"]}" d="M{x} 45h410v220a5 5 0 0 1-5 5h-400a5 5 0 0 1-5-5z"/>'
+        for i, place in enumerate(places):
+            symbol, label = place.split("=")
+            left, top = x + 9 + i % 4 * 98, 58 + i // 4 * 104
+            body += icon(symbol, left + 17, top, 64, theme) + text(label, left + 49, top + 82, 13.33, theme["text"], anchor=.5)
+    save("folders.svg", 880, 296, body)
+
+
+def installer():
+    """The screens of install.sh, with its own texts and colors."""
+    source = (ROOT / "install.sh").read_text()
+
+    def array(pattern):
+        return shlex.split(re.search(pattern + r"=?\(([^\n]*?|\n.*?\n)\)( ;;)?\n", source, re.S)[1])
+
+    codes, languages, art = array("codes"), array("languages"), array("art")
+    label = array(r" 0\) text")
+    stops = array("stops")
+    colors = [f'rgb({",".join(stops[i:i + 3])})' for i in range(0, len(stops), 3)]
+    white, dim, green = "#fcfcfc", "#7f8c8d", "#2ecc71"
+    cell, line, left, top = 8.4, 19, 32, 58
+    seconds = 17
+    styles, body = "", ""
+
+    def put(column, row, string, fill, weight=400):
+        glyphs = "".join(outline(char, left + (column + i) * cell, top + row * line + 15, 14, weight, family="Noto Sans Mono,Hack")
+                         for i, char in enumerate(string) if char != " ")
+        return f'<path fill="{fill}" d="{glyphs}"/>'
+
+    def blocks(column, row, count, fill, opacity=1):
+        return rect(number(left + column * cell), top + row * line, number(count * cell), line, fill, 0, f'opacity="{opacity}"')
+
+    def show(start, end, content):
+        nonlocal styles, body
+        n = styles.count("@") + 1
+        first = "visible" if start == 0 else "hidden"
+        styles += (f"@keyframes f{n}{{0%{{visibility:{first}}}{start / seconds:.2%}{{visibility:visible}}"
+                   f"{end / seconds:.2%}{{visibility:{'visible' if end == seconds else 'hidden'}}}}}#f{n}{{animation-name:f{n}}}")
+        body += f'<g id="f{n}" class="{"last" if end == seconds else ""}">{content}</g>'
+
+    gradients = ""
+    for name, column, row, across, down in ("art", 2, 1, 1, 2), ("codes", 2, 11, 1.5, 0), ("items", 2, 11, 0, 6), ("bar", 9, 9, 2, 0):
+        dx, dy = across / cell / 72, down / line / 72
+        dx, dy = dx / (dx * dx + dy * dy), dy / (dx * dx + dy * dy)
+        x, y = left + column * cell, top + row * line
+        gradients += (f'<linearGradient id="{name}-still" gradientUnits="userSpaceOnUse" spreadMethod="repeat" '
+                      f'x1="{x:.2f}" y1="{y:.2f}" x2="{x + dx:.2f}" y2="{y + dy:.2f}">'
+                      + "".join(f'<stop offset="{i / 6:.3f}" stop-color="{color}"/>' for i, color in enumerate(colors + colors[:1]))
+                      + f'</linearGradient><linearGradient id="{name}" href="#{name}-still"><animateTransform '
+                      f'attributeName="gradientTransform" type="translate" to="{-dx:.2f} {-dy:.2f}" dur="8.64s" '
+                      'repeatCount="indefinite"/></linearGradient>')
+
+    def menu(start, title, items, states):
+        end = start + sum(seconds for _, seconds in states)
+        content = put(2, 9, title, white, 700)
+        for i, (item, note) in enumerate(items):
+            content += put(6, 11 + i, item, white) + put(6 + len(item), 11 + i, note, dim)
+            content += blocks(2, 11 + i, .5, "url(#items)")
+        content += put(2, 12 + len(items), f"↑ ↓ {label[12]}   Enter {label[13]}   q {label[14]}", dim)
+        show(start, end, content)
+        for i, duration in states:
+            show(start, start + duration, blocks(2, 11 + i, 60, "#232629", 1) + blocks(2, 11 + i, .5, "url(#items)")
+                 + put(4, 11 + i, "❯ " + items[i][0], "url(#items)", 700) + put(6 + len(items[i][0]), 11 + i, items[i][1], dim))
+            start += duration
+        return end
+
+    outline("█", 0, 0, 14, 700, family="Noto Sans Mono")
+    _, high, _, low = context.path_extents()
+    first, tall = top + line, low - high
+    glyphs = "".join(outline(row, left + 2 * cell, first + i * tall - high, 14, 700, family="Noto Sans Mono")
+                     for i, row in enumerate(art))
+    # The font leaves gaps between lines that Konsole does not
+    stretch = line / tall
+    body += f'<path fill="url(#art)" transform="translate(0 {first - first * stretch:.3f}) scale(1 {stretch:.4f})" d="{glyphs}"/>'
+    body += put(2, 7, "Breeze icons for KDE Plasma, expanded for 3rd-party apps", dim)
+
+    content = put(2, 9, "Choose your language", white, 700)
+    content += "".join(put(2 + i * 4, 11, code, "url(#codes)") for i, code in enumerate(codes))
+    content += put(2, 15, f"← → {label[12]}   Enter {label[13]}   q {label[14]}", dim)
+    now = 0
+    states = (0, 1.1), (1, .5), (2, .5), (3, .5), (2, .3), (1, .3), (0, .7)
+    show(0, sum(duration for _, duration in states), content)
+    for i, duration in states:
+        show(now, now + duration, blocks(1 + i * 4, 11, 4, "url(#codes)") + put(2 + i * 4, 11, codes[i], "#232629", 700)
+             + put(2, 13, f"❯ {languages[i]}", "url(#codes)", 700))
+        now += duration
+    now = menu(now, label[0], [("Dark    ", label[1]), ("Light   ", label[2]), (label[3], ""), (label[4], "")],
+               [(0, .9), (1, .5), (2, .9)])
+    now = menu(now, label[5], [("Dark", ""), ("Light", ""), (label[7], "")], [(0, 1.2)])
+    for row, variant in enumerate(("Dark", "Light"), 9):
+        show(now, seconds, put(2, row, variant, white))
+        for step in range(13):
+            filled = 32 * step // 12
+            end = seconds if step == 12 else now + .14
+            show(now, end, (blocks(9, row, filled, "url(#bar)") if filled else "")
+                 + (blocks(9 + filled, row, 32 - filled, dim, .3) if filled < 32 else "")
+                 + put(42, row, f"{100 * step // 12:3}%", white)
+                 + (put(48, row, f"✓ {label[8]}", green) if step == 12 else ""))
+            now += .14
+    show(now + .3, seconds, put(2, 12, "✓", green) + put(4, 12, label[9], white))
+
+    fills = "".join(f'[fill="url(#{name})"]{{fill:url(#{name}-still)}}' for name in ("art", "codes", "items", "bar"))
+    styles = (f"g[id]{{visibility:hidden;animation:{seconds}s step-end infinite}}g.last{{visibility:visible}}{styles}"
+              f"@media(prefers-reduced-motion){{g[id]{{animation:none}}{fills}}}")
+    chrome = window(20, 14, 640, 388, "breezier : install.sh — Konsole", "utilities-terminal", DARK)
+    chrome += '<path fill="#232629" d="M20 45h640v352a5 5 0 0 1-5 5h-630a5 5 0 0 1-5-5z"/>'
+    save("install.svg", 680, 428, f"<style>{styles}</style><defs>{gradients}</defs>{chrome}{body}")
+
+
+def languages():
+    for code, label in ("en", "English"), ("es", "Español"):
+        for suffix, fill, border in ("", "#31363b", "#5f6468"), ("-on", "#1e5774", ACCENT):
+            save(f"lang-{code}{suffix}.svg", 104, 34, rect(.5, .5, 103, 33, fill, 5, f'stroke="{border}"')
+                 + text(label, 52, 22, 14, "#fcfcfc", 500, .5))
+
+
+banner()
+launcher("apps-dark.svg", DARK)
+launcher("apps-light.svg", LIGHT)
+folders()
+installer()
+languages()
