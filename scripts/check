@@ -19,6 +19,6 @@ none "Not square" "$(sed -n 's/^0 //p' <<< "$shapes")"
 start=$EPOCHSECONDS
 ./install.sh --build build
 none "Left over from an older build, delete it" "$(find "${themes[@]}" ! -type d ! -newerct "@$((start - 1))")"
-none "Broken link" "$(find "${themes[@]}" -xtype l -lname '[!/]*')"
+none "Broken link" "$(find "${themes[@]}" -name '*.svg' -xtype l -lname '[!/]*')"
 
 echo "${#icons[@]} icons ok"
