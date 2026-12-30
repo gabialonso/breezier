@@ -33,6 +33,34 @@ for icon in "$chameleon"/{dark,light}/{*/symbolic/*,{actions,status}/{16,22,24,3
         fi
     done
 done
+
+# Names that Breeze lacks but has a drawing for
+for level in {0..10}; do
+    printf -v icon '../22/battery-%03d' "${level}0"
+    ln -sf "$icon.svg" "status/symbolic/battery-level-${level/#0/}0-symbolic.svg"
+    ln -sf "$icon-charging.svg" "status/symbolic/battery-level-${level/#0/}0-charging-symbolic.svg"
+done
+ln -sf ../22/battery-100-charging.svg status/symbolic/battery-level-100-charged-symbolic.svg
+
+# The balanced mode shows the plain battery instead of a speedometer
+for size in 16 22 24 32 symbolic; do
+    art=$size
+    if [[ $size == symbolic ]]; then art=22; fi
+    for icon in "status/$art"/battery-{000,010,020,030,040,050,060,070,080,090,100}{,-charging}.svg; do
+        name=${icon##*/}
+        ln -sf "../$art/$name" "status/$size/${name%.svg}-profile-balanced.svg"
+        ln -sf "../$art/$name" "status/$size/${name%.svg}-profile-balanced-symbolic.svg"
+    done
+    ln -sf "../$art/battery-100-charging.svg" "status/$size/battery-profile-balanced.svg"
+    ln -sf "../$art/battery-100-charging.svg" "status/$size/battery-profile-balanced-symbolic.svg"
+done
+for size in 16 22; do
+    ln -sf folder-development.svg "places/$size/folder-projects.svg"
+    for folder in "$chameleon/dark/places/$size"/folder-*-open.svg; do
+        name=${folder##*/}
+        if [[ -e places/$size/${name/-open/} ]]; then ln -sf "${name/-open/}" "places/$size/$name"; fi
+    done
+done
 cd "$chameleon/.."
 
 if [[ -d upstream/breeze ]]; then mv upstream/breeze "$tmp/breeze.old"; fi
