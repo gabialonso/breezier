@@ -2,6 +2,7 @@ SHELL := bash
 name := breeze-chameleon-extras
 themes := build/$(name)-dark build/$(name)-light
 new := $(sort $(wildcard icons/new/*.svg))
+shown := $(filter-out %.polaris360.svg,$(new))
 all := $(new) $(sort $(wildcard icons/restored/*.svg))
 icons := $(or $(XDG_DATA_HOME),$(HOME)/.local/share)/icons
 
@@ -28,7 +29,7 @@ check: build
 
 preview:
 	for z in 128 48 32 22; do \
-		magick montage -background '#1b1e20' -density 384 $(new) -resize $${z}x$$z -geometry 136x$$((z + 16)) -tile x1 miff:-; \
+		magick montage -background '#1b1e20' -density 384 $(shown) -resize $${z}x$$z -geometry 136x$$((z + 16)) -tile x1 miff:-; \
 	done | magick - -append +repage docs/preview.png
 
 install: build

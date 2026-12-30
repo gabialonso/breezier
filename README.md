@@ -21,7 +21,7 @@ This is a fork of [Breeze Chameleon](https://github.com/L4ki/Breeze-Chameleon-Ic
 - **Fixed names.** Some icons existed under a name the app does not use, or pointed to a different app.
 - **Icons on request.** [Ask for yours](../../issues/new?template=icon-request.yml).
 
-<img src="docs/preview.png" width="100%" alt="The new icons at 128, 48, 32 and 22 pixels">
+<img src="docs/preview.png" alt="The new icons at 128, 48, 32 and 22 pixels">
 
 ## Install
 
