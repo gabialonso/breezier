@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="64"
+   height="64"
+   version="1.1"
+   id="svg6"
+   sodipodi:docname="oracle-sqldeveloper.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6" />
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="11.90625"
+     inkscape:cx="32.041995"
+     inkscape:cy="32"
+     inkscape:window-width="1920"
+     inkscape:window-height="1002"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg6" />
+  <circle
+     cx="32"
+     cy="32"
+     r="27"
+     fill="#f0f0f0"
+     style="paint-order:stroke fill markers;fill:#f1f1f1;fill-opacity:1"
+     id="circle1" />
+  <g
+     transform="translate(12.923 13.538)scale(2.3259)"
+     id="g4">
+    <path
+       fill="#e6e6e6"
+       d="M1.323 10.319v3.175a6.879 1.587 0 0 0 6.879 1.587 6.879 1.587 0 0 0 6.879-1.587v-3.175z"
+       id="path1"
+       style="fill:#cbcbcb;fill-opacity:1" />
+    <ellipse
+       cx="8.202"
+       cy="10.319"
+       fill="#ccc"
+       rx="6.879"
+       ry="1.587"
+       id="ellipse1"
+       style="fill:#a4a4a4;fill-opacity:1" />
+    <path
+       fill="#e6e6e6"
+       d="M1.323 6.35v3.175a6.879 1.587 0 0 0 6.879 1.587 6.879 1.587 0 0 0 6.879-1.587V6.35z"
+       id="path2"
+       style="fill:#cecece;fill-opacity:1" />
+    <ellipse
+       cx="8.202"
+       cy="6.35"
+       fill="#ccc"
+       rx="6.879"
+       ry="1.587"
+       id="ellipse2"
+       style="fill:#9d9d9d;fill-opacity:1" />
+    <path
+       fill="#e6e6e6"
+       d="M1.323 2.381v3.175a6.88 1.587 0 0 0 6.879 1.588 6.88 1.587 0 0 0 6.88-1.588V2.381z"
+       id="path3"
+       style="fill:#d7d7d7;fill-opacity:1" />
+    <ellipse
+       cx="8.202"
+       cy="2.381"
+       fill="#ccc"
+       rx="6.879"
+       ry="1.587"
+       id="ellipse3"
+       style="fill:#afafaf;fill-opacity:1" />
+    <path
+       fill="#fff"
+       d="M1.852 2.988v3.178a6.88 1.587 0 0 0 .53.233V3.226a6.88 1.587 0 0 1-.53-.238m0 3.969v3.177a6.88 1.587 0 0 0 .53.234V7.195a6.88 1.587 0 0 1-.53-.238m0 3.968v3.178a6.88 1.587 0 0 0 .53.233v-3.172a6.88 1.587 0 0 1-.53-.239m.794-7.611v3.175a6.88 1.587 0 0 0 1.323.318V3.63a6.88 1.587 0 0 1-1.323-.316m0 3.969v3.175a6.88 1.587 0 0 0 1.323.317V7.6a6.88 1.587 0 0 1-1.323-.316zm0 3.968v3.176a6.88 1.587 0 0 0 1.323.317v-3.177a6.88 1.587 0 0 1-1.323-.316"
+       opacity=".35"
+       id="path4" />
+  </g>
+  <path
+     fill="#57d747"
+     d="M51.001 42a8 7.95 0 1 1-16 0 8 7.95 0 1 1 16 0"
+     id="path5" />
+  <path
+     fill="#fff"
+     d="m47.801 42.052-8 4v-8l4 2z"
+     id="path6" />
+</svg>
