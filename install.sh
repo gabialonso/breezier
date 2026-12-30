@@ -7,92 +7,113 @@ icons=${XDG_DATA_HOME:-$HOME/.local/share}/icons
 
 build() {
     local variant=$1 theme=$2/$name-$1
-    mkdir -p "$theme"
-    cp -a --remove-destination "upstream/$variant/." "$theme/"
-    cp --remove-destination icons/*/*.svg "$theme/apps/48/"
-    sed -i -E "s/^(Name[^=]*)=.*/\1=Breeze Chameleon Extras ${variant^}/
-        s/^(Comment[^=]*)=.*/\1=Breeze icons for KDE Plasma, expanded for third-party apps/
-        s/^Inherits=.*/Inherits=breeze,hicolor/" "$theme/index.theme"
+    mkdir -p "$theme" &&
+        cp -av --remove-destination "upstream/$variant/." "$theme/" &&
+        cp -v --remove-destination icons/*/*.svg "$theme/apps/48/" &&
+        sed -i -E "s/^(Name[^=]*)=.*/\1=Breeze Chameleon Extras ${variant^}/
+            s/^(Comment[^=]*)=.*/\1=Breeze icons for KDE Plasma, expanded for third-party apps/
+            s/^Inherits=.*/Inherits=breeze,hicolor/" "$theme/index.theme"
 }
 
 if [[ ${1:-} == --build ]]; then
-    build dark "${2:?}"
-    build light "$2"
+    build dark "${2:?}" > /dev/null
+    build light "$2" > /dev/null
     exit
 fi
 
 if [[ ! -t 0 || ! -t 1 ]]; then
-    echo "Run ./install.sh in a terminal. / Ejecuta ./install.sh en una terminal." >&2
+    echo "Run ./install.sh in a terminal." >&2
     exit 1
 fi
 
-blue=$'\e[38;2;61;174;233m' green=$'\e[38;2;39;174;96m' red=$'\e[38;2;237;21;21m'
-bold=$'\e[1m' dim=$'\e[2m' off=$'\e[0m'
+export LC_ALL=C.UTF-8
 
-english() {
-    slogan="Breeze icons for KDE Plasma, expanded for 3rd-party apps"
-    keys="↑ ↓ move   Enter choose   q quit"
-    ask_version="Which version do you want?"
-    dark="Dark    for dark color schemes"
-    light="Light   for light color schemes"
-    both="Both"
-    language="Cambiar a español"
-    quit="Quit"
-    ask_apply="Use it now?"
-    yes="Yes"
-    no="No, only install it"
-    copying="Copying the icons"
-    copied="Installed in"
-    applied="Icons applied. If an app still shows the old ones, open it again."
-    manual="Choose it in System Settings → Icons."
-    failed="Could not install the icons:"
+codes=(ᴇɴ ᴇꜱ ᴘᴛ ꜰʀ ᴅᴇ ɪᴛ ᴘʟ ᴛʀ ʀᴜ ᴢʜ ᴊᴀ)
+languages=(English Español "Português (Brasil)" Français Deutsch Italiano Polski Türkçe Русский 简体中文 日本語)
+
+translate() {
+    case $1 in
+        0) text=("Which version do you want?" "for dark color schemes" "for light color schemes" "Both" "Change language" "Use the icons now?" "Yes" "No, only install them" "Installed" "Icons applied. If an app still shows the old ones, open it again." "Choose them in System Settings → Icons." "Could not install the icons:" "move" "choose" "quit") ;;
+        1) text=("¿Qué versión quieres?" "para esquemas de color oscuros" "para esquemas de color claros" "Las dos" "Cambiar idioma" "¿Usar los íconos ahora?" "Sí" "No, solo instalarlos" "Instalado" "Íconos aplicados. Si alguna app muestra los anteriores, vuelve a abrirla." "Elígelos en Preferencias del sistema → Iconos." "No se pudieron instalar los íconos:" "mover" "elegir" "salir") ;;
+        2) text=("Qual versão você quer?" "para esquemas de cores escuros" "para esquemas de cores claros" "As duas" "Mudar idioma" "Usar os ícones agora?" "Sim" "Não, só instalar" "Instalado" "Ícones aplicados. Se algum app ainda mostrar os antigos, abra-o de novo." "Escolha-os em Configurações do sistema → Ícones." "Não foi possível instalar os ícones:" "mover" "escolher" "sair") ;;
+        3) text=("Quelle version voulez-vous ?" "pour les couleurs sombres" "pour les couleurs claires" "Les deux" "Changer de langue" "Utiliser les icônes maintenant ?" "Oui" "Non, seulement les installer" "Installé" "Icônes appliquées. Si une application affiche encore les anciennes, rouvrez-la." "Choisissez-les dans Configuration du système → Icônes." "Impossible d'installer les icônes :" "déplacer" "choisir" "quitter") ;;
+        4) text=("Welche Version möchtest du?" "für dunkle Farbschemata" "für helle Farbschemata" "Beide" "Sprache ändern" "Symbole jetzt verwenden?" "Ja" "Nein, nur installieren" "Installiert" "Symbole angewendet. Zeigt eine App noch die alten, öffne sie neu." "Wähle sie unter Systemeinstellungen → Symbole." "Die Symbole konnten nicht installiert werden:" "bewegen" "wählen" "beenden") ;;
+        5) text=("Quale versione vuoi?" "per schemi di colore scuri" "per schemi di colore chiari" "Entrambe" "Cambia lingua" "Usare le icone adesso?" "Sì" "No, solo installarle" "Installato" "Icone applicate. Se un'app mostra ancora quelle vecchie, riaprila." "Sceglile in Impostazioni di sistema → Icone." "Impossibile installare le icone:" "sposta" "scegli" "esci") ;;
+        6) text=("Którą wersję chcesz?" "do ciemnych schematów kolorów" "do jasnych schematów kolorów" "Obie" "Zmień język" "Użyć ikon teraz?" "Tak" "Nie, tylko zainstaluj" "Zainstalowano" "Ikony zastosowane. Jeśli aplikacja pokazuje stare, otwórz ją ponownie." "Wybierz je w Ustawienia systemowe → Ikony." "Nie udało się zainstalować ikon:" "ruch" "wybierz" "wyjdź") ;;
+        7) text=("Hangi sürümü istiyorsunuz?" "koyu renk şemaları için" "açık renk şemaları için" "İkisi de" "Dili değiştir" "Simgeler şimdi kullanılsın mı?" "Evet" "Hayır, yalnızca kur" "Kuruldu" "Simgeler uygulandı. Bir uygulama eskileri gösteriyorsa yeniden açın." "Sistem Ayarları → Simgeler bölümünden seçin." "Simgeler kurulamadı:" "gezin" "seç" "çık") ;;
+        8) text=("Какую версию установить?" "для тёмных цветовых схем" "для светлых цветовых схем" "Обе" "Сменить язык" "Использовать значки сейчас?" "Да" "Нет, только установить" "Установлено" "Значки применены. Если приложение показывает старые, откройте его заново." "Выберите их в Параметры системы → Значки." "Не удалось установить значки:" "перемещение" "выбор" "выход") ;;
+        9) text=("您想要哪个版本？" "适合深色配色方案" "适合浅色配色方案" "两个都要" "更改语言" "现在使用这些图标吗？" "是" "否，仅安装" "已安装" "图标已应用。如果某个应用仍显示旧图标，请重新打开它。" "请在 系统设置 → 图标 中选择。" "无法安装图标：" "移动" "选择" "退出") ;;
+        10) text=("どのバージョンにしますか？" "暗い配色向け" "明るい配色向け" "両方" "言語を変更" "今すぐアイコンを使いますか？" "はい" "いいえ、インストールのみ" "インストール済み" "アイコンを適用しました。古いアイコンが残るアプリは開き直してください。" "システム設定 → アイコン で選択してください。" "アイコンをインストールできませんでした：" "移動" "選択" "終了") ;;
+    esac
 }
 
-spanish() {
-    slogan="Íconos Breeze para KDE Plasma, ampliados para apps de terceros"
-    keys="↑ ↓ mover   Enter elegir   q salir"
-    ask_version="¿Qué versión quieres?"
-    dark="Dark    para esquemas de color oscuros"
-    light="Light   para esquemas de color claros"
-    both="Las dos"
-    language="Switch to English"
-    quit="Salir"
-    ask_apply="¿Quieres usarlos ahora?"
-    yes="Sí"
-    no="No, solo instalarlos"
-    copying="Copiando los íconos"
-    copied="Instalados en"
-    applied="Íconos aplicados. Si alguna app muestra los anteriores, vuelve a abrirla."
-    manual="Elígelos en Preferencias del sistema → Iconos."
-    failed="No se pudieron instalar los íconos:"
-}
+bold=$'\e[1m' dim=$'\e[38;2;127;140;141m' white=$'\e[38;2;252;252;252m'
+green=$'\e[38;2;46;204;113m' red=$'\e[38;2;237;21;21m' blue=$'\e[38;2;61;174;233m' off=$'\e[0m'
+
+stops=(61 174 233 26 188 156 120 214 75 253 188 75 233 100 140 155 89 182)
+hue=()
+for ((i = 0; i < 6; i++)); do
+    for ((j = 0; j < 12; j++)); do
+        color=
+        for ((k = 0; k < 3; k++)); do
+            a=${stops[i * 3 + k]} b=${stops[(i + 1) % 6 * 3 + k]}
+            color+=";$((a + (b - a) * j / 12))"
+        done
+        hue+=($'\e[38;2'"${color}m")
+    done
+done
+
+art=(
+    "╔╗ ╦═╗╔═╗╔═╗╔═╗╔═╗  ╔═╗╦ ╦╔═╗╔╦╗╔═╗╦  ╔═╗╔═╗╔╗╔"
+    "╠╩╗╠╦╝║╣ ║╣ ╔═╝║╣   ║  ╠═╣╠═╣║║║║╣ ║  ║╣ ║ ║║║║"
+    "╚═╝╩╚═╚═╝╚═╝╚═╝╚═╝  ╚═╝╩ ╩╩ ╩╩ ╩╚═╝╩═╝╚═╝╚═╝╝╚╝"
+)
+phase=0
 
 header() {
-    printf '\e[H\e[2J\n  %s\n  %s\n\n' "$blue$bold◆ Breeze Chameleon Extras$off" "$dim$slogan$off"
+    local row x
+    screen=$'\e[H\e[K\n'
+    for row in "${art[@]}"; do
+        screen+="  $bold"
+        for ((x = 0; x < ${#row}; x++)); do screen+=${hue[(x + phase) % 72]}${row:x:1}; done
+        screen+="$off"$'\e[K\n'
+    done
+    screen+="  $bold${white}E X T R A S$off  ${dim}Breeze icons, expanded for 3rd-party apps$off"$'\e[K\n\e[K\n'
+}
+
+read_key() {
+    local rest='' status=0
+    IFS= read -rsn1 -t 0.12 key || status=$?
+    if ((status > 128)); then
+        phase=$(((phase + 1) % 72))
+        return 1
+    elif ((status)); then
+        exit 1
+    fi
+    if [[ $key == $'\e' ]]; then
+        read -rsn2 -t 0.05 rest || true
+        key+=$rest
+    fi
 }
 
 menu() {
-    local title=$1 key rest i
+    local title=$1 i color
     shift
     choice=0
-    header
-    printf '  %s\n\n\e[s' "$bold$title$off"
     while true; do
-        printf '\e[u'
+        header
+        screen+="  $bold$white$title$off"$'\e[K\n\e[K\n'
         for ((i = 0; i < $#; i++)); do
+            color=${hue[(i * 6 + phase) % 72]}
             if ((i == choice)); then
-                printf '\e[K  %s\n' "$blue$bold❯ ${*:i+1:1}$off"
+                screen+="  $color$bold▌ ❯ ${*:i+1:1}$off"$'\e[K\n'
             else
-                printf '\e[K    %s\n' "${*:i+1:1}"
+                screen+="  $color▌$off   ${*:i+1:1}"$'\e[K\n'
             fi
         done
-        printf '\n  %s' "$dim$keys$off"
-        IFS= read -rsn1 key || exit 1
-        if [[ $key == $'\e' ]]; then
-            rest=
-            read -rsn2 -t 0.05 rest || true
-            key+=$rest
-        fi
+        printf '%s\e[K\n  %s\e[K\e[J' "$screen" "$dim↑ ↓ ${text[12]}   Enter ${text[13]}   q ${text[14]}$off"
+
+        read_key || continue
         case $key in
             $'\e[A' | $'\eOA' | k) choice=$(((choice + $# - 1) % $#)) ;;
             $'\e[B' | $'\eOB' | j) choice=$(((choice + 1) % $#)) ;;
@@ -103,20 +124,61 @@ menu() {
     done
 }
 
-copy() {
-    local variant=$1 frames=(⠋ ⠙ ⠹ ⠸ ⠼ ⠴ ⠦ ⠧ ⠇ ⠏) i=0 job error
-    error=$(mktemp)
-    build "$variant" "$icons" 2> "$error" &
-    job=$!
-    while kill -0 "$job" 2> /dev/null; do
-        printf '\r  %s %s' "$blue${frames[i++ % 10]}$off" "$copying (${variant^})"
-        sleep 0.08
+choose_language() {
+    local i color
+    translate 0
+    choice=0
+    while true; do
+        header
+        screen+="  $bold${white}Choose your language$off"$'\e[K\n\e[K\n '
+        for ((i = 0; i < ${#codes[@]}; i++)); do
+            color=${hue[(i * 6 + phase) % 72]}
+            if ((i == choice)); then
+                screen+="$color$bold"$'\e[7m'" ${codes[i]} $off"
+            else
+                screen+="$color ${codes[i]} $off"
+            fi
+        done
+        screen+=$'\e[K\n\e[K\n'"  ${hue[(choice * 6 + phase) % 72]}$bold❯ ${languages[choice]}$off"$'\e[K\n'
+        printf '%s\e[K\n  %s\e[K\e[J' "$screen" "$dim← → ${text[12]}   Enter ${text[13]}   q ${text[14]}$off"
+
+        read_key || continue
+        case $key in
+            $'\e[D' | $'\eOD' | $'\e[A' | $'\eOA' | h) choice=$(((choice + ${#codes[@]} - 1) % ${#codes[@]})) ;;
+            $'\e[C' | $'\eOC' | $'\e[B' | $'\eOB' | l) choice=$(((choice + 1) % ${#codes[@]})) ;;
+            '') break ;;
+            q | $'\e') exit 0 ;;
+        esac
     done
-    if ! wait "$job"; then
-        printf '\r\e[K  %s\n\n%s\n' "$red✗ $failed$off" "$(< "$error")"
+    translate "$choice"
+}
+
+bar() {
+    local filled=$(($2 * 32 / $3)) x line=
+    for ((x = 0; x < 32; x++)); do
+        if ((x < filled)); then line+=${hue[(x * 2 + phase) % 72]}█; else line+=${dim}░; fi
+    done
+    printf '\r  %-6s%s %s%3d%%%s' "$1" "$line" "$white" $(($2 * 100 / $3)) "$off"
+}
+
+progress() {
+    local label=$1 total=$2 count=0 line
+    while IFS= read -r line; do
+        if [[ $line == \'* ]] && ((++count % 400 == 0 && count < total)); then bar "$label" "$count" "$total"; fi
+    done
+}
+
+copy() {
+    local label=${1^} total error
+    total=$(find "upstream/$1" | wc -l)
+    error=$(mktemp)
+    bar "$label" 0 "$total"
+    if ! build "$1" "$icons" 2> "$error" | progress "$label" "$total"; then
+        printf '\r\e[K  %s\n\n%s\n' "$red✗ ${text[11]}$off" "$(< "$error")"
         exit 1
     fi
-    printf '\r\e[K  %s %s\n' "$green✓$off" "$copied ${icons/#$HOME/\~}/$name-$variant"
+    bar "$label" "$total" "$total"
+    printf '  %s\n' "$green✓ ${text[8]}$off"
 }
 
 apply() {
@@ -124,48 +186,43 @@ apply() {
     for tool in /usr/libexec/plasma-changeicons /usr/lib/plasma-changeicons /usr/lib/*/libexec/plasma-changeicons; do
         if [[ -x $tool ]] && "$tool" "$name-$1" &> /dev/null; then
             dbus-send --session --type=signal /KIconLoader org.kde.KIconLoader.iconChanged int32:0 2> /dev/null || true
-            printf '  %s %s\n' "$green✓$off" "$applied"
-            return
+            return 0
         fi
     done
-    printf '  %s %s\n' "$blue→$off" "$manual"
+    return 1
 }
 
-trap 'printf "\e[?25h\n"' EXIT
+trap 'printf "%s\e[?25h\n" "$off"' EXIT
 trap 'exit 130' INT
-printf '\e[?25l'
+printf '\e[?25l\e[2J'
 
-case ${LC_ALL:-${LC_MESSAGES:-${LANG:-}}} in
-    es*) spanish ;;
-    *) english ;;
-esac
-
+choose_language
 while true; do
-    menu "$ask_version" "$dark" "$light" "$both" "$language" "$quit"
+    menu "${text[0]}" "Dark    $dim${text[1]}$off" "Light   $dim${text[2]}$off" "${text[3]}" "${text[4]}"
     case $choice in
         0) variants=(dark) ;;
         1) variants=(light) ;;
         2) variants=(dark light) ;;
-        3) if [[ $quit == Quit ]]; then spanish; else english; fi; continue ;;
-        4) exit 0 ;;
+        3) choose_language; continue ;;
     esac
     break
 done
 
 if ((${#variants[@]} == 2)); then
-    menu "$ask_apply" "Dark" "Light" "$no"
+    menu "${text[5]}" "Dark" "Light" "${text[7]}"
     answers=(dark light "")
 else
-    menu "$ask_apply" "$yes" "$no"
+    menu "${text[5]}" "${text[6]}" "${text[7]}"
     answers=("${variants[0]}" "")
 fi
 use=${answers[choice]}
 
 header
+printf '%s\e[J' "$screen"
 mkdir -p "$icons"
 for variant in "${variants[@]}"; do copy "$variant"; done
-if [[ $use ]]; then
-    apply "$use"
+if [[ $use ]] && apply "$use"; then
+    printf '\n  %s\n' "$green✓$off ${text[9]}"
 else
-    printf '  %s %s\n' "$blue→$off" "$manual"
+    printf '\n  %s\n' "$blue→$off ${text[10]}"
 fi

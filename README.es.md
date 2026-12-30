@@ -35,10 +35,10 @@ cd breeze-chameleon-extras
 ```
 
 <div align="center">
-<img src="docs/install-es.png" width="560" alt="El instalador pregunta qué versión quieres: Dark, Light o las dos">
+<img src="docs/install.webp" width="620" alt="El instalador: eliges el idioma, eliges Dark, Light o las dos, y ves cómo se instalan los íconos">
 </div>
 
-El instalador nunca pide permisos de administrador. Copia los íconos a `~/.local/share/icons` y, si quieres, los aplica.
+El instalador está en 11 idiomas y nunca pide permisos de administrador. Copia los íconos a `~/.local/share/icons` y, si quieres, los aplica.
 
 > [!NOTE]
 > Probado en Plasma 6.8 (Fedora 45). Otras versiones 6.x deberían funcionar, pero no están probadas.

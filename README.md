@@ -35,10 +35,10 @@ cd breeze-chameleon-extras
 ```
 
 <div align="center">
-<img src="docs/install-en.png" width="560" alt="The installer asks which version you want: Dark, Light or both">
+<img src="docs/install.webp" width="620" alt="The installer: choose a language, choose Dark, Light or both, and watch the icons install">
 </div>
 
-The installer never asks for root. It copies the icons to `~/.local/share/icons` and, if you want, applies them.
+The installer speaks 11 languages and never asks for root. It copies the icons to `~/.local/share/icons` and, if you want, applies them.
 
 > [!NOTE]
 > Tested on Plasma 6.8 (Fedora 45). Other 6.x versions should work, but are untested.

@@ -37,7 +37,7 @@ Run `make check preview` and look at `docs/preview.png`. Compare the icon with t
 - `make sync`: brings the latest Breeze Chameleon from the KDE Store.
 - `make dist`: packs both themes for the KDE Store.
 
-`README.md` and `README.es.md` say the same: change both together. The same goes for the two languages of `install.sh`.
+`README.md` and `README.es.md` say the same: change both together. In `install.sh`, a new text goes in every language of `translate`, in the same order.
 
 ## Commits
 
