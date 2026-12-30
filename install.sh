@@ -7,12 +7,19 @@ icons=${XDG_DATA_HOME:-$HOME/.local/share}/icons
 
 build() {
     local variant=$1 theme=$2/$name-$1
-    mkdir -p "$theme" &&
+    mkdir -p "$theme/categories/symbolic" &&
         cp -av --remove-destination "upstream/$variant/." "$theme/" &&
-        cp -v --remove-destination icons/*/*.svg "$theme/apps/48/" &&
+        cp -v --remove-destination icons/{new,restored}/*.svg "$theme/apps/48/" &&
+        cp -v --remove-destination icons/symbolic/*.svg "$theme/categories/symbolic/" &&
+        ln -sfn symbolic "$theme/categories/symbolic@2x" &&
+        ln -sfn symbolic "$theme/categories/symbolic@3x" &&
         sed -i -E "s/^(Name[^=]*)=.*/\1=Breezier ${variant^}/
             s/^(Comment[^=]*)=.*/\1=Breeze icons for KDE Plasma, expanded for third-party apps/
-            s/^Inherits=.*/Inherits=breeze,hicolor/" "$theme/index.theme"
+            s/^Inherits=.*/Inherits=breeze,hicolor/
+            s|^Directories=|&categories/symbolic,categories/symbolic@2x,categories/symbolic@3x,|" "$theme/index.theme" &&
+        printf '\n[categories/symbolic%s]\nSize=22\nScale=%s\nContext=Categories\nType=Scalable\nMinSize=16\nMaxSize=256\n' \
+            "" 1 @2x 2 @3x 3 >> "$theme/index.theme" &&
+        if [[ $variant == dark ]]; then sed -i "s/#232629/#fcfcfc/" "$theme"/categories/symbolic/*.svg; fi
 }
 
 if [[ ${1:-} == --build ]]; then
