@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.94 -2.94 32.338 32.338">
+  <defs>
+    <style type="text/css" id="current-color-scheme">.ColorScheme-Text { color: #232629; }</style>
+  </defs>
+  <g class="ColorScheme-Text" style="fill:currentColor">
+    <rect x="2.1983447" y="4.1871085" width="9.9269505" height="7.4202018" stroke="currentColor" stroke-width="0.265"/>
+    <path d="M 8.3496831,12.332784 6.0193016,12.332106" stroke="currentColor" stroke-width="0.794" fill="none"/>
+    <path d="m 4.4758708,13.05758 5.4172431,3.4e-5" stroke="currentColor" stroke-width="0.265" fill="none"/>
+    <path d="M 17.342611 2.0525879 L 13.364559 4.9909098 L 17.342611 8.0868449 L 16.773653 5.96191 C 19.184067 6.0944314 20.576546 8.4687878 20.93929 11.603943 L 23.119002 11.603943 C 22.586681 7.2878691 20.025486 4.0282413 16.905428 4.0204264 L 17.342611 2.0525879 z" stroke="currentColor" stroke-width="0.132"/>
+    <path d="m 7.3457166,14.047745 -2.183939,1.23e-4 c -2.97e-4,0.01343 -8.16e-4,0.02646 -0.0011,0.0399 0.0147,5.098626 2.8125329,9.204834 6.3149194,9.213606 l -0.437346,1.968175 3.978051,-2.938321 -3.97805,-3.095936 0.569185,2.124843 C 8.7841906,21.204917 7.3569025,17.974218 7.3457506,14.047738 Z m 4.0752334,9.329264 3.3e-5,-6e-6" stroke="currentColor" stroke-width="0.132"/>
+    <path d="m 25.254351,20.107237 -5.51526,5.69564 -5.392202,-5.69564 h 2.456312 v -7.342481 h 6.05542 v 7.342481 z" stroke="currentColor" stroke-width="0.132"/>
+  </g>
+</svg>

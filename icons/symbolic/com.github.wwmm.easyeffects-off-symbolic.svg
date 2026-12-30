@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 22 22">
+  <defs>
+    <style type="text/css" id="current-color-scheme">.ColorScheme-Text { color: #232629; } .ColorScheme-NegativeText { color: #da4453; }</style>
+  </defs>
+  <g class="ColorScheme-Text" style="fill:currentColor">
+    <rect x="7.5" y="2" width="1" height="12" ry=".5"/>
+    <rect x="12" y="4" width="1" height="8" ry=".5"/>
+    <rect x="3" y="4" width="1" height="8" ry=".5"/>
+    <circle cx="8" cy="5" r="1.5"/>
+    <circle cx="12.5" cy="9" r="1.5"/>
+    <circle cx="3.5" cy="7.5" r="1.5"/>
+  </g>
+  <g class="ColorScheme-NegativeText" style="fill:currentColor">
+    <path d="M 2.0000002,2.7071079 2.7071072,2.0000009 14,13.267024 13.292891,13.999999 Z"/>
+  </g>
+</svg>

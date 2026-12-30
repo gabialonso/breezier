@@ -49,7 +49,7 @@ An AI draws the icon from the app's own logo, following [this guide](AGENTS.md):
 ```text
 icons/new        app icons drawn for this project
 icons/restored   app icons recovered from earlier packs
-icons/symbolic   launcher categories, from Breeze
+icons/symbolic   launcher and tray icons, in one color
 upstream/        Breeze Chameleon, the base, and Breeze's symbolic icons
 docs/            images of this page
 scripts/         checks, previews, packages and upstream sync

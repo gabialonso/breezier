@@ -1,8 +1,8 @@
 # Breezier
 
 - `icons/new`: icons drawn for this project.
-- `icons/restored`: icons recovered or renamed from Breeze Chameleon or Breeze, unchanged.
-- `icons/symbolic`: launcher category icons taken from the original Breeze. One color, with straight thin lines, `currentColor` and the `ColorScheme-Text` class. When Breeze and Chameleon differ, prefer Breeze's own shape: Chameleon's is rounder.
+- `icons/restored`: icons recovered or renamed from Breeze Chameleon or Breeze, unchanged. Flatpak apps ask for their full ID, such as `org.videolan.VLC`.
+- `icons/symbolic`: launcher categories from the original Breeze, tray icons drawn from each app's own monochrome logo, and the battery in each power mode. One color, with straight thin lines, `currentColor` and the `ColorScheme-Text` class. When Breeze and Chameleon differ, prefer Breeze's own shape: Chameleon's is rounder.
 - `upstream/dark` and `upstream/light`: Breeze Chameleon. Never edit them by hand, `scripts/sync-upstream` replaces them.
 - `upstream/breeze`: the symbolic icons of the original Breeze, which go over Chameleon's. Never edit it by hand, `scripts/sync-breeze` replaces it.
 
@@ -13,6 +13,13 @@
 3. Take the logo from [Simple Icons](https://github.com/simple-icons/simple-icons) and use its path as the template. If the app is not there, use the SVG from the project's repository or brand page. Never redraw a logo from memory.
 4. Simple Icons has one color. Take the other colors and the outer shape from the app's own icon.
 5. Note the source in the commit message, and check in Simple Icons whether that logo has its own license or guidelines.
+
+## Before drawing a tray icon
+
+1. Find in the app's source code the name it asks for. If the app sends a picture instead of a name, no theme can change it.
+2. Use the app's own monochrome logo, or Simple Icons. Color is only for a state, such as recording.
+3. The canvas is 22×22 and the glyph takes 16×16.
+4. Plasma draws the percentage over the lower half of the battery. Whatever tells the power mode goes in the upper half.
 
 ## Rules
 
