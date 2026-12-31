@@ -24,4 +24,5 @@ sync() {
 
 sync 1281798 dark "Breeze Chameleon Dark"
 sync 1298508 light "Breeze-Chameleon Light"
+rm -rf "$tmp"
 git status --short upstream | tail -n 20

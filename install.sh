@@ -15,7 +15,7 @@ light_ink() {
 build() {
     local variant=$1 theme=$2/$name-$1 inherits=breeze
     if [[ $variant == dark ]]; then inherits=breeze-dark,breeze; fi
-    mkdir -p "$theme/categories/symbolic" &&
+    rm -rf "$theme" && mkdir -p "$theme/categories/symbolic" &&
         cp -av --remove-destination "upstream/$variant/." "$theme/" &&
         cp -av --remove-destination upstream/breeze/. "$theme/" &&
         if [[ $variant == dark ]]; then cp -av --remove-destination upstream/breeze-dark/. "$theme/"; fi &&

@@ -72,3 +72,4 @@ for folder in breeze breeze-dark; do
     mv "$tmp/$folder" "upstream/$folder"
 done
 echo "$version" > upstream/breeze.version
+rm -rf "$tmp"
