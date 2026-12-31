@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
   <defs>
-    <style type="text/css" id="current-color-scheme">.ColorScheme-Text { color: #232629; } .ColorScheme-PositiveText { color: #27ae60; }</style>
+    <style type="text/css" id="current-color-scheme">.ColorScheme-Text { color: #232629; } .ColorScheme-NeutralText { color: #f67400; } .ColorScheme-PositiveText { color: #27ae60; }</style>
   </defs>
-  <path class="ColorScheme-Text" style="fill:currentColor" fill-rule="evenodd" d="M1 3L20 3L20 9L21 9L21 13L20 13L20 19L1 19zM2 4L2 18L19 18L19 4z"/>
-  <path class="ColorScheme-Text" style="fill:currentColor" fill-rule="evenodd" d="M3 5L7.5 5L7.5 17L3 17z"/>
-  <path class="ColorScheme-PositiveText" style="fill:currentColor" fill-rule="evenodd" d="M10 3C7.5 3 5.5 2.2 5 0 7.7 0 9.5.7 10.3 1.9 11.1.6 13 0 16 0 15.5 2.2 13.5 3 11 3z"/>
+  <path class="ColorScheme-NeutralText" style="fill:currentColor" fill-rule="evenodd" d="M1 3H4V4H2V18H19V4H16V3H20V9H21V13H20V19H1z"/>
+  <path class="ColorScheme-Text" style="fill:currentColor" fill-rule="evenodd" d="M3 5L6 5L6 6L7.5 6L7.5 17L3 17z"/>
+  <path class="ColorScheme-PositiveText" style="fill:currentColor" fill-rule="evenodd" d="M10 5H7L5 3V1H8L10 3zM11 4H14L16 2V0H13L11 2zM10 3H11V10H10z"/>
 </svg>

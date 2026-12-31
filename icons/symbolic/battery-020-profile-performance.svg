@@ -2,7 +2,6 @@
   <defs>
     <style type="text/css" id="current-color-scheme">.ColorScheme-Text { color: #232629; } .ColorScheme-Highlight { color: #3daee9; }</style>
   </defs>
-  <path class="ColorScheme-Text" style="fill:currentColor" fill-rule="evenodd" d="M4.4 3L20.4 3L19.5 9L20.5 9L19.9 13L18.9 13L18 19L2 19zM5.25 4L3.15 18L17.15 18L19.25 4z"/>
-  <path class="ColorScheme-Text" style="fill:currentColor" fill-rule="evenodd" d="M6.1 5L8.5 5L6.7 17L4.3 17z"/>
-  <path class="ColorScheme-Highlight" style="fill:currentColor" fill-rule="evenodd" d="M1 3h2.4v1H1zM0 5h3v1H0zM.8 7h2v1h-2z"/>
+  <path class="ColorScheme-Highlight" style="fill:currentColor" fill-rule="evenodd" d="M1 3L20 3L20 9L21 9L21 13L20 13L20 19L1 19zM2 4L2 18L19 18L19 4z"/>
+  <path class="ColorScheme-Text" style="fill:currentColor" fill-rule="evenodd" d="M3 5L6 5L6 17L3 17z"/>
 </svg>
