@@ -1,21 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
   <defs>
-    <linearGradient id="a" x1="4" x2="44" y1="4" y2="44" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#535a61"/>
-      <stop offset="1" stop-color="#333c45"/>
-    </linearGradient>
-    <linearGradient id="b" x1="24" x2="44" y1="24" y2="44" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#232629"/>
-      <stop offset="1" stop-color="#232629" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="c" x1="24" x2="24" y1="36" y2="11" gradientUnits="userSpaceOnUse">
+    <linearGradient id="a" x1="24" x2="24" y1="45" y2="3" gradientUnits="userSpaceOnUse">
       <stop stop-color="#dcdfe1"/>
       <stop offset="1" stop-color="#fcfcfc"/>
     </linearGradient>
   </defs>
-  <rect width="40" height="40" x="4" y="4" fill="url(#a)" rx="2"/>
-  <path d="M4 41v1a2 2 0 0 0 2 2h36a2 2 0 0 0 2-2v-1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" opacity=".4"/>
-  <path fill="url(#b)" d="m34 11 10 10v21a2 2 0 0 1-2 2H22l-8-8h20z" opacity=".5"/>
-  <path fill="#7f8c8d" d="M19 21h10v10H19z"/>
-  <path fill="url(#c)" fill-rule="evenodd" d="M14 11h20v25H14zm5 5v15h10V16z"/>
+  <path d="M7 4h34v42H7z" opacity=".2"/>
+  <path fill="#333c45" d="M15 11h18v26H15z"/>
+  <path fill="#7f8c8d" d="M15 20h18v17H15z"/>
+  <path fill="url(#a)" fill-rule="evenodd" d="M7 3h34v42H7zm8.5 8.5v25h17v-25z"/>
+  <path fill="#fff" d="M7 3h34v1H7z" opacity=".5"/>
 </svg>
