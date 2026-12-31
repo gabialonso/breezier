@@ -1,11 +1,12 @@
 # Breezier
 
 - `icons/new`: icons drawn for this project.
-- `icons/restored`: icons recovered or renamed from Breeze Chameleon or Breeze, unchanged, plus the KDE Connect and Haruna icons from the apps themselves. Flatpak apps ask for their full ID, such as `org.videolan.VLC`.
+- `icons/restored`: icons recovered or renamed from Breeze Chameleon or Breeze, unchanged, plus the KDE Connect, Haruna, KClock and KWeather icons from the apps themselves. Flatpak apps ask for their full ID, such as `org.videolan.VLC`.
 - `icons/symbolic`: launcher categories from the original Breeze, tray icons drawn from each app's own monochrome logo, and the battery in each power mode. One color, with straight thin lines, `currentColor` and the `ColorScheme-Text` class. When Breeze and Chameleon differ, prefer Breeze's own shape: Chameleon's is rounder.
 - `upstream/dark` and `upstream/light`: Breeze Chameleon. Never edit them by hand, `scripts/sync-upstream` replaces them.
 - `upstream/breeze`: the symbolic icons and the KDE app icons of the original Breeze, which go over Chameleon's. `upstream/breeze-dark` has the app icons that change on dark. Never edit them by hand, `scripts/sync-breeze` replaces them.
-- KDE apps use their original Breeze icon. Dolphin, KWallet and the menu editor keep Chameleon's.
+- KDE apps use their original Breeze icon. KWallet and the menu editor keep Chameleon's.
+- Konsole, System Settings and the other dark tiles in `icons/new` have Breeze's shape with Chameleon's light: a 4 px highlight band at the top and a darker base. Dolphin is Breeze's folder with Chameleon's dolphin, in a fixed blue. It goes only under `org.kde.dolphin`, because other file managers use `system-file-manager`.
 
 ## Before drawing an app icon
 
@@ -33,6 +34,7 @@
 - The canvas is 48×48 and the shape takes 42×42, from 3 to 45.
 - The long shadow starts at the outline of the glyph. It must not cut across the inside of a ring or an open shape.
 - Flatten double borders, bevels and glossy effects.
+- No Mac-style tiles, that is, a logo on a rounded square. If the logo has a shape of its own, that shape is the icon. If it needs a background, use a circle or a square with straight corners.
 - Plain SVG only: no embedded images, text, scripts, filters or external links.
 - Do not add an icon that copies another company's logo for a third-party client. Use the client's own logo.
 

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="26.8943" y1="26.7452" x2="12.7384" y2="2.3331"><stop offset="0.066" stop-color="#8effee"/><stop offset="0.45" stop-color="#c9c7ff"/><stop offset="1" stop-color="#7341ff"/></linearGradient>
+  <radialGradient id="d" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.3558 5.19232) rotate(93.7553) scale(22.4617 28.9668)"><stop offset=".403" stop-color="#6d4aff"/><stop offset=".994" stop-color="#00f0c3"/></radialGradient>
+  <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="26" y1="22" x2="38" y2="34"><stop offset="0" stop-color="#1b1340"/><stop offset="1" stop-color="#1b1340" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path d="M15.8369 26.7462C16.673 28.2493 18.8202 28.3307 19.7694 26.8953L28.6208 13.511C29.5594 12.0916 28.6613 10.1886 26.9616 9.99524L9.56399 8.01572C7.70916 7.80467 6.3885 9.76048 7.29068 11.3824z" fill="#000" opacity="0.2" transform="translate(-10.377 -9.317) scale(1.90978)"/>
+ <path d="M15.8369 26.7462C16.673 28.2493 18.8202 28.3307 19.7694 26.8953L28.6208 13.511C29.5594 12.0916 28.6613 10.1886 26.9616 9.99524L9.56399 8.01572C7.70916 7.80467 6.3885 9.76048 7.29068 11.3824z" fill="url(#b)" transform="translate(-10.377 -10.317) scale(1.90978)"/>
+ <path d="M23.84 33.55L26.08 30.16L21.68 29.66L23.84 33.55zM3.678 11.66L31.96 14.9L32.59 15.06L33.13 15.36L33.57 15.78L39.9 22.11L27.38 41.05L26.6 41.94L25.66 42.56L24.63 42.92L23.54 43.01L23.22 42.96L18.56 38.3L18.33 37.99L3.678 11.66z" fill="url(#c)" opacity="0.3"/>
+ <path d="M16.3354 25.3442L17.1209 24.1726L23.0878 15.1593C23.6095 14.3712 23.1116 13.3141 22.1677 13.2057L7.35938 11.5056L15.0305 25.2964C15.3105 25.79 16.0183 25.8171 16.3354 25.3442Z" fill="url(#d)" transform="translate(-10.377 -10.317) scale(1.90978)"/>
+ <path d="M9.56399 8.01572C7.70916 7.80467 6.3885 9.76048 7.29068 11.3824L7.5 11.76C6.8 10.1 8 8.35 9.62 8.54L27 10.52C28.1 10.65 28.85 11.4 29.03 12.3C29.05 11.2 28.25 10.14 26.9616 9.99524z" fill="#fff" opacity="0.3" transform="translate(-10.377 -10.317) scale(1.90978)"/>
+</svg>

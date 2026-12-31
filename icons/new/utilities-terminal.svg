@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <linearGradient id="a" gradientUnits="userSpaceOnUse" x1="44.2" y1="47.8" x2="4.3" y2="-0.1"><stop offset="0" stop-color="#2a2c2f"/><stop offset="1" stop-color="#536161"/></linearGradient>
+  <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="36" y1="44" x2="14" y2="12"><stop offset="0" stop-color="#dce1e1"/><stop offset="1" stop-color="#fbfbfb"/></linearGradient>
+  <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="21.9" y1="27.2" x2="35.4" y2="40"><stop offset="0" stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
+ </defs>
+ <rect x="4" y="4" width="40" height="40" rx="1" fill="url(#a)"/>
+ <path d="m20.42 34 10 10H43a1 1 0 0 0 1-1V37.6L30.42 24z" fill="url(#c)" opacity="0.4"/>
+ <path d="M4 8V5a1 1 0 0 1 1-1H43a1 1 0 0 1 1 1V8z" fill="#fff" opacity="0.3"/>
+ <path d="M4 42V43a1 1 0 0 0 1 1H43a1 1 0 0 0 1-1V42z" fill="#000" opacity="0.2"/>
+ <path d="M20.414 14 19 15.414 27.586 24 19 32.586 20.414 34l10-10L29 22.586z" fill="url(#b)"/>
+</svg>

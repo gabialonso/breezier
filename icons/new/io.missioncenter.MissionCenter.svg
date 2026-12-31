@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <linearGradient id="a" gradientUnits="userSpaceOnUse" x1="0" y1="38" x2="0" y2="8"><stop offset="0" stop-color="#deddda"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+ </defs>
+ <rect x="3" y="8.9" width="42" height="32.2" rx="1" fill="#000" opacity="0.2"/>
+ <rect x="3" y="7.9" width="42" height="32.2" rx="1" fill="#c0bfbc"/>
+ <rect x="3" y="7.9" width="42" height="30.7" rx="1" fill="url(#a)"/>
+ <path d="M3 9.9V8.9a1 1 0 0 1 1-1H44a1 1 0 0 1 1 1v1a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z" fill="#fff" opacity="0.6"/>
+ <rect x="5.25" y="11" width="12" height="25.4" rx="0.5" fill="#241f31"/>
+ <rect x="19.5" y="11" width="23.25" height="3" rx="0.5" fill="#241f31"/>
+ <rect x="19.5" y="15.75" width="23.25" height="14.5" rx="0.5" fill="#241f31"/>
+ <rect x="19.5" y="32" width="23.25" height="1.6" rx="0.3" fill="#241f31"/>
+ <rect x="19.5" y="34.8" width="23.25" height="1.6" rx="0.3" fill="#241f31"/>
+ <path d="M21 23.2l7.012 0.0l2.1 -4.912l1.275 8.363l1.688 -3.45l7.688 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+ <path d="M21 23.2l7.012 0.0l2.1 -4.912l1.275 8.363l1.688 -3.45l1.275 0.0" fill="none" stroke="#4fd2fd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7 14.9l2.625 0.0l0.938 -1.95l0.562 3.338l0.75 -1.388l3.375 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+ <path d="M7 14.9l2.625 0.0l0.938 -1.95l0.562 3.338l0.75 -1.388l0.562 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7 20.9l2.625 0.0l0.938 -1.95l0.562 3.338l0.75 -1.388l3.375 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+ <path d="M7 20.9l2.625 0.0l0.938 -1.95l0.562 3.338l0.75 -1.388l0.562 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7 26.9l2.625 0.0l0.938 -1.95l0.562 3.338l0.75 -1.388l3.375 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+ <path d="M7 26.9l2.625 0.0l0.938 -1.95l0.562 3.338l0.75 -1.388l0.562 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7 32.9l2.625 0.0l0.938 -1.95l0.562 3.338l0.75 -1.388l3.375 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+ <path d="M7 32.9l2.625 0.0l0.938 -1.95l0.562 3.338l0.75 -1.388l0.562 0.0" fill="none" stroke="#4fd2fd" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
