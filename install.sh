@@ -19,6 +19,10 @@ build() {
         cp -av --remove-destination "upstream/$variant/." "$theme/" &&
         cp -av --remove-destination upstream/breeze/. "$theme/" &&
         cp -v --remove-destination icons/{new,restored}/*.svg "$theme/apps/48/" &&
+        # Chameleon's own 32 px drawing would win over ours
+        for icon in "$theme"/apps/32/*.svg; do
+            if [[ -e icons/new/${icon##*/} || -e icons/restored/${icon##*/} ]]; then ln -sf "../48/${icon##*/}" "$icon"; fi
+        done &&
         cp -v --remove-destination icons/symbolic/*.svg "$theme/categories/symbolic/" &&
         ln -sfn symbolic "$theme/categories/symbolic@2x" &&
         ln -sfn symbolic "$theme/categories/symbolic@3x" &&

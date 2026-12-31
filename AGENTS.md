@@ -9,7 +9,7 @@
 
 ## Before drawing an app icon
 
-1. Check that Breeze Chameleon does not already have the icon under another name. If it does, copy that file to `icons/restored` under the name the app uses. Look in the git history too: some icons were removed.
+1. Check that Breeze Chameleon does not already have the icon under another name. If it does, copy that file to `icons/restored` under the name the app uses. Look in the git history too, and in the one of [Breeze](https://invent.kde.org/frameworks/breeze-icons): it removed its third-party icons on 2025-06-06, in `fcdc255f`. When both have the app, use the one closest to the real logo.
 2. Take the file name from `Icon=` in the app's `.desktop` file, exactly as written.
 3. Take the logo from [Simple Icons](https://github.com/simple-icons/simple-icons) and use its path as the template. If the app is not there, use the SVG from the project's repository or brand page. Never redraw a logo from memory.
 4. Simple Icons has one color. Take the other colors and the outer shape from the app's own icon.
