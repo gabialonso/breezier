@@ -92,7 +92,7 @@ def icon(name, x, y, size, theme=DARK):
         for child in list(parent):
             if not child.tag.startswith(f"{{{SVG}}}") or child.tag.endswith(("}style", "}metadata", "}title")):
                 parent.remove(child)
-    used = set(re.findall(r"#([^)\"']+)", ElementTree.tostring(svg, "unicode")))
+    used = set(re.findall(r"#([^#)\"']+)", ElementTree.tostring(svg, "unicode")))
     for element in svg.iter():
         element.text = element.tail = None
         styles = [rules.get(name, "") for name in element.attrib.pop("class", "").split()]
