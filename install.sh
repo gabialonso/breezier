@@ -18,10 +18,11 @@ build() {
     mkdir -p "$theme/categories/symbolic" &&
         cp -av --remove-destination "upstream/$variant/." "$theme/" &&
         cp -av --remove-destination upstream/breeze/. "$theme/" &&
+        if [[ $variant == dark ]]; then cp -av --remove-destination upstream/breeze-dark/. "$theme/"; fi &&
         cp -v --remove-destination icons/{new,restored}/*.svg "$theme/apps/48/" &&
-        # Chameleon's own 32 px drawing would win over ours
-        for icon in "$theme"/apps/32/*.svg; do
-            if [[ -e icons/new/${icon##*/} || -e icons/restored/${icon##*/} ]]; then ln -sf "../48/${icon##*/}" "$icon"; fi
+        # Their own drawings in other sizes would win over ours. Tray glyphs use the text color.
+        for icon in "$theme"/apps/{16,22,24,32,64}/*.svg; do
+            if [[ -e icons/new/${icon##*/} || -e icons/restored/${icon##*/} ]] && ! grep -q ColorScheme-Text "$icon"; then ln -sf "../48/${icon##*/}" "$icon"; fi
         done &&
         cp -v --remove-destination icons/symbolic/*.svg "$theme/categories/symbolic/" &&
         ln -sfn symbolic "$theme/categories/symbolic@2x" &&
@@ -32,7 +33,7 @@ build() {
             s|^Directories=|&categories/symbolic,categories/symbolic@2x,categories/symbolic@3x,|" "$theme/index.theme" &&
         printf '\n[categories/symbolic%s]\nSize=22\nScale=%s\nContext=Categories\nType=Scalable\nMinSize=16\nMaxSize=256\n' \
             "" 1 @2x 2 @3x 3 >> "$theme/index.theme" &&
-        if [[ $variant == dark ]]; then light_ink "$theme" && cp -av upstream/breeze-dark/. "$theme/"; fi
+        if [[ $variant == dark ]]; then light_ink "$theme"; fi
 }
 
 if [[ ${1:-} == --build ]]; then
