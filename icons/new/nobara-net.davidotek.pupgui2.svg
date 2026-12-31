@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="a" x1="0" x2="0" y1="3" y2="45" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e6e8e9"/></linearGradient>
+    <linearGradient id="b" x1="0" x2="0" y1="7" y2="41" gradientUnits="userSpaceOnUse"><stop stop-color="#8ff7ab"/><stop offset="1" stop-color="#66e08a"/></linearGradient>
+    <linearGradient id="c" x1="24" x2="40" y1="24" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#1d5a30" stop-opacity=".35"/><stop offset="1" stop-color="#1d5a30" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g opacity=".2" transform="translate(0 1) scale(1)">
+    <circle cx="24" cy="24" r="21"/>
+  </g>
+  <g transform="translate(0 0) scale(1)">
+    <circle cx="24" cy="24" r="21" fill="url(#a)"/>
+    <path d="M39.700 21.990 44.150 26.440A21 21 0 0 1 30.200 44.070L22.460 40.140 26.180 38.610V14.660z" fill="url(#c)"/>
+    <path d="M9.860 23.530 24 9.390l14.140 14.140M24 9.390v29.220" fill="none" stroke="url(#b)" stroke-width="4.360" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

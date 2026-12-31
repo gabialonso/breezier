@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="a" x2="0" y1="45" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#1155d9"/><stop offset="1" stop-color="#7b5bf5"/></linearGradient>
+    <linearGradient id="b" x1="16" y1="16" x2="38" y2="38" gradientUnits="userSpaceOnUse"><stop stop-opacity=".3"/><stop offset="1" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><path d="M24 2.5L45.5 24L24 45.5L2.5 24z"/></clipPath>
+  </defs>
+  <path fill-opacity=".2" d="M24 3.5L45.5 25L24 46.5L2.5 25z"/>
+  <path fill="url(#a)" d="M24 2.5L45.5 24L24 45.5L2.5 24z"/>
+  <g clip-path="url(#c)">
+    <path fill="url(#b)" d="M20.8 31.73L31.37 24l30 30L50.8 61.73zM20.8 31.73L20.8 16.28l30 30L50.8 61.73zM20.8 16.28L31.37 24l30 30L50.8 46.28z"/>
+    <path fill="#fff" fill-opacity=".2" fill-rule="evenodd" d="M0 0H48V48H0zM24 3.5L45.5 25L24 46.5L2.5 25z"/>
+  </g>
+  <path fill="#fff" d="M31.37 24L20.8 31.73L20.8 16.28z"/>
+</svg>
