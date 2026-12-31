@@ -10,7 +10,7 @@ Breezier brings the apps you install into the look of KDE Plasma, so the launche
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/apps-light.svg">
-  <img src="docs/apps-dark.svg" width="100%" alt="An application launcher with 30 icons in the same style, among them Firefox, Telegram, Discord, Steam, OBS Studio, Blender, GIMP, VS Code, Docker, DBeaver, OpenCode and Dolphin">
+  <img src="docs/apps-dark.svg" width="100%" alt="An application launcher with 30 icons in the same style, among them Firefox, Vivaldi, Telegram, Discord, Steam, Heroic, OBS Studio, Blender, GIMP, VS Code, Zed, Proton VPN, Bottles and Dolphin">
 </picture>
 
 Folders take the accent color of your Plasma color scheme.

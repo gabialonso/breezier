@@ -10,7 +10,7 @@ Breezier lleva las apps que instalas al estilo de KDE Plasma, para que el menú 
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/apps-light.svg">
-  <img src="docs/apps-dark.svg" width="100%" alt="Un menú de aplicaciones con 30 íconos del mismo estilo, entre ellos Firefox, Telegram, Discord, Steam, OBS Studio, Blender, GIMP, VS Code, Docker, DBeaver, OpenCode y Dolphin">
+  <img src="docs/apps-dark.svg" width="100%" alt="Un menú de aplicaciones con 30 íconos del mismo estilo, entre ellos Firefox, Vivaldi, Telegram, Discord, Steam, Heroic, OBS Studio, Blender, GIMP, VS Code, Zed, Proton VPN, Bottles y Dolphin">
 </picture>
 
 Las carpetas toman el color de acento de tu esquema de colores de Plasma.

@@ -150,7 +150,7 @@ def banner():
     rows = (
         "vivaldi krita github-desktop insomnia element chromium",
         "firefox org.telegram.desktop docker steam figma",
-        "discord vscode obs google-chrome neovim",
+        "discord zoom obs google-chrome neovim",
         "io.dbeaver.DBeaverCommunity android-studio thunderbird inkscape",
         "darktable bitwarden kate brave-browser",
         "nextcloud lutris syncthing",
@@ -174,12 +174,12 @@ def banner():
 
 
 def launcher(name, theme):
-    apps = """firefox=Firefox google-chrome=Chrome thunderbird=Thunderbird org.telegram.desktop=Telegram
-        discord=Discord signal-desktop=Signal slack=Slack zoom=Zoom steam=Steam vlc=VLC obs=OBS_Studio
-        kdenlive=Kdenlive blender=Blender gimp=GIMP krita=Krita inkscape=Inkscape darktable=darktable
-        audacity=Audacity vscode=VS_Code docker=Docker android-studio=Android_Studio godot=Godot
-        io.dbeaver.DBeaverCommunity=DBeaver opencode=OpenCode libreoffice-writer=Writer obsidian=Obsidian
-        bitwarden=Bitwarden org.kde.dolphin=Dolphin utilities-terminal=Konsole kate=Kate""".split()
+    apps = """firefox=Firefox google-chrome=Chrome vivaldi=Vivaldi thunderbird=Thunderbird org.telegram.desktop=Telegram
+        discord=Discord signal-desktop=Signal slack=Slack zoom=Zoom steam=Steam com.heroicgameslauncher.hgl=Heroic
+        org.libretro.RetroArch=RetroArch vlc=VLC obs=OBS_Studio kdenlive=Kdenlive blender=Blender gimp=GIMP krita=Krita
+        inkscape=Inkscape code=VS_Code zed=Zed opencode=OpenCode docker=Docker godot=Godot
+        libreoffice-writer=Writer obsidian=Obsidian com.protonvpn.www=Proton_VPN com.usebottles.bottles=Bottles
+        org.kde.dolphin=Dolphin utilities-terminal=Konsole""".split()
     places = """bookmarks=Favorites applications-all-symbolic=All_Applications applications-development-symbolic=Development
         applications-education-symbolic=Education applications-games-symbolic=Games applications-graphics-symbolic=Graphics
         applications-internet-symbolic=Internet applications-multimedia-symbolic=Multimedia applications-office-symbolic=Office
