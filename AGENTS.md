@@ -39,7 +39,7 @@
 - The long shadow starts at the outline of the glyph. It must not cut across the inside of a ring or an open shape.
 - Flatten double borders, bevels and glossy effects.
 - No Mac-style tiles, that is, a logo on a rounded square. If the logo has a shape of its own, that shape is the icon. If it needs a background, use a circle or a square with straight corners.
-- Plain SVG only: no embedded images, text, scripts, filters or external links.
+- Plain SVG only: no embedded images, text, scripts, filters or external links. No `clip-path` either: Qt ignores part of it, and a gray square shows over the icon in Plasma.
 - Do not add an icon that copies another company's logo for a third-party client. Use the client's own logo.
 
 ## Before finishing

@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
   <defs>
-    <linearGradient id="a" x2="0" y1="44" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#c81a33"/><stop offset="1" stop-color="#ee3650"/></linearGradient>
-    <clipPath id="b"><path d="M22.429 3.89A1.821 1.821 0 0 1 25.571 3.89L36.405 22.338A14.386 14.386 0 1 1 11.595 22.338Z"/></clipPath>
+    <linearGradient id="a" x2="0" y1="45" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#c81a33"/><stop offset="1" stop-color="#ee3650"/></linearGradient>
   </defs>
   <path fill-opacity=".2" d="M22.429 4.89A1.821 1.821 0 0 1 25.571 4.89L36.405 23.338A14.386 14.386 0 1 1 11.595 23.338Z"/>
   <path fill="url(#a)" d="M22.429 3.89A1.821 1.821 0 0 1 25.571 3.89L36.405 22.338A14.386 14.386 0 1 1 11.595 22.338Z"/>
-  <path clip-path="url(#b)" fill="#fff" fill-opacity=".2" fill-rule="evenodd" d="M0 0H48V48H0zM22.429 4.89A1.821 1.821 0 0 1 25.571 4.89L36.405 23.338A14.386 14.386 0 1 1 11.595 23.338Z"/>
+  <path fill="#fff" fill-opacity=".2" d="M9.62 30.11A14.39 14.39 0 0 1 11.6 22.34L22.43 3.89A1.82 1.82 0 0 1 25.57 3.89L36.4 22.34A14.39 14.39 0 0 1 38.38 30.11A14.39 14.39 0 0 0 36.4 23.34L25.57 4.89A1.82 1.82 0 0 0 22.43 4.89L11.6 23.34A14.39 14.39 0 0 0 9.62 30.11z"/>
 </svg>

@@ -2,13 +2,10 @@
   <defs>
     <linearGradient id="a" x2="0" y1="45" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#35b845"/><stop offset="1" stop-color="#55db67"/></linearGradient>
     <linearGradient id="b" x1="16" y1="16" x2="38" y2="38" gradientUnits="userSpaceOnUse"><stop stop-opacity=".3"/><stop offset="1" stop-opacity="0"/></linearGradient>
-    <clipPath id="c"><path d="M8.8 3H45V39.2L39.2 45H3V8.8z"/></clipPath>
   </defs>
   <path fill-opacity=".2" d="M8.8 4H45V40.2L39.2 46H3V9.8z"/>
   <path fill="url(#a)" d="M8.8 3H45V39.2L39.2 45H3V8.8z"/>
-  <g clip-path="url(#c)">
-    <path fill="url(#b)" d="M15.82 34L20.76 14l30 30L45.82 64zM20.76 14L27.21 14l30 30L50.76 44zM32.18 34L27.21 14l30 30L62.18 64zM28.91 34L32.18 34l30 30L58.91 64zM28.91 34L27.83 29.71l30 30L58.91 64zM20.15 29.71L27.83 29.71l30 30L50.15 59.71zM19.06 34L20.15 29.71l30 30L49.06 64zM15.82 34L19.06 34l30 30L45.82 64zM20.79 26.85L23.27 16.72l30 30L50.79 56.85zM20.79 26.85L27.19 26.85l30 30L50.79 56.85zM27.19 26.85L24.73 16.72l30 30L57.19 56.85zM23.27 16.72L24.73 16.72l30 30L53.27 46.72z"/>
-    <path fill="#fff" fill-opacity=".2" fill-rule="evenodd" d="M0 0H48V48H0zM8.8 4H45V40.2L39.2 46H3V9.8z"/>
-  </g>
+  <path fill="url(#b)" d="M15.82 34L20.76 14L45 38.24L45 39.2L39.2 45L26.82 45zM20.76 14L27.21 14L45 31.79L45 38.24zM32.18 34L27.21 14L45 31.79L45 39.2L41.19 43.01zM28.91 34L32.18 34L41.19 43.01L39.55 44.65zM28.91 34L27.83 29.71L41.16 43.04L39.55 44.65zM20.15 29.71L27.83 29.71L41.16 43.04L39.2 45L35.44 45zM19.06 34L20.15 29.71L35.44 45L30.06 45zM15.82 34L19.06 34L30.06 45L26.82 45zM20.79 26.85L23.27 16.72L45 38.45L45 39.2L39.2 45L38.94 45zM20.79 26.85L27.19 26.85L42.27 41.93L39.2 45L38.94 45zM27.19 26.85L24.73 16.72L45 36.99L45 39.2L42.27 41.93zM23.27 16.72L24.73 16.72L45 36.99L45 38.45z"/>
+  <path fill="#fff" fill-opacity=".2" d="M3 8.8L8.8 3H45V4H8.8L3 9.8z"/>
   <path fill="#fff" transform="translate(15.24 34) scale(0.2920)" d="M2.00 0.00L18.91 -68.50L41.00 -68.50L58.00 0.00L46.80 0.00L43.11 -14.70L16.80 -14.70L13.09 0.00L2.00 0.00ZM27.50 -59.20L19.00 -24.50L40.91 -24.50L32.50 -59.20L27.50 -59.20Z"/>
 </svg>

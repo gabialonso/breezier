@@ -11,7 +11,7 @@ none() {
 }
 
 xmllint --noout "${icons[@]}" mime/*.xml
-none "Forbidden element or external link" "$(grep -lE '<(image|script|foreignObject|text)|href="[^#]' icons/{new,symbolic}/*.svg icons/sized/*/*/*.svg || true)"
+none "Forbidden element, clip-path or external link" "$(grep -lE '<(image|script|foreignObject|text)|clip-path|href="[^#]' icons/{new,symbolic}/*.svg icons/sized/*/*/*.svg || true)"
 
 shapes=$(magick -background none "${icons[@]}" -format '%[fx:w==h] %d/%f\n' info:)
 none "Not square" "$(sed -n 's/^0 //p' <<< "$shapes")"

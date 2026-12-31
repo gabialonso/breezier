@@ -2,13 +2,10 @@
   <defs>
     <linearGradient id="a" x2="0" y1="45" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#35b845"/><stop offset="1" stop-color="#55db67"/></linearGradient>
     <linearGradient id="b" x1="16" y1="16" x2="38" y2="38" gradientUnits="userSpaceOnUse"><stop stop-opacity=".3"/><stop offset="1" stop-opacity="0"/></linearGradient>
-    <clipPath id="c"><path d="M8.8 3H45V39.2L39.2 45H3V8.8z"/></clipPath>
   </defs>
   <path fill-opacity=".2" d="M8.8 4H45V40.2L39.2 46H3V9.8z"/>
   <path fill="url(#a)" d="M8.8 3H45V39.2L39.2 45H3V8.8z"/>
-  <g clip-path="url(#c)">
-    <path fill="url(#b)" d="M18.4 34L29.6 34l30 30L48.4 64zM18.4 34L18.4 14l30 30L48.4 64zM18.4 14L21.63 14l30 30L48.4 44zM21.63 31.11L21.63 14l30 30L51.63 61.11zM21.63 31.11L29.6 31.11l30 30L51.63 61.11zM29.6 34L29.6 31.11l30 30L59.6 64z"/>
-    <path fill="#fff" fill-opacity=".2" fill-rule="evenodd" d="M0 0H48V48H0zM8.8 4H45V40.2L39.2 46H3V9.8z"/>
-  </g>
+  <path fill="url(#b)" d="M18.4 34L29.6 34L39.9 44.3L39.2 45L29.4 45zM18.4 34L18.4 14L44.3 39.9L39.2 45L29.4 45zM18.4 14L21.63 14L45 37.37L45 39.2L44.3 39.9zM21.63 31.11L21.63 14L45 37.37L45 39.2L39.2 45L35.53 45zM21.63 31.11L29.6 31.11L41.35 42.85L39.2 45L35.53 45zM29.6 34L29.6 31.11L41.35 42.85L39.9 44.3z"/>
+  <path fill="#fff" fill-opacity=".2" d="M3 8.8L8.8 3H45V4H8.8L3 9.8z"/>
   <path fill="#fff" transform="translate(16.09 34) scale(0.2920)" d="M46.30 0.00L7.91 0.00L7.91 -68.50L19.00 -68.50L19.00 -9.91L46.30 -9.91L46.30 0.00Z"/>
 </svg>
