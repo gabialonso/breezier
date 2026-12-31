@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Draws the README images in docs/. Needs PyGObject, Pango, pycairo and the Noto fonts."""
+"""Draws the README images in docs/. Needs PyGObject, Pango, pycairo, the Noto fonts,
+rsvg-convert, cwebp, ffmpeg and gifsicle."""
 import re
 import shlex
-from html import escape
+import subprocess
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -124,8 +127,10 @@ icon.count = 0
 
 
 def save(name, width, height, body):
-    (ROOT / "docs" / name).write_text(
-        f'<svg xmlns="{SVG}" width="{width}" height="{height}" viewBox="0 0 {width} {height}">{body}</svg>\n')
+    """Writes a lossless WebP at double size."""
+    svg = f'<svg xmlns="{SVG}" width="{width}" height="{height}" viewBox="0 0 {width} {height}">{body}</svg>'
+    png = subprocess.run(["rsvg-convert", "-z", "2"], input=svg.encode(), stdout=subprocess.PIPE, check=True).stdout
+    subprocess.run(["cwebp", "-quiet", "-lossless", "-z", "9", "-o", ROOT / "docs" / name, "--", "-"], input=png, check=True)
 
 
 def frame(x, y, w, h, theme):
@@ -170,7 +175,7 @@ def banner():
     body += text("Breezier", 72, 206, 104, "#fcfcfc", 600)
     body += text("Breeze icon theme for KDE Plasma, expanded", 77, 258, 24, "#eff0f1")
     body += text("for 3rd-party apps, powered by AI", 77, 292, 24, "#eff0f1")
-    save("banner.svg", 1280, 400, body + "</g>")
+    save("banner.webp", 1280, 400, body + "</g>")
 
 
 def launcher(name, theme):
@@ -218,7 +223,7 @@ def folders():
             symbol, label = place.split("=")
             left, top = x + 9 + i % 4 * 98, 58 + i // 4 * 104
             body += icon(symbol, left + 17, top, 64, theme) + text(label, left + 49, top + 82, 13.33, theme["text"], anchor=.5)
-    save("folders.svg", 880, 296, body)
+    save("folders.webp", 880, 296, body)
 
 
 def installer():
@@ -234,8 +239,9 @@ def installer():
     colors = [f'rgb({",".join(stops[i:i + 3])})' for i in range(0, len(stops), 3)]
     white, dim, green = "#fcfcfc", "#7f8c8d", "#2ecc71"
     cell, line, left, top = 8.4, 19, 32, 58
-    seconds = 17
-    styles, body = "", ""
+    pace, frames = .12, 144  # The pace of install.sh, two turns of the colors
+    seconds = pace * frames
+    body, scenes = "", []
 
     def put(column, row, string, fill, weight=400):
         glyphs = "".join(outline(char, left + (column + i) * cell, top + row * line + 15, 14, weight, family="Noto Sans Mono,Hack")
@@ -246,24 +252,18 @@ def installer():
         return rect(number(left + column * cell), top + row * line, number(count * cell), line, fill, 0, f'opacity="{opacity}"')
 
     def show(start, end, content):
-        nonlocal styles, body
-        n = styles.count("@") + 1
-        first = "visible" if start == 0 else "hidden"
-        styles += (f"@keyframes f{n}{{0%{{visibility:{first}}}{start / seconds:.2%}{{visibility:visible}}"
-                   f"{end / seconds:.2%}{{visibility:{'visible' if end == seconds else 'hidden'}}}}}#f{n}{{animation-name:f{n}}}")
-        body += f'<g id="f{n}" class="{"last" if end == seconds else ""}">{content}</g>'
+        scenes.append((start, end, content))
 
     gradients = ""
     for name, column, row, across, down in ("art", 2, 1, 1, 2), ("codes", 2, 11, 1.5, 0), ("items", 2, 11, 0, 6), ("bar", 9, 9, 2, 0):
         dx, dy = across / cell / 72, down / line / 72
         dx, dy = dx / (dx * dx + dy * dy), dy / (dx * dx + dy * dy)
         x, y = left + column * cell, top + row * line
-        gradients += (f'<linearGradient id="{name}-still" gradientUnits="userSpaceOnUse" spreadMethod="repeat" '
-                      f'x1="{x:.2f}" y1="{y:.2f}" x2="{x + dx:.2f}" y2="{y + dy:.2f}">'
+        gradients += (f'<linearGradient id="{name}" gradientUnits="userSpaceOnUse" spreadMethod="repeat" '
+                      f'x1="{x:.2f}" y1="{y:.2f}" x2="{x + dx:.2f}" y2="{y + dy:.2f}" '
+                      f'gradientTransform="translate({-dx:.2f}@ {-dy:.2f}@)">'
                       + "".join(f'<stop offset="{i / 6:.3f}" stop-color="{color}"/>' for i, color in enumerate(colors + colors[:1]))
-                      + f'</linearGradient><linearGradient id="{name}" href="#{name}-still"><animateTransform '
-                      f'attributeName="gradientTransform" type="translate" to="{-dx:.2f} {-dy:.2f}" dur="8.64s" '
-                      'repeatCount="indefinite"/></linearGradient>')
+                      + '</linearGradient>')
 
     def menu(start, title, items, states):
         end = start + sum(seconds for _, seconds in states)
@@ -314,24 +314,37 @@ def installer():
             now += .14
     show(now + .3, seconds, put(2, 12, "✓", green) + put(4, 12, label[9], white))
 
-    fills = "".join(f'[fill="url(#{name})"]{{fill:url(#{name}-still)}}' for name in ("art", "codes", "items", "bar"))
-    styles = (f"g[id]{{visibility:hidden;animation:{seconds}s step-end infinite}}g.last{{visibility:visible}}{styles}"
-              f"@media(prefers-reduced-motion){{g[id]{{animation:none}}{fills}}}")
     chrome = window(20, 14, 640, 388, "breezier : install.sh — Konsole", "utilities-terminal", DARK)
     chrome += '<path fill="#232629" d="M20 45h640v352a5 5 0 0 1-5 5h-630a5 5 0 0 1-5-5z"/>'
-    save("install.svg", 680, 428, f"<style>{styles}</style><defs>{gradients}</defs>{chrome}{body}")
+
+    # A GIF because Firefox redraws an animated SVG on the CPU
+    with tempfile.TemporaryDirectory() as folder:
+        def draw(frame):
+            now = (frame + .01) * pace
+            moved = re.sub(r"(-?[\d.]+)@", lambda n: f"{float(n[1]) * (frame % 72) / 72:.2f}", gradients)
+            shown = "".join(content for start, end, content in scenes if start <= now < end)
+            svg = f'<svg xmlns="{SVG}" width="680" height="428"><defs>{moved}</defs>{chrome}{body}{shown}</svg>'
+            subprocess.run(["rsvg-convert", "-z", "2", "-b", "#0d1117", "-o", f"{folder}/{frame:03}.png"],
+                           input=svg.encode(), check=True)
+
+        with ThreadPoolExecutor(4) as pool:
+            list(pool.map(draw, range(frames)))
+        subprocess.run(["ffmpeg", "-v", "error", "-framerate", str(1 / pace), "-i", f"{folder}/%03d.png", "-filter_complex",
+                        "split[a][b];[a]palettegen[p];[b][p]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle",
+                        f"{folder}/all.gif"], check=True)
+        subprocess.run(["gifsicle", "-O3", f"{folder}/all.gif", "-o", ROOT / "docs/install.gif"], check=True)
 
 
 def languages():
     for code, label in ("en", "English"), ("es", "Español"):
         for suffix, fill, border in ("", "#31363b", "#5f6468"), ("-on", "#1e5774", ACCENT):
-            save(f"lang-{code}{suffix}.svg", 104, 34, rect(.5, .5, 103, 33, fill, 5, f'stroke="{border}"')
+            save(f"lang-{code}{suffix}.webp", 104, 34, rect(.5, .5, 103, 33, fill, 5, f'stroke="{border}"')
                  + text(label, 52, 22, 14, "#fcfcfc", 500, .5))
 
 
 banner()
-launcher("apps-dark.svg", DARK)
-launcher("apps-light.svg", LIGHT)
+launcher("apps-dark.webp", DARK)
+launcher("apps-light.webp", LIGHT)
 folders()
 installer()
 languages()
