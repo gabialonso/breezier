@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="a" x1="4" x2="44" y1="4" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b4045"/>
+      <stop offset="1" stop-color="#24282c"/>
+    </linearGradient>
+    <linearGradient id="b" x1="24" x2="44" y1="24" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#000"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c" x1="0" x2="24" y1="24" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eff0f1"/>
+      <stop offset="1" stop-color="#fcfcfc"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" x="4" y="4" fill="url(#a)" rx="2"/>
+  <path d="M4 41v1a2 2 0 0 0 2 2h36a2 2 0 0 0 2-2v-1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" opacity=".4"/>
+  <path fill="url(#b)" d="M35.3 12.3 44 21v21a2 2 0 0 1-2 2H21.1l-8.5-8.5 1.05.5h20.1A2.25 2.25 0 0 0 36 33.75v-16.5z" opacity=".5"/>
+  <path fill="url(#c)" d="M2.25 1.5a.75.75 0 0 0-.75.75v16.5H0V2.25A2.25 2.25 0 0 1 2.25 0h20.095c1.002 0 1.504 1.212.795 1.92L10.764 14.298h3.486V12.75h1.5v1.922a1.125 1.125 0 0 1-1.125 1.125H9.264l-2.578 2.578h11.689V9h1.5v9.375a1.5 1.5 0 0 1-1.5 1.5H5.185L2.562 22.5H21.75a.75.75 0 0 0 .75-.75V5.25H24v16.5A2.25 2.25 0 0 1 21.75 24H1.655C.653 24 .151 22.788.86 22.08L13.19 9.75H9.75v1.5h-1.5V9.375A1.125 1.125 0 0 1 9.375 8.25h5.314l2.625-2.625H5.625V15h-1.5V5.625a1.5 1.5 0 0 1 1.5-1.5h13.19L21.438 1.5z" transform="translate(12 12)"/>
+</svg>

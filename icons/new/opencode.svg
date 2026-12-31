@@ -1,13 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
   <defs>
-    <linearGradient id="a" x1="24" y1="45" x2="24" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#2f3134"/><stop offset="1" stop-color="#4b4f54"/></linearGradient>
-    <linearGradient id="b" x1="24" y1="37" x2="24" y2="11" gradientUnits="userSpaceOnUse"><stop stop-color="#dcdfe1"/><stop offset="1" stop-color="#fcfcfc"/></linearGradient>
-    <linearGradient id="c" x1="20" y1="20" x2="42" y2="42" gradientUnits="userSpaceOnUse"><stop/><stop offset="1" stop-opacity="0"/></linearGradient>
+    <linearGradient id="a" x1="4" x2="44" y1="4" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#535a61"/>
+      <stop offset="1" stop-color="#333c45"/>
+    </linearGradient>
+    <linearGradient id="b" x1="24" x2="44" y1="24" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#232629"/>
+      <stop offset="1" stop-color="#232629" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c" x1="24" x2="24" y1="36" y2="11" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dcdfe1"/>
+      <stop offset="1" stop-color="#fcfcfc"/>
+    </linearGradient>
   </defs>
-  <rect x="3" y="4" width="42" height="42" rx="4" opacity=".2"/>
-  <rect x="3" y="3" width="42" height="42" rx="4" fill="url(#a)"/>
-  <path d="M34 11 45 22V41a4 4 0 0 1-4 4H22L14 37Z" fill="url(#c)" opacity=".3"/>
-  <path d="M7 3A4 4 0 0 0 3 7V8A4 4 0 0 1 7 4H41a4 4 0 0 1 4 4V7a4 4 0 0 0-4-4Z" fill="#fff" opacity=".2"/>
-  <path d="M19 21H29V32H19Z" fill="#7f8c8d"/>
-  <path fill-rule="evenodd" d="M14 11H34V37H14ZM19 16V32H29V16Z" fill="url(#b)"/>
+  <rect width="40" height="40" x="4" y="4" fill="url(#a)" rx="2"/>
+  <path d="M4 41v1a2 2 0 0 0 2 2h36a2 2 0 0 0 2-2v-1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" opacity=".4"/>
+  <path fill="url(#b)" d="m34 11 10 10v21a2 2 0 0 1-2 2H22l-8-8h20z" opacity=".5"/>
+  <path fill="#7f8c8d" d="M19 21h10v10H19z"/>
+  <path fill="url(#c)" fill-rule="evenodd" d="M14 11h20v25H14zm5 5v15h10V16z"/>
 </svg>
