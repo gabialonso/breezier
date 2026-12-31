@@ -20,6 +20,8 @@ build() {
         cp -av --remove-destination upstream/breeze/. "$theme/" &&
         if [[ $variant == dark ]]; then cp -av --remove-destination upstream/breeze-dark/. "$theme/"; fi &&
         cp -v --remove-destination icons/{new,restored}/*.svg "$theme/apps/48/" &&
+        cp -av --remove-destination upstream/straight/. "$theme/" &&
+        if [[ $variant == light ]]; then cp -av --remove-destination upstream/straight-light/. "$theme/"; fi &&
         # Their own drawings in other sizes would win over ours. Tray glyphs use the text color.
         for icon in "$theme"/apps/{16,22,24,32,64}/*.svg; do
             if [[ -e icons/new/${icon##*/} || -e icons/restored/${icon##*/} ]] && ! grep -q ColorScheme-Text "$icon"; then ln -sf "../48/${icon##*/}" "$icon"; fi
@@ -195,7 +197,7 @@ progress() {
 
 copy() {
     local label=${1^} total error
-    total=$(find "upstream/$1" upstream/breeze | wc -l)
+    total=$(find "upstream/$1" upstream/breeze upstream/straight | wc -l)
     error=$(mktemp)
     bar "$label" 0 "$total"
     if ! build "$1" "$icons" 2> "$error" | progress "$label" "$total"; then

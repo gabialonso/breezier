@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg4" sodipodi:docname="folder-orcaslicer.svg" inkscape:version="1.4.2 (unknown)">
+  <sodipodi:namedview id="namedview4" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="11.890625" inkscape:cx="31.95795" inkscape:cy="32" inkscape:current-layer="svg4" />
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+      color:#232629;
+      }
+      .ColorScheme-Accent {
+      color:#3daee9;
+      }
+    </style>
+  </defs>
+  <path style="fill:currentColor" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Accent" id="path1" />
+  <path style="fill-opacity:0.33" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" />
+  <path style="fill:#ffffff;fill-opacity:0.2" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" />
+  <path style="fill-opacity:0.2" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" />
+  <path d="m 40.022903,35.811448 -0.009,-0.02569 c 0,-0.005 -0.005,-0.01284 -0.005,-0.01713 l -0.0188,-0.04731 c -0.48953,-1.233425 -1.22853,-2.320729 -2.17934,-3.236126 l 4.18924,-3.84639 c -0.31537,-0.287949 -0.65428,-0.545799 -1.0026,-0.790765 -1.72276,-1.194759 -3.81738,-1.852299 -5.97319,-1.847997 -1.82161,-0.005 -3.61027,0.459848 -5.15888,1.33228 -0.96493,-0.23208 -1.95341,-0.343818 -2.95129,-0.339523 -1.63333,0.01284 -3.24784,0.343805 -4.73054,0.96697 -0.16004,0.0688 -0.22594,0.236373 -0.15533,0.382484 0.0424,0.08165 0.12238,0.141823 0.21652,0.159014 1.60979,0.305145 3.04072,1.138882 4.0292,2.342227 -1.2097,2.110139 -1.46859,4.572699 -0.72018,6.854749 0.46129,1.396727 1.28031,2.68603 2.41941,3.743249 l -4.07157,3.829203 -0.11296,0.107443 0.17416,0.150412 c 0.009,0.005 0.0141,0.01284 0.0235,0.01713 l 0.009,0.009 c 1.8122,1.560051 4.20807,2.436774 6.70749,2.445365 5.49778,-0.01284 9.9412,-4.091359 9.92708,-9.11101 0,-1.057228 -0.21653,-2.097253 -0.60721,-3.07712 m -6.28385,-6.631269 c 1.25677,-0.657539 2.57002,-0.713407 2.93717,-0.128929 0.36244,0.584476 -0.36244,1.594429 -1.61921,2.247665 -1.25677,0.657547 -2.57003,0.713415 -2.93246,0.128929 -0.36715,-0.584476 0.35773,-1.590125 1.6145,-2.247665 m 3.91623,3.528367 c 0.88021,0.859527 1.56272,1.873778 2.02872,3.012649 -4.70701,3.446716 -9.76233,6.541025 -15.02477,9.205562 z" style="fill:#e5e5e5;fill-opacity:1;stroke-width:1" id="path5" />
+</svg>

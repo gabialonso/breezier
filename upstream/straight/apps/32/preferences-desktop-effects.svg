@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" height="32" width="32" version="1.1" id="svg81" sodipodi:docname="preferences-desktop-effects.svg" inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)">
+  <metadata id="metadata85">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10" gridtolerance="10" guidetolerance="10" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-width="1085" inkscape:window-height="480" id="namedview83" showgrid="false" inkscape:zoom="7.375" inkscape:cx="1.4237288" inkscape:cy="16" inkscape:window-x="0" inkscape:window-y="25" inkscape:window-maximized="0" inkscape:current-layer="svg81" />
+  <defs id="defs35">
+    <linearGradient xlink:href="#a" id="h" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.66667,0,0,0.85555,-256.38,-429.026)" x1="418.17" y1="503.079" x2="384.571" y2="531.458" />
+    <linearGradient id="a">
+      <stop stop-color="#1abc9c" id="stop3" />
+      <stop offset="1" stop-color="#2980b9" id="stop5" />
+    </linearGradient>
+    <linearGradient xlink:href="#b" id="i" y1="521.633" x1="404.045" y2="528.35" x2="430.736" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.66667,0,0,0.85555,-256.38,-429.027)" />
+    <linearGradient id="b">
+      <stop stop-color="#cc4a5e" id="stop9" />
+      <stop offset="1" stop-color="#aa478a" id="stop11" />
+    </linearGradient>
+    <linearGradient xlink:href="#c" id="j" y1="542.224" x1="398.092" y2="524.9" x2="394.003" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.66667,0,0,0.85555,-256.38,-429.027)" />
+    <linearGradient id="c">
+      <stop stop-color="#334545" id="stop15" />
+      <stop offset="1" stop-color="#536161" id="stop17" />
+    </linearGradient>
+    <linearGradient xlink:href="#c" id="k" y1="568.798" x1="431.571" y2="562.798" x2="439.571" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.66667,0,0,0.85555,303.047,-463.249)" />
+    <linearGradient xlink:href="#c" id="l" y1="581.87" x1="406.537" y2="572.678" x2="423.32" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.66667,0,0,0.85555,303.048,-463.249)" />
+    <linearGradient xlink:href="#c" id="m" y1="572.334" x1="423.054" y2="566.766" x2="431.225" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.66667,0,0,0.85555,303.047,-463.249)" />
+    <linearGradient xlink:href="#c" id="n" y1="577.102" x1="431.313" y2="571.445" x2="440.632" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.66667,0,0,0.85555,303.048,-463.249)" />
+    <linearGradient xlink:href="#c" id="o" y1="577.362" x1="430.567" y2="591.328" x2="423.75" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.66667,0,0,0.85555,303.048,-463.249)" />
+    <linearGradient id="d">
+      <stop stop-color="#383e51" id="stop25" />
+      <stop offset="1" stop-color="#655c6f" stop-opacity="0" id="stop27" />
+    </linearGradient>
+    <linearGradient id="e">
+      <stop stop-color="#eff0f1" id="stop30" />
+      <stop offset="1" stop-color="#fcfcfc" id="stop32" />
+    </linearGradient>
+  </defs>
+  <linearGradient id="g">
+    <stop offset="0" stop-color="#eff0f1" id="stop37" />
+    <stop offset="1" stop-color="#fcfcfc" id="stop39" />
+  </linearGradient>
+  <linearGradient id="f">
+    <stop offset="0" stop-color="#334545" id="stop42" />
+    <stop offset="1" stop-color="#536161" id="stop44" />
+  </linearGradient>
+  <linearGradient id="q" gradientUnits="userSpaceOnUse" x1="16" x2="16" xlink:href="#g" y1="21" y2="7" />
+  <linearGradient id="p" gradientUnits="userSpaceOnUse" x1="394.571" x2="408.571" y1="523.798" y2="537.798" gradientTransform="translate(-384.571,-515.798)">
+    <stop offset="0" stop-color="#292c2f" id="stop48" />
+    <stop offset="1" stop-color="#292c2f" stop-opacity="0" id="stop50" />
+  </linearGradient>
+  <path d="M5 2L5 2L0.6667 2Q0 2 0 2.6667L0 7.001L0 7.001L0 25.001L0 25.001L0 29.3333Q0 30 0.6667 30L5 30L5 30L27 30L27 30L31.3333 30Q32 30 32 29.3333L32 25L32 25L32 7L32 7L32 2.6677Q32 2.001 31.3333 2.001L27 2.001L27 2.001z" id="path53" style="fill:url(#h)" inkscape:connector-curvature="0" />
+  <path d="M25.746 30L27 30L27 30L31.3333 30Q32 30 32 29.3333L32 25L32 25L32 7L32 7L32 3.9477Q32 3.281 31.3333 3.281L30.271 3.281L30.271 3.281L9.977 18.316L25.747 30z" id="path55" style="fill:url(#i)" inkscape:connector-curvature="0" />
+  <path d="M0.117 25.58L0 25.58L0 29.3333Q0 30 0.6667 30L5 30L5 30L25.895 30L10 18.256z" id="path57" style="fill:url(#j)" inkscape:connector-curvature="0" />
+  <path d="M 15.506,22.335 10,18.255 v 8.16 z" id="path59" style="fill:url(#k)" inkscape:connector-curvature="0" />
+  <path d="M 21.011,26.413 V 30 h 4.841 l -4.84,-3.587 z" id="path61" style="fill:url(#l)" inkscape:connector-curvature="0" />
+  <path d="M 15.506,22.335 V 30 h 0.666 l 4.84,-3.586 -5.506,-4.08 z" id="path63" style="fill:url(#m)" inkscape:connector-curvature="0" />
+  <path d="M 10,26.414 V 30 h 4.84 z" id="path65" style="fill:url(#n)" inkscape:connector-curvature="0" />
+  <path d="M 21.011,26.413 16.171,30 h 4.84 z" id="path67" style="fill:url(#o)" inkscape:connector-curvature="0" />
+  <path d="M32 9.971L32 7.001L32 7.001L32 3.9477Q32 3.281 31.3333 3.281L30.271 3.281L30.271 3.281L9.977 18.318z" id="path69" inkscape:connector-curvature="0" style="fill:#aa478a" />
+  <path d="M0.124 26L0 26L0 29.3333Q0 30 0.6667 30L5 30L5 30L27 30L27 30L31.3333 30Q32 30 32 29.3333L32 26L31.892 26z" id="path71" inkscape:connector-curvature="0" style="fill:#ffffff;fill-opacity:0.78399999" />
+  <circle cx="28" cy="28" r="1" id="circle73" style="fill:#4d4d4d" />
+  <path d="m 2,27 v 1 h 1 v -1 z m 1,1 v 1 h 1 v -1 z" id="path75" inkscape:connector-curvature="0" style="fill:#4d4d4d" />
+  <path d="M20.846 30L27 30L27 30L31.3333 30Q32 30 32 29.3333L32 25L32 25L32 18.846L20.16 7.006L17.328 9.828L14.5 7L15.031 9.031L13 8.5L15.828 11.328L15.328 11.828L10.5 7L11.031 9.031L9 8.5L12 11.5L11 11.5L13.328 13.828L9 18.154z" id="path77" style="opacity:0.2;fill:url(#p)" inkscape:connector-curvature="0" />
+  <path d="M 10.5,7 9.969,7.969 9,8.5 9.969,9.031 10.5,10 11.031,9.031 12,8.5 11.031,7.969 Z m 4,0 L 13.969,7.969 13,8.5 13.969,9.031 14.5,10 15.031,9.031 16,8.5 15.031,7.969 Z M 20.154,7 9,18.154 11.846,21 23,9.846 Z m 0,1.422 1.422,1.424 -3.326,3.33 -1.424,-1.424 z M 12.5,10 11.969,10.969 11,11.5 11.969,12.031 12.5,13 13.031,12.031 14,11.5 13.031,10.969 Z" id="path79" style="fill:url(#q)" inkscape:connector-curvature="0" />
+</svg>

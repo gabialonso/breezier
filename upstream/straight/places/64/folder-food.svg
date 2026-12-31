@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg4" sodipodi:docname="folder-food.svg" inkscape:version="1.4.2 (unknown)">
+  <sodipodi:namedview id="namedview4" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="11.890625" inkscape:cx="31.95795" inkscape:cy="32" inkscape:current-layer="svg4" />
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+      color:#232629;
+      }
+      .ColorScheme-Accent {
+      color:#3daee9;
+      }
+    </style>
+  </defs>
+  <path style="fill:currentColor" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Accent" id="path1" />
+  <path style="fill-opacity:0.33" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" />
+  <path style="fill:#ffffff;fill-opacity:0.2" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" />
+  <path style="fill-opacity:0.2" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" />
+  <path d="m 22.097836,27.008769 a 1.1,1.1106242 0 0 0 -1.1,1.110622 v 4.442498 1.665934 c 0,1.876957 1.132998,3.476258 2.75,4.131523 v 6.97472 a 1.6499999,1.6659362 0 0 0 1.649996,1.665935 1.6499999,1.6659362 0 0 0 1.650003,-1.665935 v -6.97472 c 1.616997,-0.655265 2.75,-2.254566 2.75,-4.131523 v -1.665934 -4.442498 a 1.1,1.1106242 0 0 0 -1.1,-1.110622 1.1,1.1106242 0 0 0 -1.099999,1.110622 v 4.442498 a 0.54999998,0.55531208 0 0 1 -0.550001,0.555311 0.54999998,0.55531208 0 0 1 -0.55,-0.555311 v -4.442498 a 1.1,1.1106242 0 0 0 -1.100003,-1.110622 1.1,1.1106242 0 0 0 -1.099998,1.110622 v 4.442498 A 0.54999998,0.55531208 0 0 1 23.747836,33.1172 0.54999998,0.55531208 0 0 1 23.197834,32.561889 v -4.442498 a 1.1,1.1106242 0 0 0 -1.099998,-1.110622 m 18.567996,0 c -0.142999,0 -0.285999,0.09996 -0.417997,0.177699 l -3.850001,2.321204 v 4.164841 h -4.4 v 2.221248 h 1.100002 l 1.1,11.10624 h 6.599999 l 1.1,-11.10624 h 1.100001 v -2.221248 h -4.400003 v -2.954261 l 2.750001,-1.665934 c 0.550001,-0.310978 0.693001,-0.932927 0.373999,-1.488239 -0.230999,-0.399824 -0.638001,-0.610844 -1.056001,-0.55531 z" id="path5" style="fill:#e5e5e5;fill-opacity:1;stroke-width:0.999997" />
+</svg>

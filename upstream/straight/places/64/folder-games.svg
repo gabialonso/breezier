@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg4" sodipodi:docname="folder-games.svg" inkscape:version="1.4.2 (unknown)">
+  <sodipodi:namedview id="namedview4" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="true" inkscape:zoom="11.890625" inkscape:cx="32" inkscape:cy="32" inkscape:current-layer="svg4">
+    <inkscape:grid id="grid4" units="px" originx="0" originy="0" spacingx="1" spacingy="1" empcolor="#0099e5" empopacity="0.30196078" color="#0099e5" opacity="0.14902" empspacing="5" enabled="true" visible="true" />
+  </sodipodi:namedview>
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+      color:#232629;
+      }
+      .ColorScheme-Accent {
+      color:#3daee9;
+      }
+    </style>
+  </defs>
+  <path style="fill:currentColor" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Accent" id="path1" />
+  <path style="fill-opacity:0.33" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" />
+  <path style="fill:#ffffff;fill-opacity:0.2" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" />
+  <path style="fill-opacity:0.2" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" />
+  <g id="g1" transform="translate(-1)">
+    <path d="m 26,29 c -2.21,0 -4,2.685 -4,5.999 v 6.998 c 0,1.78 2.154,2.673 3.414,1.413 l 2.414,-2.413 h 0.676 a 2.5,2.5 0 0 0 1.996,1 2.5,2.5 0 0 0 1.992,-1 h 0.906 a 2.5,2.5 0 0 0 1.997,1 2.5,2.5 0 0 0 1.992,-1 h 0.785 l 2.414,2.413 C 41.846,44.67 44,43.777 44,41.997 V 34.999 C 44,31.685 42.21,29 40,29 Z m 0,1 h 14 c 1.657,0 3,2.238 3,4.999 v 6.998 c 0,0.89 -1.077,1.336 -1.707,0.707 l -2.707,-2.707 h -1.779 a 1.5,1.5 0 0 1 -1.412,1 A 1.5,1.5 0 0 1 34,40.042 v -0.045 h -2.088 a 1.5,1.5 0 0 1 -1.412,1 1.5,1.5 0 0 1 -1.412,-1 h -1.674 l -2.707,2.707 C 24.077,43.334 23,42.888 23,41.997 v -6.998 c 0,-2.76 1.343,-5 3,-5 z" id="path21-1" style="fill:#eff0f1;fill-opacity:1" />
+    <path d="m 26,30.900107 v 2 h -2 v 2.000001 h 2 v 1.999999 h 2 v -1.999999 h 2 v -2.000001 h -2 v -2 z m 11,7.500001 a 1.5,1.5 0 0 1 -1.5,1.5 1.5,1.5 0 0 1 -1.5,-1.5 1.5,1.5 0 0 1 1.5,-1.500001 1.5,1.5 0 0 1 1.5,1.500001 z m -5,0 a 1.5,1.5 0 0 1 -1.5,1.5 1.5,1.5 0 0 1 -1.5,-1.5 1.5,1.5 0 0 1 1.5,-1.500001 1.5,1.5 0 0 1 1.5,1.500001 z m 8,-2.500001 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z m 2,-2 a 1,1 0 0 1 -1,1.000001 1,1 0 0 1 -1,-1.000001 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z m -2,-2 a 1,1 0 0 1 -1,1 1,1 0 0 1 -1,-1 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z m -2,2 a 1,1 0 0 1 -1,1.000001 1,1 0 0 1 -1,-1.000001 1,1 0 0 1 1,-1 1,1 0 0 1 1,1 z" id="path23-1" style="fill:#eff0f1;fill-opacity:1" />
+  </g>
+</svg>

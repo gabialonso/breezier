@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" version="1.1">
+ <defs>
+  <linearGradient id="linearGradient4386">
+   <stop style="stop-color:#000000;stop-opacity:1;" offset="0" />
+   <stop style="stop-color:#000000;stop-opacity:0;" offset="1" />
+  </linearGradient>
+  <linearGradient xlink:href="#linearGradient4299" id="linearGradient4415" x1="408.571" y1="543.773" x2="408.632" y2="503.67" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="linearGradient4227">
+   <stop offset="0" style="stop-color:#2e3436;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#555753;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient xlink:href="#linearGradient4227" id="linearGradient4437" x1="408.571" y1="535.199" x2="408.571" y2="512.397" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.96481792,0,0,0.96481792,14.374377,18.428304)" />
+  <linearGradient id="linearGradient4299">
+   <stop offset="0" style="stop-color:#1064d3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#14c6fd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient xlink:href="#linearGradient4386" id="linearGradient4392" x1="9.077" y1="9.083" x2="42.946" y2="42.953" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g transform="translate(-384.57143,-499.798)">
+  <path style="fill:url(#linearGradient4415);fill-opacity:1.0" d="M391.57 503.8L425.57 503.8L425.57 503.8L427.57 503.8Q428.57 503.8 428.57 504.8L428.57 506.8L428.57 506.8L428.57 540.8L428.57 540.8L428.57 542.8Q428.57 543.8 427.57 543.8L425.57 543.8L425.57 543.8L391.57 543.8L391.57 543.8L389.57 543.8Q388.57 543.8 388.57 542.8L388.57 540.8L388.57 540.8L388.57 506.8L388.57 506.8L388.57 504.8Q388.57 503.8 389.57 503.8L391.57 503.8L391.57 503.8z" />
+  <path style="fill:#000000;fill-opacity:1;opacity:0.2" d="M4 40L4 41L3.9986 41L3.9986 43Q3.9986 44 4.9986 44L7 44L7 44L41 44L41 44L42.9986 44Q43.9986 44 43.9986 43L43.9986 41L44 41L44 40L43.9986 40L43.9986 42Q43.9986 43 42.9986 43L41 43L41 43L7 43L7 43L4.9986 43Q3.9986 43 3.9986 42L3.9986 40L4 40z" transform="translate(384.57143,499.798)" />
+  <path style="opacity:0.2;fill:url(#linearGradient4392);fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M38.3262 9.4023L9.3867 38.3418L15.0449 44L41 44L41 44L42.9986 44Q43.9986 44 43.9986 43L43.9986 41L44 41L44 15.0762L38.3262 9.4023z" transform="translate(384.57143,499.798)" />
+  <path style="fill:#f8f8f8;fill-opacity:1;stroke:none;stroke-width:11.24999905" d="M395.392 508.8L421.748 508.8L421.748 508.8L422.57 508.8Q423.57 508.8 423.57 509.8L423.57 510.622L423.57 510.622L423.57 536.978L423.57 536.978L423.57 537.8Q423.57 538.8 422.57 538.8L421.748 538.8L421.748 538.8L395.392 538.8L395.392 538.8L394.57 538.8Q393.57 538.8 393.57 537.8L393.57 536.978L393.57 536.978L393.57 510.622L393.57 510.622L393.57 509.8Q393.57 508.8 394.57 508.8L395.392 508.8L395.392 508.8z" />
+  <path style="fill:url(#linearGradient4437);fill-opacity:1;stroke:none;stroke-width:3.17499971" d="m 397.57143,512.79801 0,21.99999 4.88889,0 5.11111,0 0,-5 -5,0 0,-12 5,0 0,-4.99999 -5.11111,0 z m 12,0 0,4.99999 5,0 0,12 -5,0 0,5 5.11111,0 4.88889,0 0,-22 -4.88889,0 -5.11111,0 z" />
+ </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg4" sodipodi:docname="folder-bitwarden.svg" inkscape:version="1.4.2 (unknown)">
+  <sodipodi:namedview id="namedview4" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="11.890625" inkscape:cx="31.95795" inkscape:cy="32" inkscape:current-layer="svg4" />
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+      color:#232629;
+      }
+      .ColorScheme-Accent {
+      color:#3daee9;
+      }
+    </style>
+  </defs>
+  <path style="fill:currentColor" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Accent" id="path1" />
+  <path style="fill-opacity:0.33" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" />
+  <path style="fill:#ffffff;fill-opacity:0.2" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" />
+  <path style="fill-opacity:0.2" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" />
+  <path d="M 39.747919,27.2467 A 0.81788103,0.80331877 0 0 0 39.150623,27.000044 H 23.84844 a 0.81363896,0.79915221 0 0 0 -0.596436,0.246656 0.81448737,0.79998552 0 0 0 -0.251978,0.584996 v 9.999816 c 0,0.745818 0.147623,1.485807 0.443724,2.220794 0.296102,0.733315 0.664313,1.383301 1.102947,1.954123 0.438638,0.566663 0.960418,1.12165 1.567891,1.660806 a 18.501591,18.172173 0 0 0 1.67988,1.34081 c 0.513301,0.355825 1.047804,0.691654 1.606065,1.009983 0.557421,0.317492 0.954482,0.531656 1.187797,0.643321 0.234158,0.111671 0.424212,0.200827 0.563352,0.259164 a 0.7771567,0.76331953 0 0 0 0.690619,0 c 0.142537,-0.06074 0.330036,-0.147502 0.565901,-0.259164 0.233312,-0.111671 0.630376,-0.328325 1.188638,-0.643321 a 21.469379,21.087119 0 0 0 1.606916,-1.009983 18.572858,18.24217 0 0 0 1.681582,-1.341643 c 0.607464,-0.539156 1.128398,-1.091648 1.567034,-1.660804 0.438639,-0.569157 0.805158,-1.219141 1.102952,-1.954127 0.296949,-0.73249 0.444577,-1.47248 0.444577,-2.220795 v -9.99649 A 0.80600311,0.79165234 0 0 0 39.747919,27.2467 Z m -1.972586,10.678974 c 0,3.619933 -6.275798,6.739044 -6.275798,6.739044 V 29.141671 h 6.275798 v 8.783167 z" id="path5" style="fill:#e5e5e5;fill-opacity:1;stroke-width:0.99817" />
+</svg>

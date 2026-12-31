@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" version="1.1">
+ <path style="opacity:.2" d="M7 5L41 5L41 5L43 5Q44 5 44 6L44 8L44 8L44 42L44 42L44 44Q44 45 43 45L41 45L41 45L7 45L7 45L5 45Q4 45 4 44L4 42L4 42L4 8L4 8L4 6Q4 5 5 5L7 5L7 5z" />
+ <path style="fill:#3f3f3f" d="M7 4L41 4L41 4L43 4Q44 4 44 5L44 7L44 7L44 41L44 41L44 43Q44 44 43 44L41 44L41 44L7 44L7 44L5 44Q4 44 4 43L4 41L4 41L4 7L4 7L4 5Q4 4 5 4L7 4L7 4z" />
+ <path d="m9 18v11h6v-11zm18 0-11 11h5v6h6zm6.5 0a5.5 5.5 0 0 0-5.5 5.5 5.5 5.5 0 0 0 5.5 5.5 5.5 5.5 0 0 0 5.5-5.5 5.5 5.5 0 0 0-5.5-5.5z" style="opacity:.2" />
+ <path d="m9 17v11h6v-11h-6zm18 0-11 11h5v6h6v-17zm6.5 0a5.5 5.5 0 0 0-5.5 5.5 5.5 5.5 0 0 0 5.5 5.5 5.5 5.5 0 0 0 5.5-5.5 5.5 5.5 0 0 0-5.5-5.5z" style="fill:#ffffff" />
+ <path d="M7 4L7 4L5 4Q4 4 4 5L4 7L4 7L4 8L4 8L4 6Q4 5 5 5L7 5L7 5L41 5L41 5L43 5Q44 5 44 6L44 8L44 8L44 7L44 7L44 5Q44 4 43 4L41 4L41 4L7 4z" style="fill:#ffffff;opacity:.1" />
+</svg>

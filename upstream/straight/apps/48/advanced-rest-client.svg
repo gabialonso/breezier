@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" version="1">
+ <path style="opacity:0.2" d="M7 5L41 5L41 5L43 5Q44 5 44 6L44 8L44 8L44 42L44 42L44 44Q44 45 43 45L41 45L41 45L7 45L7 45L5 45Q4 45 4 44L4 42L4 42L4 8L4 8L4 6Q4 5 5 5L7 5L7 5z" />
+ <path style="fill:#16a1db" d="M7 4L41 4L41 4L43 4Q44 4 44 5L44 7L44 7L44 41L44 41L44 43Q44 44 43 44L41 44L41 44L7 44L7 44L5 44Q4 44 4 43L4 41L4 41L4 7L4 7L4 5Q4 4 5 4L7 4L7 4z" />
+ <path style="opacity:0.2" d="m 17,12 -5,6 -5,6 h 5 V 38 H 22 V 24 h 5 l -5,-6 z m 14,4 v 9 h -4 l 3.5,4 3.5,4 3.5,-4 3.5,-4 h -4 v -9 z" />
+ <path style="opacity:0.2;fill:#ffffff" d="M7 4L7 4L5 4Q4 4 4 5L4 7L4 7L4 8L4 8L4 6Q4 5 5 5L7 5L7 5L41 5L41 5L43 5Q44 5 44 6L44 8L44 8L44 7L44 7L44 5Q44 4 43 4L41 4L41 4z" />
+ <rect style="fill:#ffffff" width="10" height="16" x="12" y="21" />
+ <path style="fill:#ffffff" transform="matrix(1.3720843,0,0,0.95060788,-2.9540809,0.94233934)" d="m 14.542897,10.580241 3.644091,6.311751 3.644091,6.311751 -7.288182,0 -7.2881818,-1e-6 3.6440908,-6.31175 z" />
+ <rect style="fill:#a2cced" width="6" height="11" x="31" y="-26" transform="scale(1,-1)" />
+ <path style="fill:#a2cced" transform="matrix(0.96045902,0,0,-0.63373859,20.032143,38.705107)" d="m 14.542897,10.580241 3.644091,6.311751 3.644091,6.311751 -7.288182,0 -7.2881818,-1e-6 3.6440908,-6.31175 z" />
+</svg>

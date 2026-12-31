@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" inkscape:version="1.3.2 (091e20ef0f, 2023-11-25)" sodipodi:docname="network-workgroup.svg" id="svg14" version="1.1" viewBox="0 0 64 64">
+  <metadata id="metadata18">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview inkscape:current-layer="svg14" inkscape:window-maximized="1" inkscape:window-y="0" inkscape:window-x="0" inkscape:cy="32" inkscape:cx="32" inkscape:zoom="9.8125" showgrid="false" id="namedview16" inkscape:window-height="996" inkscape:window-width="1920" inkscape:pageshadow="2" inkscape:pageopacity="0" guidetolerance="10" gridtolerance="10" objecttolerance="10" borderopacity="1" bordercolor="#666666" pagecolor="#ffffff" inkscape:showpageshadow="2" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" />
+  <defs id="defs3051">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#31363b; }
+.ColorScheme-Background { color:#eff0f1; }
+.ColorScheme-Highlight { color:#3daee9; }
+.ColorScheme-ViewText { color:#31363b; }
+.ColorScheme-ViewBackground { color:#fcfcfc; }
+.ColorScheme-ViewHover { color:#93cee9; }
+.ColorScheme-ViewFocus { color:#3daee9; }
+.ColorScheme-ButtonText { color:#31363b; }
+.ColorScheme-ButtonBackground { color:#eff0f1; }
+.ColorScheme-ButtonHover { color:#93cee9; }
+.ColorScheme-ButtonFocus { color:#3daee9; }
+</style>
+  </defs>
+  <path style="fill:currentColor;fill-opacity:1;stroke:none" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Highlight " id="path1" sodipodi:nodetypes="ccccccsccccccccccscccccccc" />
+  <path style="fill-opacity:0.33;fill-rule:evenodd" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" sodipodi:nodetypes="ccccccsccccccc" />
+  <path style="fill:#ffffff;fill-opacity:0.2;fill-rule:evenodd" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" sodipodi:nodetypes="cccccccccccccccc" />
+  <path style="color:#31363b;fill-opacity:0.2;fill-rule:evenodd" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" sodipodi:nodetypes="cccccccccccccc" />
+  <path id="path12-1" class="ColorScheme-Background" d="M 22,27 V 47 H 42 V 27 Z m 1,1 h 18 v 2 H 23 Z m 1,3 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 3,1 h 2 v 1 h -2 z m -16,4 h 18 v 2 H 23 Z m 1,3 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 2,0 h 1 v 4 h -1 z m 3,1 h 2 v 1 h -2 z m -16,4 h 18 v 2 H 23 Z" style="color:#eff0f1;fill:#e5e5e5;fill-opacity:1;stroke:none" />
+</svg>

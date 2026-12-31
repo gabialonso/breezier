@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="64" viewBox="0 0 64 64" height="64" version="1.1" id="svg35" sodipodi:docname="application-x-kdenlivetitle.svg" inkscape:version="0.92.4 (5da689c313, 2019-01-14)">
+  <metadata id="metadata39">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10" gridtolerance="10" guidetolerance="10" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-width="1366" inkscape:window-height="707" id="namedview37" showgrid="false" inkscape:zoom="3.8984375" inkscape:cx="32" inkscape:cy="32" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg35" />
+  <defs id="defs17">
+    <linearGradient id="a" y1="61" y2="3" x2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.31818,0,0,0.75862,-10.182,7.724)">
+      <stop stop-color="#6c7a89" id="stop2" />
+      <stop offset="1" stop-color="#768492" id="stop4" />
+    </linearGradient>
+    <linearGradient id="b" y1="54" x1="3" y2="10" x2="61" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#383e51" id="stop7" />
+      <stop offset="1" stop-color="#655c6f" stop-opacity="0" id="stop9" />
+    </linearGradient>
+    <linearGradient id="c" y1="54" y2="10" x2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dedede" id="stop12" />
+      <stop offset="1" stop-color="#ececec" id="stop14" />
+    </linearGradient>
+    <linearGradient id="a-3" y1="392.35999" y2="324.66" gradientUnits="userSpaceOnUse" x2="0" gradientTransform="matrix(1,0,0,0.84587,-1,-272.73)">
+      <stop stop-color="#ffffff" stop-opacity="0" id="stop2-6" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".2" id="stop4-7" />
+    </linearGradient>
+  </defs>
+  <path style="opacity:1;fill:#748290;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="rect843-3" d="M7.8143 10L56.1857 10L56.1857 10L59.6667 10Q61 10 61 11.3333L61 14.8143L61 14.8143L61 49.1857L61 49.1857L61 52.6667Q61 54 59.6667 54L56.1857 54L56.1857 54L7.8143 54L7.8143 54L4.3333 54Q3 54 3 52.6667L3 49.1857L3 49.1857L3 14.8143L3 14.8143L3 11.3333Q3 10 4.3333 10L7.8143 10L7.8143 10z" />
+  <path style="opacity:0.75;fill:#ffffff" inkscape:connector-curvature="0" id="path18" d="m 32,21.00002 a 11,11 0 0 0 -11,11 11,11 0 0 0 11,11 11,11 0 0 0 11,-11 11,11 0 0 0 -11,-11 m 0.14453,0.95117 a 10,10 0 0 1 10,10 10,10 0 0 1 -10,10 10,10 0 0 1 -10,-10 10,10 0 0 1 10,-10" />
+  <path d="m 38.38,31.962 -10,5.538 v -11 z" id="path20" inkscape:connector-curvature="0" style="color:#000000;opacity:0.75;color-interpolation:sRGB;color-interpolation-filters:linearRGB;fill:#ffffff;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto" />
+  <path d="m 55.2,14 v 3.6 h 3.6 V 14 Z m 0,5.4 V 23 h 3.6 v -3.6 z m 0,5.4 v 3.6 h 3.6 v -3.6 z m 0,5.4 v 3.6 h 3.6 v -3.6 z m 0,5.4 v 3.6 h 3.6 v -3.6 z m 0,5.4 v 3.6 h 3.6 V 41 Z m 0,5.4 V 50 h 3.6 v -3.6 z" id="path22" inkscape:connector-curvature="0" style="color:#000000;opacity:0.75;color-interpolation:sRGB;color-interpolation-filters:linearRGB;fill:#ffffff;stroke-width:0.89999998;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto" />
+  <path d="m 5.2,14 v 3.6 H 8.8 V 14 Z m 0,5.4 V 23 h 3.6 v -3.6 z m 0,5.4 v 3.6 h 3.6 v -3.6 z m 0,5.4 v 3.6 h 3.6 v -3.6 z m 0,5.4 v 3.6 h 3.6 v -3.6 z m 0,5.4 v 3.6 H 8.8 V 41 Z m 0,5.4 V 50 h 3.6 v -3.6 z" id="path24" inkscape:connector-curvature="0" style="color:#000000;opacity:0.75;color-interpolation:sRGB;color-interpolation-filters:linearRGB;fill:#ffffff;stroke-width:0.89999998;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto" />
+  <path style="opacity:0.35;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M61 48.0312L61 48.0312L61 51.5124Q61 52.8457 59.6667 52.8457L56.1855 52.8457L56.1855 52.8457L7.8145 52.8457L7.8145 52.8457L4.3333 52.8457Q3 52.8457 3 51.5124L3 48.0312L3 48.0312L3 49.1855L3 49.1855L3 52.6667Q3 54 4.3333 54L7.8145 54L7.8145 54L56.1855 54L56.1855 54L59.6667 54Q61 54 61 52.6667L61 49.1855L61 49.1855z" id="path915" inkscape:connector-curvature="0" />
+  <path style="opacity:0.4;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M7.8145 10L7.8145 10L4.3333 10Q3 10 3 11.3333L3 15.7129L3 15.7129L3 15.7129L3 12.2318Q3 10.8984 4.3333 10.8984L7.8145 10.8984L7.8145 10.8984L56.1855 10.8984L56.1855 10.8984L59.6667 10.8984Q61 10.8984 61 12.2318L61 15.7129L61 15.7129L61 14.8145L61 14.8145L61 11.3333Q61 10 59.6667 10L56.1855 10L56.1855 10z" id="rect843-3-5" inkscape:connector-curvature="0" />
+</svg>

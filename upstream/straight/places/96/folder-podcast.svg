@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg5" sodipodi:docname="folder-podcast.svg" inkscape:version="1.3.2 (091e20ef0f, 2023-11-25)">
+  <sodipodi:namedview id="namedview5" pagecolor="#ffffff" bordercolor="#999999" borderopacity="1" inkscape:showpageshadow="2" inkscape:pageopacity="0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="11.9375" inkscape:cx="32" inkscape:cy="32" inkscape:window-width="1920" inkscape:window-height="996" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg5" />
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Highlight {
+        color:#3daee9;
+      }
+      </style>
+  </defs>
+  <path style="color:#3daee9;fill:#ffb380;fill-opacity:1;stroke:none" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Highlight" id="path1" sodipodi:nodetypes="ccccccsccccccccccscccccccc" />
+  <path style="fill-opacity:0.33;fill-rule:evenodd" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" sodipodi:nodetypes="ccccccsccccccc" />
+  <path style="fill:#ffffff;fill-opacity:0.2;fill-rule:evenodd" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" sodipodi:nodetypes="cccccccccccccccc" />
+  <path style="color:#31363b;fill-opacity:0.2;fill-rule:evenodd" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" sodipodi:nodetypes="cccccccccccccc" />
+  <path style="color:#232629;fill:currentColor;fill-opacity:0.6;stroke:none" d="m 21,26 v 3 a 19,19 0 0 1 19,19 h 3 A 22,22 0 0 0 21,26 Z m 0,7 v 3 a 12,12 0 0 1 12,12 h 3 A 15,15 0 0 0 21,33 Z m 3.5,8 C 22.561,41 21,42.561 21,44.5 21,46.439 22.561,48 24.5,48 26.439,48 28,46.439 28,44.5 28,42.561 26.439,41 24.5,41 Z" class="ColorScheme-Text" id="path5-5" />
+</svg>

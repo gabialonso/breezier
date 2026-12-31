@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="64" version="1.1" height="64" id="svg1" sodipodi:docname="folder-green.svg" inkscape:version="1.3.2 (091e20ef0f, 2023-11-25)">
+  <sodipodi:namedview id="namedview1" pagecolor="#ffffff" bordercolor="#999999" borderopacity="1" inkscape:showpageshadow="2" inkscape:pageopacity="0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="4.2205436" inkscape:cx="54.732286" inkscape:cy="13.979242" inkscape:window-width="1920" inkscape:window-height="996" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="layer1" />
+  <defs id="defs5455">
+    <linearGradient id="linearGradient4172">
+      <stop style="stop-color:#3bad7e" id="stop4174" />
+      <stop offset="1" style="stop-color:#45cc87" id="stop4176" />
+    </linearGradient>
+  </defs>
+  <metadata id="metadata5458" />
+  <g inkscape:label="Capa 1" inkscape:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -384.57143 -483.798)">
+    <path style="color:#3daee9;fill:#3bad7e;fill-opacity:1;stroke:none;stroke-width:0.999999" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Highlight" id="path1" sodipodi:nodetypes="ccccccsccccccccccscccccccc" transform="translate(384.57 483.8)" />
+    <path style="fill-opacity:0.33;fill-rule:evenodd;stroke-width:0.999999" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" sodipodi:nodetypes="ccccccsccccccc" transform="translate(384.57 483.8)" />
+    <path style="fill:#ffffff;fill-opacity:0.2;fill-rule:evenodd;stroke-width:0.999999" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" sodipodi:nodetypes="cccccccccccccccc" transform="translate(384.57 483.8)" />
+    <path style="color:#31363b;fill-opacity:0.2;fill-rule:evenodd;stroke-width:0.999999" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" sodipodi:nodetypes="cccccccccccccc" transform="translate(384.57 483.8)" />
+  </g>
+</svg>

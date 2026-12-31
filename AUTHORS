@@ -5,6 +5,7 @@ Modified by l4k1
 Main work for the icon theme: Uri Herrera, Ken Vermette, Andrew Lake, Alexey Varfolomeev, Alessandro Longo, varlesh and Andreas Kainz
 
 Breezier is based on Breeze Chameleon by L4ki, changed since 2026-12-30 by gabialonso.
+The icons in upstream/straight and upstream/straight-light are the ones of Breeze Chameleon, Breeze and icons/restored with their corners straightened, under their license.
 Logos used as templates come mainly from Simple Icons (https://simpleicons.org).
 The launcher icons in icons/symbolic, some icons in icons/restored that Breeze removed, and the icons in upstream/breeze and upstream/breeze-dark come from the original Breeze icons (https://invent.kde.org/frameworks/breeze-icons), LGPL-3.0-or-later.
 The KDE Connect icon comes from KDE Connect (GPL-2.0-or-later), and the Haruna icon from Haruna by George Florea Bănuș (CC BY 4.0). The KClock icon comes from KClock by Devin Lin (CC BY 4.0), and the KWeather icon from KWeather by Han Young and Devin Lin (GPL-2.0-or-later).

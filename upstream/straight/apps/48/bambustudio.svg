@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" version="1.1">
+ <path d="M35 45L13 45L13 45L5 45Q4 45 4 44L4 36L4 36L4 14L4 14L4 6Q4 5 5 5L13 5L13 5L35 5L35 5L43 5Q44 5 44 6L44 14L44 14L44 36L44 36L44 44Q44 45 43 45L35 45L35 45z" style="opacity:.2" />
+ <path d="M35 44L13 44L13 44L5 44Q4 44 4 43L4 35L4 35L4 13L4 13L4 5Q4 4 5 4L13 4L13 4L35 4L35 4L43 4Q44 4 44 5L44 13L44 13L44 35L44 35L44 43Q44 44 43 44L35 44L35 44z" style="fill:#33b34f" />
+ <path d="M13 4L13 4L5 4Q4 4 4 5L4 13L4 13L4 14L4 14L4 6Q4 5 5 5L13 5L13 5L35 5L35 5L43 5Q44 5 44 6L44 14L44 14L44 13L44 13L44 5Q44 4 43 4L35 4L35 4L13 4z" style="fill:#ffffff;opacity:.2" />
+ <path d="m25 22v19h10l1e-6 -14z" style="opacity:.2" />
+ <path d="m25 11v9l10.000001 5-1e-6 -14z" style="opacity:.2" />
+ <path d="m13 41v-10l10-4v14z" style="opacity:.2" />
+ <path d="m13.000306 29-3.06e-4 -18h10v14z" style="opacity:.2" />
+ <path d="m25 21v19h10l1e-6 -14z" style="fill:#f3f3f3" />
+ <path d="m25 10v9l10.000001 5-1e-6 -14z" style="fill:#f3f3f3" />
+ <path d="m13 40v-10l10-4v14z" style="fill:#f3f3f3" />
+ <path d="m13.000306 28-3.06e-4 -18h10v14z" style="fill:#f3f3f3" />
+</svg>

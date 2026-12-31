@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg5" sodipodi:docname="folder-blender.svg" inkscape:version="1.3.2 (091e20ef0f, 2023-11-25)">
+  <sodipodi:namedview id="namedview5" pagecolor="#ffffff" bordercolor="#999999" borderopacity="1" inkscape:showpageshadow="2" inkscape:pageopacity="0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="11.9375" inkscape:cx="30.910995" inkscape:cy="33.759162" inkscape:window-width="1920" inkscape:window-height="996" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg5" />
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Highlight {
+        color:#3daee9;
+      }
+      </style>
+  </defs>
+  <path style="color:#3daee9;fill:#ff9955;fill-opacity:1;stroke:none;stroke-width:0.999999" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Highlight" id="path1" sodipodi:nodetypes="ccccccsccccccccccscccccccc" />
+  <path style="fill-opacity:0.33;fill-rule:evenodd;stroke-width:0.999999" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" sodipodi:nodetypes="ccccccsccccccc" />
+  <path style="fill:#ffffff;fill-opacity:0.2;fill-rule:evenodd;stroke-width:0.999999" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" sodipodi:nodetypes="cccccccccccccccc" />
+  <path style="color:#31363b;fill-opacity:0.2;fill-rule:evenodd;stroke-width:0.999999" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" sodipodi:nodetypes="cccccccccccccc" />
+  <path style="color:#232629;fill:currentColor;fill-opacity:0.6;stroke:none" d="m 30.625,26 a 1.5,1.5 0 0 0 -1.5,1.5 1.5,1.5 0 0 0 0.475,1 H 29.5 L 33,32 H 21.5 A 1.5,1.5 0 0 0 20,33.5 1.5,1.5 0 0 0 21.5,35 H 27 l -6.4,6.4 a 1.5,1.5 0 0 0 -0.6,1.2 1.5,1.5 0 0 0 1.5,1.5 1.5,1.5 0 0 0 1.1,-0.5 c 0,0 0,0 0,0 L 26,40.2 a 8,8 0 0 0 8,7.8 8,8 0 0 0 8,-8 8,8 0 0 0 -3,-6.3 L 31.7,26.5 A 1.5,1.5 0 0 0 30.625,26 Z M 34,35 a 5,5 0 0 1 3,1 l 0.9,0.9 v 0 a 5,5 0 0 1 1.1,3.1 5,5 0 0 1 -5,5 5,5 0 0 1 -5,-5 5,5 0 0 1 5,-5 z m 0,3 a 2,2 0 0 0 -2,2 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -2,-2 z" class="ColorScheme-Text" id="path5-6" />
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" version="1.1" id="svg37" sodipodi:docname="preferences-desktop-theme-windowdecorations.svg" inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)">
+  <metadata id="metadata41">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10" gridtolerance="10" guidetolerance="10" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-width="1076" inkscape:window-height="480" id="namedview39" showgrid="false" inkscape:zoom="4.9166667" inkscape:cx="23.999982" inkscape:cy="14.999998" inkscape:window-x="0" inkscape:window-y="25" inkscape:window-maximized="0" inkscape:current-layer="svg37" />
+  <defs id="defs15">
+    <linearGradient id="b">
+      <stop id="stop2" />
+      <stop offset="1" stop-opacity="0" id="stop4" />
+    </linearGradient>
+    <linearGradient y2="502.655" x2="0" y1="543.798" gradientTransform="matrix(.5 0 0 .46417 -209.978 -215.479)" gradientUnits="userSpaceOnUse" id="c" xlink:href="#a" />
+    <linearGradient id="a">
+      <stop stop-color="#c6cdd1" id="stop8" />
+      <stop offset="1" stop-color="#e0e5e7" id="stop10" />
+    </linearGradient>
+    <linearGradient xlink:href="#b" id="e" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 .86047 -424.16 -425.032)" x1="431.161" y1="511.389" x2="465.161" y2="543.929" />
+    <linearGradient xlink:href="#b" id="d" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 .86047 -424.16 -425.032)" x1="431.161" y1="511.389" x2="465.161" y2="543.929" />
+  </defs>
+  <path fill="url(#c)" id="rect17" d="M5 5L43 5L43 5L47 5Q48 5 48 6L48 10L48 10L48 38L48 38L48 42Q48 43 47 43L43 43L43 43L5 43L5 43L1 43Q0 43 0 42L0 38L0 38L0 10L0 10L0 6Q0 5 1 5L5 5L5 5z" />
+  <path d="M1.1 41L0 41L0 42Q0 43 1 43L5 43L5 43L43 43L43 43L47 43Q48 43 48 42L48 41L46.9 41z" fill="#99a1a7" id="path19" />
+  <path d="M6 43L43 43L43 43L47 43Q48 43 48 42L48 38L48 38L48 18L44.76 14.76L3.24 40.24z" opacity=".2" fill="url(#e)" fill-rule="evenodd" id="path23" />
+  <path d="M24 11L48 11L48 10L48 10L48 6Q48 5 47 5L43 5L43 5L24 5L24 11z" fill="#566069" id="path25" />
+  <path d="M24 11L24 5L5 5L5 5L1 5Q0 5 0 6L0 10L0 10L0 11L24 11z" fill="#eff0f1" id="path27" />
+  <path d="M0 11h48v1H0z" fill="#3daee9" id="path29" />
+  <rect width="4" height="4" x="40" y="6" rx="2" fill="#eff0f1" id="rect31" />
+  <path id="rect33" style="fill:#ffffff" d="M6 14L42 14L42 14L45 14Q46 14 46 15L46 18L46 18L46 37L46 37L46 40Q46 41 45 41L42 41L42 41L6 41L6 41L3 41Q2 41 2 40L2 37L2 37L2 18L2 18L2 15Q2 14 3 14L6 14L6 14z" />
+  <rect rx="2" y="6" x="-8" height="4" width="4" transform="scale(-1 1)" fill="#566069" id="rect35" />
+</svg>

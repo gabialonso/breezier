@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" version="1.1" id="svg40" sodipodi:docname="openbox.svg" inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)">
+  <metadata id="metadata44">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10" gridtolerance="10" guidetolerance="10" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-width="1076" inkscape:window-height="480" id="namedview42" showgrid="false" inkscape:zoom="4.9166667" inkscape:cx="2.6440678" inkscape:cy="24" inkscape:window-x="0" inkscape:window-y="25" inkscape:window-maximized="0" inkscape:current-layer="svg40" />
+  <defs id="defs20">
+    <linearGradient id="b">
+      <stop id="stop2" />
+      <stop offset="1" stop-opacity="0" id="stop4" />
+    </linearGradient>
+    <linearGradient y2="502.655" x2="0" y1="543.798" gradientTransform="matrix(0.5,0,0,0.46417,-209.978,-215.479)" gradientUnits="userSpaceOnUse" id="d" xlink:href="#a" />
+    <linearGradient id="a">
+      <stop stop-color="teal" id="stop8" />
+      <stop offset="1" stop-color="#0ff" id="stop10" />
+    </linearGradient>
+    <linearGradient xlink:href="#b" id="f" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,0.86047,-444.16,-425.032)" x1="431.161" y1="511.389" x2="465.161" y2="543.929" />
+    <linearGradient xlink:href="#b" id="e" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,0.86047,-444.16,-425.032)" x1="431.161" y1="511.389" x2="465.161" y2="543.929" />
+    <linearGradient id="c">
+      <stop stop-color="#555753" id="stop15" />
+      <stop offset="1" stop-color="#2e3436" id="stop17" />
+    </linearGradient>
+  </defs>
+  <path id="rect22" style="fill:url(#d)" d="M5 5L43 5L43 5L47 5Q48 5 48 6L48 10L48 10L48 38L48 38L48 42Q48 43 47 43L43 43L43 43L5 43L5 43L1 43Q0 43 0 42L0 38L0 38L0 10L0 10L0 6Q0 5 1 5L5 5L5 5z" />
+  <path d="M1.1 41L0 41L0 42Q0 43 1 43L5 43L5 43L43 43L43 43L47 43Q48 43 48 42L48 41L46.9 41z" id="path24" inkscape:connector-curvature="0" style="opacity:0.3;fill:#99a1a7" />
+  <path d="M24.035 11L48 11L48 10L48 10L48 6Q48 5 47 5L43 5L43 5L24.014 5z" id="path30" inkscape:connector-curvature="0" style="fill:#008080" />
+  <path d="m 0,11 h 48 v 1 H 0 Z" id="path32" inkscape:connector-curvature="0" style="fill:#4d4d4d" />
+  <rect width="4" height="4" x="40" y="6" rx="2" id="rect34" style="fill:#eff0f1" />
+  <path id="rect36" style="opacity:0.8;fill:#ffffff" d="M6 14L42 14L42 14L45 14Q46 14 46 15L46 18L46 18L46 37L46 37L46 40Q46 41 45 41L42 41L42 41L6 41L6 41L3 41Q2 41 2 40L2 37L2 37L2 18L2 18L2 15Q2 14 3 14L6 14L6 14z" />
+  <rect rx="2" y="6" x="-8" height="4" width="4" transform="scale(-1,1)" id="rect38" style="fill:#566069" />
+</svg>

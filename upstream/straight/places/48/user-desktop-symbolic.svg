@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+    <style type="text/css" id="current-color-scheme">
+        .ColorScheme-Text {
+            color:#eff0f1;
+        }
+        .ColorScheme-Background {
+            color:#eff0f1;
+        }
+    </style>
+    <g id="32-32-user-desktop" transform="translate(-260) translate(260,0)">
+        <path id="rect844" d="m0 0h32v32h-32z" fill="none" />
+        <path id="path819" class="ColorScheme-Text" d="M4 8C4 12 4 20 4 24L4 24L4 27.3333Q4 28 4.6667 28L8 28L8 28L24 28L24 28L27.3333 28Q28 28 28 27.3333L28 24L28 24C28 20 28 12 28 8L28 8L28 4.6667Q28 4 27.3333 4L24 4L24 4L8 4L8 4L4.6667 4Q4 4 4 4.6667L4 8L4 8zM5 8L5 8L5 5.6667Q5 5 5.6667 5L8 5L8 5L24 5L24 5L26.3333 5Q27 5 27 5.6667L27 8L27 8C27 11 27 21 27 24L27 24L27 26.3333Q27 27 26.3333 27L24 27L24 27L8 27L8 27L5.6667 27Q5 27 5 26.3333L5 24L5 24C5 21 5 11 5 8zM7 24L7 25L25 25L25 24z" fill="currentColor" />
+    </g>
+</svg>

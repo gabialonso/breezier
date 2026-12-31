@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+ <defs>
+  <linearGradient id="a" y1="543.77" x1="407.63" y2="504.13" x2="407.69" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#c6cdd1" />
+   <stop offset="1" stop-color="#e0e5e7" />
+  </linearGradient>
+  <linearGradient id="b" y1="513.81" x1="401.58" y2="532.44" x2="401.92" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#9559b6" />
+   <stop offset="1" stop-color="#8e44ad" />
+  </linearGradient>
+  <linearGradient id="c" y1="516.47" x1="417.87" y2="533.46" x2="417.53" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#1d99f3" />
+   <stop offset="1" stop-color="#2972a7" />
+  </linearGradient>
+  <linearGradient id="d" y1="26.03" x1="29.439" y2="35.796" x2="38.26" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#292c2f" />
+   <stop offset="1" stop-color="#292c2f" stop-opacity="0" />
+  </linearGradient>
+ </defs>
+ <g transform="translate(-384.57-499.8)">
+  <path fill="url(#a)" d="M391.57 503.8L425.57 503.8L425.57 503.8L427.57 503.8Q428.57 503.8 428.57 504.8L428.57 506.8L428.57 506.8L428.57 540.8L428.57 540.8L428.57 542.8Q428.57 543.8 427.57 543.8L425.57 543.8L425.57 543.8L391.57 543.8L391.57 543.8L389.57 543.8Q388.57 543.8 388.57 542.8L388.57 540.8L388.57 540.8L388.57 506.8L388.57 506.8L388.57 504.8Q388.57 503.8 389.57 503.8L391.57 503.8L391.57 503.8z" />
+  <g font-size="12.666">
+   <text x="730.88" y="132.19" font-family="Droid Sans">
+    
+   </text>
+  </g>
+  <g transform="translate(384.57 499.8)">
+   <path opacity=".15" d="M4 40L4 41L4 41L4 43Q4 44 5 44L7 44L7 44L41 44L41 44L43 44Q44 44 44 43L44 41L44 41L44 40L44 40L44 42Q44 43 43 43L41 43L41 43L7 43L7 43L5 43Q4 43 4 42L4 40L4 40" />
+   <path opacity=".2" fill="url(#d)" d="M38.902 23.994C38.902 23.994 25.259 29.969 24.187 33.933L34.257 44.003L41.003 44.003L41.003 44.003L43 44.003Q44 44.003 44 43.003L44 41.003L44.003 41.003L44.003 29.095z" />
+  </g>
+  <path fill="url(#c)" d="m412.22 516.23l-.861 4.291 5.211 3.256-6.703 4.189-1.15 5.732 14.854-9.902z" />
+  <path fill="url(#b)" d="m408.57 513.8l-15 10 11.514 7.676.869-4.332-5.383-3.363 6.926-4.328 1.125-5.617z" />
+ </g>
+</svg>

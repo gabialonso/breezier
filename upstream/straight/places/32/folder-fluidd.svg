@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg4" sodipodi:docname="folder-fluidd.svg" inkscape:version="1.4.2 (unknown)">
+  <sodipodi:namedview id="namedview4" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="11.890625" inkscape:cx="32" inkscape:cy="32" inkscape:current-layer="svg4" />
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+      color:#232629;
+      }
+      .ColorScheme-Accent {
+      color:#3daee9;
+      }
+    </style>
+  </defs>
+  <path style="fill:currentColor" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Accent" id="path1" />
+  <path style="fill-opacity:0.33" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" />
+  <path style="fill:#ffffff;fill-opacity:0.2" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" />
+  <path style="fill-opacity:0.2" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" />
+  <path d="M 32.000003,35.702342 22,29.53203 32.000003,26 42,29.53203 Z m 5.078368,3.802737 -0.904608,0.721878 -3.551277,2.831641 c -0.05377,0.04292 -0.111966,0.08165 -0.170181,0.111714 l -0.0179,0.009 -0.0048,0.0048 h -0.0041 l -0.01344,0.0041 -0.009,0.0041 -0.0041,0.0048 -0.009,0.0041 h -0.0048 c -0.107479,0.04295 -0.223919,0.06877 -0.33587,0.07306 h -0.08976 c -0.116441,-0.0048 -0.228394,-0.03003 -0.335875,-0.07306 h -0.0041 l -0.01344,-0.0041 -0.009,-0.0048 -0.01344,-0.0041 -0.01344,-0.0041 -0.009,-0.0048 -0.0179,-0.009 c -0.05823,-0.03003 -0.116443,-0.06877 -0.17018,-0.111714 L 26.615182,39.260156 24.317828,40.691019 31.998059,48 l 3.569192,-3.394528 3.815497,-3.630862 0.0048,-0.0048 z m -4.540978,-3.033594 c -0.0179,0.01287 -0.03579,0.02146 -0.05823,0.03432 -0.0048,0 -0.009,0.0048 -0.009,0.0048 -0.0179,0.009 -0.03578,0.02146 -0.05823,0.03004 0,0 -0.0048,0 -0.0048,0.0048 -0.129869,0.06017 -0.268702,0.08594 -0.407526,0.08594 -0.183609,0 -0.371695,-0.05588 -0.537392,-0.158984 l -4.679778,-2.88756 -3.57367,1.753131 8.790863,7.016795 8.795346,-7.016795 -3.578148,-1.753131 z" style="fill:#e5e5e5;fill-opacity:1;stroke-width:0.78782" id="path5" />
+</svg>

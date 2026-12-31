@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" version="1.1" id="svg32" sodipodi:docname="gnome-mime-image-tiff.svg" inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)">
+  <sodipodi:namedview id="namedview34" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:pageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" showgrid="false" inkscape:zoom="19.625" inkscape:cx="12.076433" inkscape:cy="16" inkscape:window-width="1920" inkscape:window-height="1007" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg32" />
+  <defs id="defs14">
+    <linearGradient id="b" y1="17" x1="47" y2="24" gradientUnits="userSpaceOnUse" x2="54" gradientTransform="translate(360.57 510.8)">
+      <stop stop-color="#060606" id="stop2" />
+      <stop offset="1" stop-opacity="0" id="stop4" />
+    </linearGradient>
+    <linearGradient xlink:href="#a" id="c" x1="-.978" y1="29.155" x2="-.978" y2="-1.341" gradientUnits="userSpaceOnUse" gradientTransform="translate(-20.002,0.00199995)" />
+    <linearGradient id="a" y1="392.36" y2="320.48" gradientUnits="userSpaceOnUse" x2="0" gradientTransform="matrix(.5 0 0 .42294 418.57 378.93)">
+      <stop stop-color="#fff" stop-opacity="0" id="stop8" />
+      <stop offset="1" stop-color="#fff" stop-opacity=".2" id="stop10" />
+    </linearGradient>
+    <linearGradient xlink:href="#b" id="d" gradientUnits="userSpaceOnUse" gradientTransform="translate(360.57 510.8)" x1="47" y1="17" x2="54" y2="24" />
+  </defs>
+  <path d="M23.002 5.002L4.998 5.002L4.998 5.002L2.6647 5.002Q1.998 5.002 1.998 5.6687L1.998 8.002L1.998 8.002L1.998 27.002L1.998 27.002L1.998 29.3353Q1.998 30.002 2.6647 30.002L4.998 30.002L4.998 30.002L26.998 30.002L26.998 30.002L29.3313 30.002Q29.998 30.002 29.998 29.3353L29.998 27.002L29.998 27.002L29.998 11.998L23.002 5.002z" fill="#d40e13" id="path16" />
+  <path d="M23.002 5.002L4.998 5.002L4.998 5.002L2.6647 5.002Q1.998 5.002 1.998 5.6687L1.998 8.002L1.998 8.002L1.998 27.002L1.998 27.002L1.998 29.3353Q1.998 30.002 2.6647 30.002L4.998 30.002L4.998 30.002L26.998 30.002L26.998 30.002L29.3313 30.002Q29.998 30.002 29.998 29.3353L29.998 27.002L29.998 27.002L29.998 11.998z" fill="url(#c)" id="path18" style="fill:url(#c)" />
+  <path d="M29.9936 25.7364L29.998 25.7364L29.998 28.0698Q29.998 28.7364 29.3313 28.7364L26.9936 28.7364L26.9936 28.7364L4.9936 28.7364L4.9936 28.7364L2.6647 28.7364Q1.998 28.7364 1.998 28.0698L1.998 25.7364L1.9936 25.7364L1.9936 26.9804L1.998 26.9804L1.998 29.3138Q1.998 29.9804 2.6647 29.9804L4.9936 29.9804L4.9936 29.9804L26.9936 29.9804L26.9936 29.9804L29.3313 29.9804Q29.998 29.9804 29.998 29.3138L29.998 26.9804L29.9936 26.9804z" opacity="0.25" id="path20" />
+  <path d="M23.002 5.002L5 5.002L5 5.002L2.6647 5.002Q1.998 5.002 1.998 5.6687L1.998 8.002L2 8.002L2 9.158L1.998 9.158L1.998 6.8247Q1.998 6.158 2.6647 6.158L5 6.158L5 6.158L23.002 6.158z" opacity="0.5" fill="#ffffff" id="path22" />
+  <g fill-rule="evenodd" id="g28">
+    <path d="M30 12l-7-7v7z" opacity=".5" fill="#fff" id="path24" />
+    <path d="M407.57 527.8l7 7v-7z" opacity=".2" fill="url(#d)" transform="translate(-384.57 -515.8)" id="path26" />
+  </g>
+  <path d="m 11.305706,13.279965 a 1.5,1.5 0 0 0 -1.4999998,1.5 1.5,1.5 0 0 0 1.4999998,1.5 1.5,1.5 0 0 0 1.5,-1.5 1.5,1.5 0 0 0 -1.5,-1.5 m 0,1 a 0.5,0.5 0 0 1 0.5,0.5 0.5,0.5 0 0 1 -0.5,0.5 0.5,0.5 0 0 1 -0.5,-0.5 0.5,0.5 0 0 1 0.5,-0.5 m 9.5,1 -5.6,5.58 -2.6,-2.58 -5.9999998,6 h 1.406 l 3.1199998,-3.082 1.407,-1.404 1.564,1.418 1.102,1.068 5.6,-5.398 3.594,3.398 h 1.406 z" color="#000000" opacity="0.75" fill="#ffffff" id="path30" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg4" sodipodi:docname="folder-publicshare.svg" inkscape:version="1.4.2 (unknown)">
+  <sodipodi:namedview id="namedview4" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="11.890625" inkscape:cx="32" inkscape:cy="32" inkscape:current-layer="svg4" />
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+      color:#232629;
+      }
+      .ColorScheme-Accent {
+      color:#3daee9;
+      }
+    </style>
+  </defs>
+  <path style="fill:currentColor" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Accent" id="path1" />
+  <path style="fill-opacity:0.33" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" />
+  <path style="fill:#ffffff;fill-opacity:0.2" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" />
+  <path style="fill-opacity:0.2" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" />
+  <path id="path12-3" class="ColorScheme-Background" d="m 29,27 c -2.21599,0 -4,1.78401 -4,4 0,2.21599 1.78401,4 4,4 2.21599,0 4,-1.78401 4,-4 0,-2.21599 -1.78401,-4 -4,-4 z m 0,1 c 1.66199,0 3,1.33801 3,3 0,1.66199 -1.33801,3 -3,3 -1.66199,0 -3,-1.33801 -3,-3 0,-1.66199 1.33801,-3 3,-3 z m 9,0 c -1.662,0 -3,1.338 -3,3 0,1.662 1.338,3 3,3 1.662,0 3,-1.338 3,-3 0,-1.662 -1.338,-3 -3,-3 z m 0,1 c 1.108,0 2,0.892 2,2 0,1.108 -0.892,2 -2,2 -1.108,0 -2,-0.892 -2,-2 0,-1.108 0.892,-2 2,-2 z m 0,6 c -1.108,0 -2.107078,0.446922 -2.830078,1.169922 l 0.707031,0.707031 C 36.419203,36.334703 37.169,36 38,36 c 1.662,0 3,1.338 3,3 v 3 h -3 v 1 h 4 v -4 c 0,-2.216 -1.784,-4 -4,-4 z m -9,1 c -3.878,0 -7,3.122 -7,7 v 4 h 14 v -4 c 0,-3.878 -3.122,-7 -7,-7 z m 0,1 c 3.324,0 6,2.676 6,6 v 3 H 23 v -3 c 0,-3.324 2.676,-6 6,-6 z" style="color:#eff0f1;fill:#e5e5e5;fill-opacity:1;stroke:none" />
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" version="1.1" viewBox="0 0 32 32">
+<metadata>
+<rdf:RDF>
+<cc:Work rdf:about="">
+<dc:format>image/svg+xml</dc:format>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+<dc:title />
+</cc:Work>
+</rdf:RDF>
+</metadata>
+<defs>
+<linearGradient id="e" x1="8.4461" x2="24.603" y1="6.2689" y2="24.571" gradientUnits="userSpaceOnUse">
+<stop stop-opacity=".2088" offset="0" />
+<stop stop-opacity="0" offset="1" />
+</linearGradient>
+<linearGradient id="c" x1="30" x2=".14963" y1="30" y2=".069732" gradientUnits="userSpaceOnUse">
+<stop stop-color="#da6125" offset="0" />
+<stop stop-color="#e17d4a" offset="1" />
+</linearGradient>
+<linearGradient id="d" x1="7.8488" x2="14.108" y1="3.5121" y2="14.183" gradientUnits="userSpaceOnUse">
+<stop stop-opacity=".2088" offset="0" />
+<stop stop-opacity="0" offset="1" />
+</linearGradient>
+</defs>
+<path fill="url(#c)" d="M6 2L26 2L26 2L29.3333 2Q30 2 30 2.6667L30 6L30 6L30 26L30 26L30 29.3333Q30 30 29.3333 30L26 30L26 30L6 30L6 30L2.6667 30Q2 30 2 29.3333L2 26L2 26L2 6L2 6L2 2.6667Q2 2 2.6667 2L6 2L6 2z" />
+<path d="M2.0139 25L2.0139 26L2 26L2 29.3333Q2 30 2.6667 30L6.0139 30L6.0139 30L26.0139 30L26.0139 30L29.3333 30Q30 30 30 29.3333L30 26L30.0139 26L30.0139 25L30 25L30 28.3333Q30 29 29.3333 29L26.0139 29L26.0139 29L6.0139 29L6.0139 29L2.6667 29Q2 29 2 28.3333L2 25L2.0139 25z" fill="#292c2f" opacity=".2" />
+<path d="M22.554 9.003C22.554 9.003 25.4604 18.7716 24.5385 19.506C23.6165 20.2406 16.0004 12.4342 16.0004 12.4342L8.9247 22.9942L15.9604 30.0004C21.1406 30.0491 25.1113 29.9746 25.1113 29.9746L25.1113 29.9746L29.3333 29.9746Q30 29.9746 30 29.3079L30 25.338L30.0009 25.338L30.0009 16.4186z" fill="url(#e)" />
+<path d="m22.554 9.003s-6.6418-3.9013-12.273-0.266c-5.6315 3.6353-1.3564 14.257-1.3564 14.257l6.9754 0.64193c13.304 1.1971 9.0471 3.5176 8.9592-6.4244z" fill="url(#d)" />
+<path d="m15.745 6.2358c-5.3924 0-9.7642 4.3718-9.7642 9.7642 0 5.3932 4.3718 9.7642 9.7642 9.7642 5.3932 0 9.7642-4.3709 9.7642-9.7642 0-5.3924-4.3709-9.7642-9.7642-9.7642zm0 1.6649c4.4737 0 8.0992 3.6255 8.0992 8.0992 0 0.68807-0.09387 1.3521-0.25538 1.99l-3.8523-4.2818-4.9252 5.6034 2.3764-4.7544-1.1874-2.1226-7.0014 8.0461c-0.85414-1.2835-1.3532-2.8237-1.3532-4.4808 0-4.4737 3.6255-8.0992 8.0992-8.0992z" fill="#fff" stroke-width=".84906" />
+</svg>

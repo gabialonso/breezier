@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" version="1.1" id="svg29" sodipodi:docname="kgoldrunner.svg" inkscape:version="1.4.4 (unknown)">
+  <defs id="defs29">
+    <linearGradient id="linearGradient29" inkscape:collect="always">
+      <stop style="stop-color:#007a99;stop-opacity:1;" offset="0" id="stop29" />
+      <stop style="stop-color:#00a3cc;stop-opacity:1;" offset="1" id="stop30" />
+    </linearGradient>
+    <linearGradient inkscape:collect="always" xlink:href="#linearGradient29" id="linearGradient30" x1="32" y1="60" x2="32" y2="5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.98214286,0,0,0.98245614,-0.42857152,-0.92982455)" />
+    <linearGradient id="paint1_linear_11_148" x1="12.6932" y1="20.5312" x2="12.6932" y2="5.6079102" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.6803705,0,0,2.6803705,-3.022395,-3.5399929)">
+      <stop stop-color="#FD5900" id="stop4" />
+      <stop offset="1" stop-color="#FFDE00" id="stop5" />
+    </linearGradient>
+    <filter id="b" width="1.299904" height="1.2883692" x="-0.14995199" y="-0.14418462" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.562" id="feGaussianBlur22" />
+    </filter>
+    <linearGradient id="c-3" x1="19.570999" x2="43.064999" y1="34.216999" y2="34.216999" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9be35" id="stop7-6" />
+      <stop offset="1" stop-color="#cc7533" id="stop9" />
+    </linearGradient>
+    <filter id="d-7" width="1.2307799" height="1.6013072" x="-0.11538997" y="-0.30065358" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.035" id="feGaussianBlur25" />
+    </filter>
+    <linearGradient id="e-5" x1="18.070999" x2="21.070999" y1="24.716999" y2="24.716999" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc086" id="stop17" />
+      <stop offset="1" stop-color="#ffd59c" id="stop19" />
+    </linearGradient>
+    <linearGradient id="f-3" x1="25.070999" x2="43.070999" y1="25.216999" y2="25.216999" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fdfa21" id="stop12" />
+      <stop offset="1" stop-color="#fdbe21" id="stop14" />
+    </linearGradient>
+    <filter id="g-5" width="2.6559999" height="2.2420001" x="-0.82799995" y="-0.62099999" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.035" id="feGaussianBlur28" />
+    </filter>
+  </defs>
+  <sodipodi:namedview id="namedview29" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="7.0710678" inkscape:cx="20.364675" inkscape:cy="37.54737" inkscape:window-width="1920" inkscape:window-height="994" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg29" />
+  <g id="g1" transform="matrix(0.75,0,0,0.75,0.87499996,0.75)">
+    <path style="opacity:0.2;stroke-width:0.9823" id="rect1" d="M17.2544 3.9825L44.7456 3.9825L44.7456 3.9825L57.1667 3.9825Q58.5 3.9825 58.5 5.3158L58.5 17.7368L58.5 17.7368L58.5 45.2456L58.5 45.2456L58.5 57.6667Q58.5 59 57.1667 59L44.7456 59L44.7456 59L17.2544 59L17.2544 59L4.8333 59Q3.5 59 3.5 57.6667L3.5 45.2456L3.5 45.2456L3.5 17.7368L3.5 17.7368L3.5 5.3158Q3.5 3.9825 4.8333 3.9825L17.2544 3.9825L17.2544 3.9825z" />
+    <path style="fill:url(#linearGradient30);stroke-width:0.9823" id="rect2" d="M17.2544 3L44.7456 3L44.7456 3L57.1667 3Q58.5 3 58.5 4.3333L58.5 16.7544L58.5 16.7544L58.5 44.2632L58.5 44.2632L58.5 56.6842Q58.5 58.0175 57.1667 58.0175L44.7456 58.0175L44.7456 58.0175L17.2544 58.0175L17.2544 58.0175L4.8333 58.0175Q3.5 58.0175 3.5 56.6842L3.5 44.2632L3.5 44.2632L3.5 16.7544L3.5 16.7544L3.5 4.3333Q3.5 3 4.8333 3L17.2544 3L17.2544 3z" />
+    <path style="opacity:0.1;fill:#ffffff;stroke-width:0.9823" d="M17.25 3L17.25 3L4.8333 3Q3.5 3 3.5 4.3333L3.5 17.7368L3.5 17.7368L3.5 17.7368L3.5 5.3158Q3.5 3.9825 4.8333 3.9825L17.25 3.9825L17.25 3.9825L44.75 3.9825L44.75 3.9825L57.1667 3.9825Q58.5 3.9825 58.5 5.3158L58.5 17.7368L58.5 17.7368L58.5 16.7544L58.5 16.7544L58.5 4.3333Q58.5 3 57.1667 3L44.75 3L44.75 3z" id="path28" />
+    <g id="g3" transform="matrix(1.375,0,0,1.375,2.984375,-78.042083)">
+      <path fill="#742424" d="M 0.37499988,69.939687 H 4.3749999 v 2 H 0.37499988 Z" id="path3-3" />
+      <path fill="#ad3131" d="m 12.375,69.939687 h 4 v 2 h -4 z" id="path4-6" />
+      <rect fill="#742424" width="8" height="2" x="16.375" y="69.939682" id="rect4" />
+      <rect fill="#ad3131" width="8" height="2" x="24.375" y="69.939682" id="rect5" />
+      <rect fill="#742424" width="8" height="2" x="32.375" y="69.939682" id="rect6" />
+      <path fill="#742424" d="M 0.37499988,67.939687 H 4.3749999 v 2 H 0.37499988 Z" id="path6-7" />
+      <rect fill="#742424" width="8" height="2" x="12.375" y="67.939682" id="rect7" />
+      <rect fill="#ad3131" width="8" height="2" x="20.375" y="67.939682" id="rect8" />
+      <rect fill="#742424" width="8" height="2" x="28.375" y="67.939682" id="rect9" />
+      <path fill="#ad3131" d="m 36.375,67.939687 h 4 v 2 h -4 z" id="path9" />
+      <rect fill="#742424" width="8" height="2" x="-40.375" y="-88.93969" transform="scale(-1)" id="rect10" />
+      <rect fill="#ad3131" width="8" height="2" x="-32.375" y="-88.93969" transform="scale(-1)" id="rect11" />
+      <rect fill="#742424" width="8" height="2" x="-24.375" y="-88.93969" transform="scale(-1)" id="rect12" />
+      <rect fill="#ad3131" width="8" height="2" x="-16.375" y="-88.93969" transform="scale(-1)" id="rect13" />
+      <rect fill="#742424" width="8" height="2" x="-8.375" y="-88.93969" transform="scale(-1)" id="rect14" />
+      <path fill="#742424" d="m 40.375,90.939687 h -4 v -2 h 4 z" id="path14" />
+      <rect fill="#ad3131" width="8" height="2" x="-36.375" y="-90.93969" transform="scale(-1)" id="rect15" />
+      <rect fill="#742424" width="8" height="2" x="-28.375" y="-90.93969" transform="scale(-1)" id="rect16" />
+      <rect fill="#ad3131" width="8" height="2" x="-20.375" y="-90.93969" transform="scale(-1)" id="rect17" />
+      <rect fill="#742424" width="8" height="2" x="-12.375" y="-90.93969" transform="scale(-1)" id="rect18" />
+      <path fill="#ad3131" d="M 4.3749999,90.939687 H 0.37499988 v -2 H 4.3749999 Z" id="path18" />
+      <rect fill="#ffffff" width="2" height="18" x="5.375" y="67.939682" id="rect19" />
+      <rect fill="#ffffff" width="2" height="18" x="9.375" y="67.939682" id="rect20" />
+      <rect fill="#ffffff" width="6" height="2" x="5.375" y="68.939682" id="rect21" />
+      <rect fill="#ffffff" width="6" height="2" x="5.375" y="74.93969" id="rect22" />
+      <rect fill="#ffffff" width="6" height="2" x="5.375" y="80.93969" id="rect23" />
+      <path fill="#ffeb5d" d="m 28.37466,62.939697 0.445046,1.1563 1.158801,-0.36404 -0.603871,1.0778 0.999985,0.70234 -1.198091,0.18774 0.08814,1.2398 -0.890081,-0.84372 -0.890082,0.84372 0.08814,-1.2398 -1.198091,-0.18774 0.999985,-0.70234 -0.603871,-1.0778 1.158801,0.36404 z" id="path23" style="stroke-width:0.987385" />
+    </g>
+  </g>
+</svg>

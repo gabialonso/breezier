@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" viewBox="0 0 64 64" version="1.1" id="svg4" sodipodi:docname="folder-favorites.svg" inkscape:version="1.4.2 (unknown)">
+  <sodipodi:namedview id="namedview4" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="11.890625" inkscape:cx="31.95795" inkscape:cy="32" inkscape:current-layer="svg4" />
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+      color:#232629;
+      }
+      .ColorScheme-Accent {
+      color:#3daee9;
+      }
+    </style>
+  </defs>
+  <path style="fill:currentColor" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Accent" id="path1" />
+  <path style="fill-opacity:0.33" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" />
+  <path style="fill:#ffffff;fill-opacity:0.2" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" />
+  <path style="fill-opacity:0.2" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" />
+  <path id="path12-0" class="ColorScheme-Background" d="m 32,27 -3,7 -7,1 5,5 -1,7 6,-4 6,4 -1,-7 4.999996,-5 L 35,34 c -1.22917,-2.02083 1e-5,-1e-5 -3,-7 z m 0,2.53125 2.09375,4.875 0.21875,0.5 0.53125,0.09375 5,0.71875 -3.5625,3.5625 -0.34375,0.375 0.0625,0.5 0.6875,4.75 -4.125,-2.75 L 32,41.8125 l -0.5625,0.34375 -4.125,2.75 0.6875,-4.75 0.0625,-0.5 -0.34375,-0.375 -3.5625,-3.5625 5,-0.71875 0.53125,-0.09375 0.21875,-0.5 z" style="color:#eff0f1;fill:#eff0f1;fill-opacity:1;stroke:none" />
+</svg>

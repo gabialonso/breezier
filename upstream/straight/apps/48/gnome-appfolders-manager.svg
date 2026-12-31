@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="48" version="1.1" height="48" id="svg17" sodipodi:docname="gnome-appfolders-manager.svg" inkscape:version="1.4.1 (unknown)">
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10" gridtolerance="10" guidetolerance="10" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-width="1920" inkscape:window-height="998" id="namedview19" showgrid="false" inkscape:zoom="7.89" inkscape:cx="6.400507" inkscape:cy="41.12801" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="layer1" inkscape:showpageshadow="2" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid type="xygrid" id="grid4518" originx="0" originy="0" spacingy="1" spacingx="1" units="px" visible="false" />
+  </sodipodi:namedview>
+  <defs id="defs5455" />
+  <metadata id="metadata5458">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g inkscape:label="Capa 1" inkscape:groupmode="layer" id="layer1" transform="translate(-384.57143,-499.798)">
+    <g id="g1" transform="matrix(0.72407177,0,0,0.72114872,385.39901,500.72111)">
+      <path style="color:#3daee9;fill:currentColor;fill-opacity:1;stroke:none" d="M4 6V20H3V58H61V16H60V10H32L28 6z" class="ColorScheme-Highlight " id="path1" sodipodi:nodetypes="ccccccsccccccccccscccccccc" />
+      <path style="fill-opacity:0.33;fill-rule:evenodd" d="M4 6V20H22L26 16H60V10H32L28 6z" id="path2" sodipodi:nodetypes="ccccccsccccccc" />
+      <path style="fill:#ffffff;fill-opacity:0.2;fill-rule:evenodd" d="M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z" id="path3" sodipodi:nodetypes="cccccccccccccccc" />
+      <path style="color:#31363b;fill-opacity:0.2;fill-rule:evenodd" d="M26 16 20 19H4V20H22zM3 57V58H61V57z" class="ColorScheme-Text" id="path4" sodipodi:nodetypes="cccccccccccccc" />
+    </g>
+    <path style="fill:#1272a5;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:normal" d="m 394.56986,518.26315 v 9 h 7 v -9 z m 13,0 v 1.03907 a 3.5,3.5 0 0 0 -1.59375,0.66015 l -0.73438,-0.73437 -0.70703,0.70703 0.73438,0.73437 a 3.5,3.5 0 0 0 -0.6582,1.59375 h -1.04102 v 1 h 1.03906 a 3.5,3.5 0 0 0 0.66016,1.59375 l -0.73438,0.73438 0.70703,0.70703 0.73438,-0.73438 a 3.5,3.5 0 0 0 1.59375,0.65821 v 1.04101 h 1 v -1.03906 a 3.5,3.5 0 0 0 1.59375,-0.66016 l 0.73437,0.73438 0.70704,-0.70703 -0.73438,-0.73438 a 3.5,3.5 0 0 0 0.6582,-1.59375 h 1.04102 v -1 h -1.03906 a 3.5,3.5 0 0 0 -0.66016,-1.59375 l 0.73438,-0.73437 -0.70704,-0.70703 -0.73437,0.73437 a 3.5,3.5 0 0 0 -1.59375,-0.6582 v -1.04102 z m 11.5,0 -4.5,4.5 4.5,4.5 4.5,-4.5 z m -23.5,1 h 5 v 5 l -1.79102,2 h -3.20898 z m 12.5,1 a 2.5,2.5 0 0 1 2.5,2.5 2.5,2.5 0 0 1 -2.5,2.5 2.5,2.5 0 0 1 -2.5,-2.5 2.5,2.5 0 0 1 2.5,-2.5 z m 0,1 a 1.5,1.5 0 0 0 -1.5,1.5 1.5,1.5 0 0 0 1.5,1.5 1.5,1.5 0 0 0 1.5,-1.5 1.5,1.5 0 0 0 -1.5,-1.5 z m -14.5,8 v 9 h 9 v -9 z m 11,0 v 9 h 7 v -9 z m 14.5,0 a 4.5,4.5 0 0 0 -4.5,4.5 4.5,4.5 0 0 0 4.5,4.5 4.5,4.5 0 0 0 4.5,-4.5 4.5,4.5 0 0 0 -4.5,-4.5 z m -21,1 a 3.5,3.5 0 0 1 3.5,3.5 3.5,3.5 0 0 1 -3.5,3.5 3.5,3.5 0 0 1 -3.5,-3.5 3.5,3.5 0 0 1 3.5,-3.5 z m 7.5,0 h 5 v 1 h -5 z m 13.5,0 a 3.5,3.5 0 0 1 3.5,3.5 3.5,3.5 0 0 1 -3.5,3.5 3.5,3.5 0 0 1 -3.5,-3.5 3.5,3.5 0 0 1 3.5,-3.5 z m 0,1 a 2.5,2.5 0 0 0 -2.5,2.5 2.5,2.5 0 0 0 2.5,2.5 2.5,2.5 0 0 0 2.5,-2.5 2.5,2.5 0 0 0 -2.5,-2.5 z m -13.5,1 h 5 v 1 h -5 z m 0,2 h 5 v 1 h -5 z m 0,2 h 5 v 1 h -5 z" id="rect821-6" />
+  </g>
+</svg>

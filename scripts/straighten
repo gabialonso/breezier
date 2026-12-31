@@ -1,0 +1,327 @@
+#!/usr/bin/env python3
+"""Draws the rounded tiles, folders, files and windows with straight corners in upstream/straight.
+
+Only the corners change: colors, accents and glyphs stay. Logos with a rounded shape of their own go in KEEP."""
+import math
+import re
+import shutil
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+from xml.etree import ElementTree as E
+
+ROOT = Path(__file__).resolve().parent.parent
+FOLDERS = """apps/32 apps/48 apps/64 preferences/32 devices/64 categories/32 status/64 mimetypes/32 mimetypes/64
+    places/32 places/48 places/64 places/96 applets/256""".split()
+KEEP = set("""4kvideodownloader 4kyoutubetomp3 a-boy-and-his-blob a7xpg actionaz adventure-capitalist adventures-of-shuggy agordejo
+    amarok amarok-icon amarok2 aoi applications-games apps/48/preferences-virtualization-vm
+    apps/48/preferences-virtualization-vm-install apps/48/preferences-virtualization-vm-migrate
+    apps/48/preferences-virtualization-vm-new apps/48/window-duplicate aranym astah_viewer audacium barony biglybt
+    blackmagicraw-player blobAndConquer blobwars bluejeans bluemail cleaner com.github.christophernugent.locksmith
+    drive-harddisk drive-harddisk-encrypted drive-harddisk-root drive-multidisk fluid gcompris gcompris-qt gnome-do
+    gnome-subtitles goa-account-foursquare goa-account-pocket hp-logo input-gaming io.gitlab.theevilskeleton.Upscaler
+    kaku keybase kuickshow mellowplayer mongodb-compass mstdn nordvpn opera-developer org.gnome.design.BannerViewer
+    org.gnome.Polari panel pattern-python pattern-python-devel pling-store polari preferences-smart-status python
+    pythonbackend rclonetray screencloud steadyflow synology-cloud-station-backup synology-cloud-station-drive
+    telepathy tigervnc tokodon trimage upscaler viber xfce4-systray xfce4-taskbar""".split())
+# Breeze's own drawings stay, except the ones on a rounded tile
+BREEZE = set("""accessories-character-map alligator buho calindori itinerary juliabackend kde-frameworks kdeapp kdesrc-build
+    kimagemapeditor ktrip nota org.fedoraproject.AnacondaInstaller org.kde.kasts org.kde.kongress org.kde.qrca puremaps vvave
+    xorg""".split())
+
+NS='{http://www.w3.org/2000/svg}'
+NUM=re.compile(r'[\s,]*([-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?)');FLAG=re.compile(r'[\s,]*([01])');CMD=re.compile(r'[\s,]*([a-zA-Z])')
+f=lambda v:(f'{v:.4f}'.rstrip('0').rstrip('.') or '0').replace('-0','0') if abs(v)<5e-5 else f'{v:.4f}'.rstrip('0').rstrip('.')
+def mul(a,b):return(a[0]*b[0]+a[2]*b[1],a[1]*b[0]+a[3]*b[1],a[0]*b[2]+a[2]*b[3],a[1]*b[2]+a[3]*b[3],a[0]*b[4]+a[2]*b[5]+a[4],a[1]*b[4]+a[3]*b[5]+a[5])
+def app(m,p):return(m[0]*p[0]+m[2]*p[1]+m[4],m[1]*p[0]+m[3]*p[1]+m[5])
+def inv(m):
+    d=m[0]*m[3]-m[1]*m[2];return(m[3]/d,-m[1]/d,-m[2]/d,m[0]/d,(m[2]*m[5]-m[3]*m[4])/d,(m[1]*m[4]-m[0]*m[5])/d)
+def transform(s):
+    m=(1,0,0,1,0,0)
+    for k,a in re.findall(r'(\w+)\s*\(([^)]*)\)',s or ''):
+        v=[float(x) for x in re.findall(r'[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?',a)]
+        if k=='matrix':t=tuple(v)
+        elif k=='translate':t=(1,0,0,1,v[0],v[1] if len(v)>1 else 0)
+        elif k=='scale':t=(v[0],0,0,v[1] if len(v)>1 else v[0],0,0)
+        elif k=='rotate':
+            c,s_=math.cos(math.radians(v[0])),math.sin(math.radians(v[0]));t=(c,s_,-s_,c,0,0)
+            if len(v)>2:t=mul(mul((1,0,0,1,v[1],v[2]),t),(1,0,0,1,-v[1],-v[2]))
+        elif k=='skewX':t=(1,0,math.tan(math.radians(v[0])),1,0,0)
+        else:t=(1,math.tan(math.radians(v[0])),0,1,0,0)
+        m=mul(m,t)
+    return m
+def parse(d):
+    """Trazado -> subtrazados [inicio, [(tipo, args, fin)], cerrado], en absoluto."""
+    out=[];pos=0;x=y=sx=sy=0;cmd=None;last=None
+    def g(r=NUM):
+        nonlocal pos
+        m=r.match(d,pos)
+        if not m:raise ValueError(d[pos:pos+20])
+        pos=m.end();return float(m[1])
+    while d[pos:].strip(' ,\n\t\r'):
+        m=CMD.match(d,pos)
+        if m:cmd=m[1];pos=m.end()
+        k=cmd.lower();ox,oy=(x,y) if cmd.islower() else (0,0)
+        if k=='z':
+            if out:out[-1][2]=True
+            x,y=sx,sy;last=None;continue
+        if k=='m':
+            x,y=g()+ox,g()+oy;sx,sy=x,y;out.append([(x,y),[],False]);cmd='l' if cmd=='m' else 'L';last=None;continue
+        if out[-1][2]:out.append([(x,y),[],False])
+        S=out[-1][1];pt=lambda:(g()+ox,g()+oy)
+        if k=='l':x,y=pt();S.append(('L',(),(x,y)));last=None
+        elif k=='h':x=g()+ox;S.append(('L',(),(x,y)));last=None
+        elif k=='v':y=g()+oy;S.append(('L',(),(x,y)));last=None
+        elif k in'cs':
+            a=pt() if k=='c' else ((2*x-last[1][0],2*y-last[1][1]) if last and last[0]=='C' else (x,y))
+            b=pt();e=pt();S.append(('C',(a,b),e));x,y=e;last=('C',b)
+        elif k in'qt':
+            a=pt() if k=='q' else ((2*x-last[1][0],2*y-last[1][1]) if last and last[0]=='Q' else (x,y))
+            e=pt();S.append(('Q',(a,),e));x,y=e;last=('Q',a)
+        elif k=='a':
+            r=(g(),g(),g(),g(FLAG),g(FLAG));e=pt();S.append(('A',r,e));x,y=e;last=None
+        else:raise ValueError(cmd)
+    return out
+def dump(P):
+    o=[]
+    for s,S,z in P:
+        o.append(f'M{f(s[0])} {f(s[1])}')
+        for k,a,e in S:
+            if k=='A':o.append(f'A{f(a[0])} {f(a[1])} {f(a[2])} {int(a[3])} {int(a[4])} {f(e[0])} {f(e[1])}')
+            else:o.append(k+' '.join(f'{f(p[0])} {f(p[1])}' for p in (*a,e)))
+        if z:o.append('z')
+    return ''.join(o)
+def curve(p,s,n=8):
+    k,a,e=s
+    if k=='L':return[e]
+    if k=='C':return[tuple((1-t)**3*p[j]+3*(1-t)**2*t*a[0][j]+3*(1-t)*t*t*a[1][j]+t**3*e[j] for j in(0,1)) for t in(i/n for i in range(1,n+1))]
+    if k=='Q':return[tuple((1-t)**2*p[j]+2*(1-t)*t*a[0][j]+t*t*e[j] for j in(0,1)) for t in(i/n for i in range(1,n+1))]
+    rx,ry,ph,fa,fs=a;rx,ry=abs(rx),abs(ry)
+    if p==e or not rx or not ry:return[e]
+    q=math.radians(ph);c,s_=math.cos(q),math.sin(q);dx,dy=(p[0]-e[0])/2,(p[1]-e[1])/2;u,v=c*dx+s_*dy,-s_*dx+c*dy;l=u*u/rx/rx+v*v/ry/ry
+    if l>1:rx*=l**.5;ry*=l**.5
+    K=max(0,(rx*rx*ry*ry-rx*rx*v*v-ry*ry*u*u)/(rx*rx*v*v+ry*ry*u*u))**.5*(1 if fa!=fs else -1);X,Y=K*rx*v/ry,-K*ry*u/rx
+    cx,cy=c*X-s_*Y+(p[0]+e[0])/2,s_*X+c*Y+(p[1]+e[1])/2;t=math.atan2((v-Y)/ry,(u-X)/rx);d=math.atan2((-v-Y)/ry,(-u-X)/rx)-t
+    if fs and d<0:d+=2*math.pi
+    if not fs and d>0:d-=2*math.pi
+    return[(cx+rx*math.cos(t+d*i/n)*c-ry*math.sin(t+d*i/n)*s_,cy+rx*math.cos(t+d*i/n)*s_+ry*math.sin(t+d*i/n)*c) for i in range(1,n+1)]
+def shapes(root,base):
+    """(elemento, matriz a un lienzo de 48, subtrazados) de cada rect y path."""
+    def walk(e,m):
+        t=e.tag.replace(NS,'')
+        if t in('linearGradient','radialGradient','metadata','pattern','mask','symbol','marker'):return
+        m=mul(m,transform(e.get('transform')))
+        if t=='path' and e.get('d'):
+            try:yield e,m,parse(e.get('d'))
+            except (ValueError,IndexError):pass
+        elif t=='rect':
+            g=lambda k:float(re.sub(r'[a-z%]+$','',e.get(k) or '0') or 0)
+            x,y,w,h=g('x'),g('y'),g('width'),g('height');rx,ry=g('rx'),g('ry');rx,ry=min(rx or ry,w/2),min(ry or rx,h/2)
+            if w and h:
+                yield e,m,[[(x+rx,y),[('L',(),(x+w-rx,y)),('A',(rx,ry,0,0,1),(x+w,y+ry)),('L',(),(x+w,y+h-ry)),('A',(rx,ry,0,0,1),(x+w-rx,y+h)),('L',(),(x+rx,y+h)),('A',(rx,ry,0,0,1),(x,y+h-ry)),('L',(),(x,y+ry)),('A',(rx,ry,0,0,1),(x+rx,y))],True]]
+        for c in e:yield from walk(c,m)
+    return list(walk(root,base))
+def close(P):
+    for q in P:
+        if q[2] and q[1] and math.dist(q[1][-1][2],q[0])>1e-6:q[1].append(('L',(),q[0]))
+def runs(sub,m,c,reach,near):
+    """Tramos curvos que doblan la esquina c: (i, j, extensión, hueco)."""
+    s,S,z=sub;S=[('L',(),x[2]) if x[0] in'+x' else x for x in S];n=len(S)
+    if not n:return
+    N=[app(m,s)]+[app(m,e) for _,_,e in S];L=[s]+[e for _,_,e in S]
+    loop=z or math.dist(N[0],N[-1])<.01
+    H=lambda p:abs(p[1]-c[1])<=near and abs(p[1]-c[1])<abs(p[0]-c[0]);V=lambda p:abs(p[0]-c[0])<=near and not H(p)
+    ins=lambda p:abs(p[0]-c[0])<=reach and abs(p[1]-c[1])<=reach
+    for i in range(n):
+        if S[i][0]=='L' :continue
+        prev=(i-1)%n
+        if (i>0 or loop and math.dist(N[0],N[-1])<.01) and S[prev][0]!='L' and ins(N[prev]) and math.dist(N[prev],N[i])>.01:continue
+        a=N[i]
+        if not ins(a) or not(H(a) or V(a)):continue
+        j=i;gap=99;ok=False;far=-1;side=1 if H(a) and not V(a) else 0
+        for step in range(n):
+            j=(i+step)%n
+            if not loop and i+step>=n:break
+            k=S[j];q=N[j+1]
+            if k[0]=='L' and math.dist(N[j],q)>.8:break
+            for p in curve(L[j],k):
+                p=app(m,p);gap=min(gap,math.dist(p,c))
+            if not ins(q):break
+            # a highlight comes back along its inner edge: that is another corner
+            if ok and abs(q[side]-c[side])<far-.05:break
+            far=abs(q[side]-c[side])
+            if (H(a) and V(q) and not V(a)) or (V(a) and H(q) and not H(a)):
+                if math.dist(a,q)>.7:ok=(i,j,step+1,a,q,gap)
+        if ok:yield ok
+def tiles(sh,minimo=.5,sheet=False):
+    """Esquinas de las formas grandes con al menos dos esquinas redondeadas."""
+    C=[];lone=[]
+    for e,m,P in sh:
+        for q in P:
+            pts=[app(m,q[0])];p=q[0]
+            for s in q[1]:pts+=[app(m,v) for v in curve(p,s)];p=s[2]
+            x0,x1=min(v[0] for v in pts),max(v[0] for v in pts);y0,y1=min(v[1] for v in pts),max(v[1] for v in pts);w,h=x1-x0,y1-y0
+            if min(w,h)<48*minimo or max(w,h)>49 or min(x0,y0)<-1:continue
+            got=[]
+            for c in((x0,y0),(x1,y0),(x0,y1),(x1,y1)):
+                for i,j,k,a,b,gap in runs(q,m,c,min(w,h)*.52,.35):
+                    r=max(abs(a[0]-c[0]),abs(a[1]-c[1]),abs(b[0]-c[0]),abs(b[1]-c[1]))
+                    if 1.6<r<.41*min(w,h) and gap/min(w,h)<.175:got.append((c,r));break
+            if len(got)>=2:C+=got
+            else:lone+=got
+    # the window frames split the last corner into another shape
+    C+=[(c,r) for c,r in lone if sheet or any(abs(c[0]-o[0])<.3 for o,_ in C) and any(abs(c[1]-o[1])<.3 for o,_ in C)]
+    U=[]
+    for c,r in C:
+        if not any(math.dist(c,u[0])<.3 for u in U):U.append((c,r))
+    return U
+def tilted(P):
+    v=P[0];w=next((w for w in P if math.dist(v,w)>1e-3),v)
+    return abs(v[0]-w[0])>.3*abs(v[1]-w[1])
+def end(q,i):return q[1][i-1][2] if i else q[0]
+def fix(root,base,corners,R=1):
+    n=0
+    for e,m,P in shapes(root,base):
+        im=inv(m) if abs(m[0]*m[3]-m[1]*m[2])>1e-12 else None
+        if not im:continue
+        hit=False
+        for q in P:
+            done=set();O=[app(m,q[0])]+[app(m,s[2]) for s in q[1]]
+            lo,hi=[[f(v[k] for v in O) for k in(0,1)] for f in(min,max)];size=max(hi[0]-lo[0],hi[1]-lo[1])
+            for c,r in corners:
+                if size<max(r,4) and all(min(abs(lo[k]-c[k]),abs(hi[k]-c[k]))>.8 for k in(0,1)):continue # a button near the corner
+                near=max(1.35,min(1.35*base[0],.45*r)) # the highlight and the shadow are 1 px thick
+                for i,j,k,a,b,gap in list(runs(q,m,c,r+near+.6,near)):
+                    idx=[(i+t)%len(q[1]) for t in range(k)]
+                    if done&set(idx) or gap>r*.75+1.5:continue
+                    # an arc cut before the edge of the tile reaches it once straight
+                    A=[a]+[app(m,p) for p in curve(end(q,i),q[1][i])];B=[app(m,p) for p in curve(end(q,j),q[1][j])][::-1]
+                    B+=[app(m,end(q,j))]
+                    slant=tilted(A) if abs(a[0]-c[0])<abs(a[1]-c[1]) else tilted(B)
+                    snap=lambda v,w:w if abs(v-w)<(1.4 if slant else .6) else v
+                    if abs(a[1]-c[1])<abs(a[0]-c[0]):X,Y=snap(b[0],c[0]),a[1]
+                    else:X,Y=snap(a[0],c[0]),b[1]
+                    u=lambda p,l:(X+max(-l,min(l,p[0]-X)),Y+max(-l,min(l,p[1]-Y)))
+                    if abs(a[1]-Y)<abs(a[0]-X):p1,p2=(a[0],Y),(X,b[1])
+                    else:p1,p2=(X,a[1]),(b[0],Y)
+                    z=lambda p:app(im,p);new=[('L',(),z(p1)),('L',(),z(u(p1,R))),('Q',(z((X,Y)),),z(u(p2,R))),('L',(),z(p2)),('L',(),z(b))]
+                    done|=set(idx)
+                    q[1][idx[0]]=('+',new,z(b))
+                    for t in idx[1:]:q[1][t]=('x',(),q[1][t][2])
+                    hit=True;n+=1
+            if done:
+                S=[]
+                for s in q[1]:
+                    if s[0]=='+':S+=s[1]
+                    elif s[0]!='x':S.append(s)
+                q[1]=S
+        if hit:
+            if e.tag==NS+'rect':
+                for k in('x','y','width','height','rx','ry'):e.attrib.pop(k,None)
+                e.tag=NS+'path'
+            for k in list(e.attrib):
+                if 'nodetypes' in k or 'sodipodi' in k:del e.attrib[k]
+            e.set('d',dump(P))
+    return n
+def base(root):
+    v=[float(x) for x in re.split(r'[\s,]+',(root.get('viewBox') or '').strip()) if x]
+    if len(v)!=4:
+        g=lambda k:float(re.sub(r'[a-z%]+$','',root.get(k) or '48'));v=[0,0,g('width'),g('height')]
+    s=48/max(v[2],v[3]);return(s,0,0,s,-v[0]*s+(48-v[2]*s)/2,-v[1]*s+(48-v[3]*s)/2)
+FOLDER=[('M4 6V20H3V58H61V16H60V10H32L28 6z'),('M4 6V20H22L26 16H60V10H32L28 6z'),('M28 6 31 11H60V10H32zM26 16 22 20H3V21H23z'),('M26 16 20 19H4V20H22zM3 57V58H61V57z')]
+def folder(root):
+    """La carpeta de Chameleon con el contorno recto de Breeze."""
+    P=[e for e in root.iter(NS+'path')]
+    for i,e in enumerate(P):
+        d=' '.join((e.get('d') or '').split())
+        m=re.match(r'm ([\d.]+),([\d.]+) v 1 9(?:\.0+1)? 0 c',d)
+        if m and i+3<len(P):
+            dx,dy=round(float(m[1])-4,2),round(float(m[2])-10,2)
+            for q,n in zip(P[i:i+4],FOLDER):
+                q.set('d',n)
+                if (dx,dy)!=(0,0) and abs(dx)+abs(dy)>.01:q.set('transform',((q.get('transform') or '')+f' translate({dx} {dy})').strip())
+            return True
+def fold(root,base):
+    """The folded corner of a sheet: a triangle with its inner corner rounded, and the shadow under it."""
+    C=[];n=0
+    for e,m,P in shapes(root,base):
+        for q in P:
+            N=[app(m,q[0])]+[app(m,s[2]) for s in q[1]]
+            if math.dist(N[0],N[-1])<.01:N.pop()
+            if len(N)!=4:continue
+            for i in range(4):
+                a,b,x,w=N[i],N[(i+1)%4],N[(i+2)%4],N[i-1] # the curve goes from a to b
+                for c,o,d in((a[0],b[1]),w,x),((b[0],a[1]),w,x):
+                    u,v=math.dist(o,c),math.dist(d,c)
+                    square=min(abs(o[0]-c[0]),abs(o[1]-c[1]))<.1 and min(abs(d[0]-c[0]),abs(d[1]-c[1]))<.1
+                    if square and 6<u<20 and abs(u-v)<.1*u and .8<math.dist(a,c)<3 and .8<math.dist(b,c)<3 and i<len(q[1]) and q[1][i][0]!='L':C.append(c)
+    for e,m,P in shapes(root,base):
+        hit=False
+        for q in P:
+            if not C or len(q[1])>6 or abs(m[0]*m[3]-m[1]*m[2])<1e-12:continue
+            im=inv(m)
+            def near(p):
+                p=app(m,p);return next((app(im,c) for c in C if .01<math.dist(p,c)<3),None)
+            if near(q[0]):q[0]=near(q[0]);hit=True
+            for i,s in enumerate(q[1]):
+                if near(s[2]):q[1][i]=('L',(),near(s[2]));hit=True
+        if hit:
+            for k in list(e.attrib):
+                if 'nodetypes' in k:del e.attrib[k]
+            e.set('d',dump(P));n+=1
+    return n
+def straighten(src,sheet=False):
+    """Devuelve (texto nuevo, esquinas) o None si no hay baldosa redondeada."""
+    for k,v in re.findall(r'xmlns:(\w+)="([^"]+)"',src):
+        if not re.match(r'ns\d+$',k):E.register_namespace(k,v)
+    E.register_namespace('','http://www.w3.org/2000/svg')
+    root=E.fromstring(src)
+    if folder(root):return E.tostring(root,'unicode')+'\n',[((24,24),99)],1
+    b=base(root);c=tiles(shapes(root,b),sheet=sheet)
+    n=fold(root,b) if sheet else 0
+    if c and max(r for _,r in c)>=2.4:n+=fix(root,b,c)
+    return (E.tostring(root,'unicode')+'\n',c,n) if n else None
+
+def source(folder, name, variant):
+    """The file that the theme would use, as in install.sh."""
+    places = [ROOT / "upstream/breeze" / folder, ROOT / "upstream" / variant / folder]
+    if folder == "apps/48":
+        places.insert(0, ROOT / "icons/restored")
+    return next((place / name for place in places if (place / name).exists()), None)
+
+
+def work(job):
+    folder, name = job
+    done = {}
+    for variant in "dark", "light":
+        path = source(folder, name, variant)
+        if path and not path.is_symlink() and ("upstream/breeze" not in str(path) or path.stem in BREEZE):
+            result = straighten(path.read_text(), folder.startswith("mimetypes"))
+            done[variant] = result and result[0]
+    return folder, name, done
+
+
+def main():
+    jobs = []
+    for folder in FOLDERS:
+        names = {path.name for variant in ("dark", "light", "breeze") for path in (ROOT / "upstream" / variant / folder).glob("*.svg")}
+        if folder == "apps/48":
+            names |= {path.name for path in (ROOT / "icons/restored").glob("*.svg")}
+        jobs += [(folder, name) for name in sorted(names)
+                 if not {name[:-4], f"{folder}/{name[:-4]}"} & KEEP and not (folder.startswith("apps/") and (ROOT / "icons/new" / name).exists())]
+    for target in "straight", "straight-light":
+        shutil.rmtree(ROOT / "upstream" / target, ignore_errors=True)
+    count = 0
+    with ProcessPoolExecutor() as pool:
+        for folder, name, done in pool.map(work, jobs, chunksize=32):
+            dark, light = done.get("dark"), done.get("light")
+            for target, text in ("straight", dark), ("straight-light", light if light != dark else None):
+                if text:
+                    path = ROOT / "upstream" / target / folder / name
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_text(text)
+                    count += 1
+    print(f"{count} icons straightened")
+
+
+if __name__ == "__main__":
+    main()

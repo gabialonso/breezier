@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" height="64" width="64" version="1.1" id="svg33" sodipodi:docname="text-x-python.svg" inkscape:version="0.92.4 (5da689c313, 2019-01-14)">
+  <metadata id="metadata37">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10" gridtolerance="10" guidetolerance="10" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-width="848" inkscape:window-height="480" id="namedview35" showgrid="false" inkscape:zoom="3.6875" inkscape:cx="3.9322034" inkscape:cy="32" inkscape:window-x="0" inkscape:window-y="25" inkscape:window-maximized="0" inkscape:current-layer="svg33" />
+  <defs id="defs9">
+    <linearGradient id="e" y1="17.475" y2="31" x1="41.616" x2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#060606" id="stop2" />
+      <stop offset="1" stop-opacity="0" id="stop4" />
+    </linearGradient>
+    <linearGradient xlink:href="#a" id="c" gradientUnits="userSpaceOnUse" x1="10" y1="61" x2="10" y2="3" gradientTransform="translate(-40)" />
+    <linearGradient xlink:href="#b" id="d" x1="40" y1="3" x2="40" y2="17" gradientUnits="userSpaceOnUse" gradientTransform="translate(-40)" />
+  </defs>
+  <linearGradient id="a" gradientTransform="matrix(1 0 0 -1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y1="3" y2="61">
+    <stop offset="0" stop-color="#f39c12" id="stop11" />
+    <stop offset="1" stop-color="#f89406" id="stop13" />
+  </linearGradient>
+  <linearGradient id="b" gradientTransform="matrix(1 0 0 -1 0 64)" gradientUnits="userSpaceOnUse" x2="0" y1="61" y2="47">
+    <stop offset="0" stop-color="#fddda3" id="stop16" />
+    <stop offset="1" stop-color="#fde3a7" id="stop18" />
+  </linearGradient>
+  <path d="M40 3L15 3L15 3L11.3333 3Q10 3 10 4.3333L10 8L10 8L10 56L10 56L10 59.6667Q10 61 11.3333 61L15 61L15 61L49 61L49 61L52.6667 61Q54 61 54 59.6667L54 56L54 56L54 17z" id="path21" style="fill:url(#c)" inkscape:connector-curvature="0" />
+  <path d="m 30,22 c -1.662,0 -3,1.338 -3,3 v 2 h 5 v 1 h -7 c -2.216,0 -4,1.784 -4,4 v 2 c 0,2.216 1.784,4 4,4 v -2 a 3.978,3.978 0 0 1 2.926,-3.838 c 0.147,-0.041 0.297,-0.072 0.449,-0.1 C 28.58,32.03 28.786,32 29,32 h 7.225 A 2.98,2.98 0 0 0 37,30 v -5 c 0,-1.662 -1.338,-3 -3,-3 z m -1,2 c 0.554,0 1,0.446 1,1 0,0.554 -0.446,1 -1,1 -0.554,0 -1,-0.446 -1,-1 0,-0.554 0.446,-1 1,-1 m 10,4 v 2 a 3.978,3.978 0 0 1 -2.926,3.838 5.123,5.123 0 0 1 -0.449,0.1 A 4.023,4.023 0 0 1 35,34 H 27.775 A 2.98,2.98 0 0 0 27,36 v 5 c 0,1.662 1.338,3 3,3 h 4 c 1.662,0 3,-1.338 3,-3 v -2 h -5 v -1 h 7 c 2.216,0 4,-1.784 4,-4 v -2 c 0,-2.216 -1.784,-4 -4,-4 m -4,12 c 0.554,0 1,0.446 1,1 0,0.554 -0.446,1 -1,1 -0.554,0 -1,-0.446 -1,-1 0,-0.554 0.446,-1 1,-1" id="path23" inkscape:connector-curvature="0" style="fill:#fde3a7" />
+  <path d="M40 3L15 3L15 3L11.3333 3Q10 3 10 4.3333L10 9.014L10 9.014L10 9.014L10 5.3483Q10 4.015 11.3333 4.015L15 4.015L15 4.015L40 4.015L40 4z" id="path25" inkscape:connector-curvature="0" style="opacity:0.5;fill:#ffffff" />
+  <path d="M54 54.86L54 54.86L54 58.5267Q54 59.86 52.6667 59.86L49 59.86L49 59.86L15 59.86L15 59.86L11.3333 59.86Q10 59.86 10 58.5267L10 54.86L10 54.86L10 56L10 56L10 59.6667Q10 61 11.3333 61L15 61L15 61L49 61L49 61L52.6667 61Q54 61 54 59.6667L54 56L54 56z" id="path27" inkscape:connector-curvature="0" style="opacity:0.25;fill-opacity:0.99199997" />
+  <path d="M40 3L40 17L40 17L54 17z" id="path29" style="fill:url(#d);fill-rule:evenodd" inkscape:connector-curvature="0" />
+  <path d="M40 17L54 31L54 17L40 17L40 17z" id="path31" style="opacity:0.2;fill:url(#e);fill-rule:evenodd" inkscape:connector-curvature="0" />
+</svg>

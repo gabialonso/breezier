@@ -5,8 +5,9 @@
 - `icons/symbolic`: launcher categories from the original Breeze, tray icons drawn from each app's own monochrome logo, and the battery in each power mode. One color, with straight thin lines, `currentColor` and the `ColorScheme-Text` class. When Breeze and Chameleon differ, prefer Breeze's own shape: Chameleon's is rounder.
 - `upstream/dark` and `upstream/light`: Breeze Chameleon. Never edit them by hand, `scripts/sync-upstream` replaces them.
 - `upstream/breeze`: the symbolic icons and the KDE app icons of the original Breeze, which go over Chameleon's. `upstream/breeze-dark` has the app icons that change on dark. Never edit them by hand, `scripts/sync-breeze` replaces them.
+- `upstream/straight` and `upstream/straight-light`: the icons above with straight corners instead of rounded ones, which go over the rest. Never edit them by hand, `scripts/straighten` replaces them. A logo that is round by itself goes in the `KEEP` list of that script.
 - KDE apps use their original Breeze icon. KWallet and the menu editor keep Chameleon's.
-- Konsole, System Settings and the other dark tiles in `icons/new` have Breeze's shape with Chameleon's light: a 4 px highlight band at the top and a darker base. Dolphin is Breeze's folder with Chameleon's dolphin, in a fixed blue. It goes only under `org.kde.dolphin`, because other file managers use `system-file-manager`.
+- Konsole, System Settings and the other dark tiles in `icons/new` have Breeze's shape with Chameleon's light: a 4 px highlight band at the top and a darker base. Dolphin is Breeze's folder with Chameleon's dolphin, and follows the accent color. It goes only under `org.kde.dolphin`, because other file managers use `system-file-manager`.
 
 ## Before drawing an app icon
 
@@ -49,6 +50,7 @@ Run `scripts/check` and `scripts/preview`, then look at `build/preview.png`. Com
 - `scripts/package`: runs the check and packs both themes in `dist/` for the KDE Store.
 - `scripts/sync-upstream`: brings the latest Breeze Chameleon from the KDE Store.
 - `scripts/sync-breeze`: brings the symbolic and KDE app icons from the installed `breeze-icon-theme` package. Run it after `scripts/sync-upstream`.
+- `scripts/straighten`: draws the rounded folders, files, windows and tiles again with straight corners. Run it after the sync scripts and after a change in `icons/restored`, then look at the result: small glyphs near a corner can break.
 - `scripts/draw-docs`: draws the README images. They show well-known apps, not Spotify, Spotifast, ZapFast, Yapfast or Polaris360.
 
 `README.md` and `README.es.md` say the same: change both together. In `install.sh`, a new text goes in every language of `translate`, in the same order.
