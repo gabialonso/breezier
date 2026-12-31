@@ -6,7 +6,7 @@ name=breezier
 icons=${XDG_DATA_HOME:-$HOME/.local/share}/icons
 
 light_ink() {
-    { find upstream/breeze -type f -printf '%P\0' && find icons/symbolic -type f -printf 'categories/symbolic/%P\0'; } |
+    { find upstream/breeze -type f \( ! -path '*/apps/*' -o -name '*-symbolic.svg' \) -printf '%P\0' && find icons/symbolic -type f -printf 'categories/symbolic/%P\0'; } |
         (cd "$1" && xargs -0 sed -i -Ez 's/(ColorScheme-Text\s*\{\s*color:\s*)#\w+/\1#fcfcfc/g
             s/(ColorScheme-Background\s*\{\s*color:\s*)#\w+/\1#2a2e32/g
             s/#232629/#fcfcfc/g')
@@ -28,7 +28,7 @@ build() {
             s|^Directories=|&categories/symbolic,categories/symbolic@2x,categories/symbolic@3x,|" "$theme/index.theme" &&
         printf '\n[categories/symbolic%s]\nSize=22\nScale=%s\nContext=Categories\nType=Scalable\nMinSize=16\nMaxSize=256\n' \
             "" 1 @2x 2 @3x 3 >> "$theme/index.theme" &&
-        if [[ $variant == dark ]]; then light_ink "$theme"; fi
+        if [[ $variant == dark ]]; then light_ink "$theme" && cp -av upstream/breeze-dark/. "$theme/"; fi
 }
 
 if [[ ${1:-} == --build ]]; then

@@ -50,7 +50,7 @@ An AI draws the icon from the app's own logo, following [this guide](AGENTS.md):
 icons/new        app icons drawn for this project
 icons/restored   app icons recovered from earlier packs
 icons/symbolic   launcher and tray icons, in one color
-upstream/        Breeze Chameleon, the base, and Breeze's symbolic icons
+upstream/        Breeze Chameleon, the base, and Breeze's symbolic and KDE app icons
 docs/            images of this page
 scripts/         checks, previews, packages and upstream sync
 install.sh       installer

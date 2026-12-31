@@ -79,7 +79,7 @@ def rect(x, y, w, h, fill, radius=0, extra=""):
 
 def icon(name, x, y, size, theme=DARK):
     """Inlines an icon of the theme, with its own ids and the colors of the scheme."""
-    folders = "icons/*", "upstream/dark/apps/48", "upstream/dark/*/48", "upstream/dark/*/64", "upstream/breeze/*/22"
+    folders = "icons/*", "upstream/breeze/apps/48", "upstream/dark/apps/48", "upstream/dark/*/48", "upstream/dark/*/64", "upstream/breeze/*/22"
     source = next(path for folder in folders for path in sorted(ROOT.glob(f"{folder}/{name}.svg")))
     svg = ElementTree.parse(source).getroot()
     icon.count += 1
@@ -152,7 +152,7 @@ def banner():
         "firefox org.telegram.desktop docker steam figma",
         "discord vscode obs google-chrome neovim",
         "io.dbeaver.DBeaverCommunity android-studio thunderbird inkscape",
-        "darktable bitwarden org.kde.kate brave-browser",
+        "darktable bitwarden kate brave-browser",
         "nextcloud lutris syncthing",
     )
     body = f'''<defs><clipPath id="card">{rect(0, 0, 1280, 400, "#000", 12)}</clipPath>
@@ -179,7 +179,7 @@ def launcher(name, theme):
         kdenlive=Kdenlive blender=Blender gimp=GIMP krita=Krita inkscape=Inkscape darktable=darktable
         audacity=Audacity vscode=VS_Code docker=Docker android-studio=Android_Studio godot=Godot
         io.dbeaver.DBeaverCommunity=DBeaver opencode=OpenCode libreoffice-writer=Writer obsidian=Obsidian
-        bitwarden=Bitwarden org.kde.dolphin=Dolphin utilities-terminal=Konsole org.kde.kate=Kate""".split()
+        bitwarden=Bitwarden org.kde.dolphin=Dolphin utilities-terminal=Konsole kate=Kate""".split()
     places = """bookmarks=Favorites applications-all-symbolic=All_Applications applications-development-symbolic=Development
         applications-education-symbolic=Education applications-games-symbolic=Games applications-graphics-symbolic=Graphics
         applications-internet-symbolic=Internet applications-multimedia-symbolic=Multimedia applications-office-symbolic=Office

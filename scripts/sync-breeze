@@ -1,18 +1,20 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-shopt -s nullglob
+shopt -s nullglob extglob
 mkdir -p build
 tmp=$(mktemp -d build/sync.XXXXXX)
 target=$PWD/$tmp/breeze
 chameleon=$PWD/upstream
 version=$(rpm -q --qf '%{VERSION}' breeze-icon-theme)
 
-mkdir "$target"
+mkdir "$target" "$target-dark"
 (
     cd /usr/share/icons/breeze
     cp -a --parents actions/{12,16,22,24,32} {status,devices}/{16,22,24,32} places/{16,22,24} \
         emblems/{8,16,22,24} applets/{16,22,24} applets/48/*-symbolic.svg {apps,preferences}/{16,22,24}/*-symbolic.svg "$target"
+    # KDE apps keep their original logo, except Dolphin, which follows the accent, and two dated ones
+    cp -a --parents apps/{16,22,24,32,48,64}/!(*-symbolic|system-file-manager|kmenuedit|*kwalletmanager*).svg "$target"
 )
 
 cd "$target"
@@ -34,6 +36,27 @@ for icon in "$chameleon"/{dark,light}/{*/symbolic/*,{actions,status}/{16,22,24,3
     done
 done
 
+# Chameleon has some of these apps in sizes that Breeze lacks, where its logo would win.
+# The flat ones in the text color are tray glyphs, not logos.
+for icon in apps/48/!(*-symbolic).svg apps/48/kdeconnect.svg; do
+    name=${icon##*/}
+    for old in "$chameleon"/{dark,light}/apps/{16,22,24,32,64}/"$name"; do
+        size=${old%/*} size=${size##*/}
+        if [[ -e $old && ! -e apps/$size/$name ]] && { grep -q Gradient "$old" || ! grep -q ColorScheme-Text "$old"; }; then
+            ln -s "../48/$name" "apps/$size/$name"
+        fi
+    done
+done
+
+# App icons that Breeze draws differently for dark color schemes
+find apps -type f ! -name '*-symbolic.svg' -printf '%p\0' | while IFS= read -rd '' icon; do
+    dark=/usr/share/icons/breeze-dark/$icon
+    if [[ -e $dark ]] && ! cmp -s "$icon" "$dark"; then
+        mkdir -p "$target-dark/${icon%/*}"
+        cp -L "$dark" "$target-dark/$icon"
+    fi
+done
+
 # Color folders that Breeze lacks but has a drawing for
 for size in 16 22; do
     ln -sf folder-development.svg "places/$size/folder-projects.svg"
@@ -44,6 +67,8 @@ for size in 16 22; do
 done
 cd "$chameleon/.."
 
-if [[ -d upstream/breeze ]]; then mv upstream/breeze "$tmp/breeze.old"; fi
-mv "$target" upstream/breeze
+for folder in breeze breeze-dark; do
+    if [[ -d upstream/$folder ]]; then mv "upstream/$folder" "$tmp/$folder.old"; fi
+    mv "$tmp/$folder" "upstream/$folder"
+done
 echo "$version" > upstream/breeze.version

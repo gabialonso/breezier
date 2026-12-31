@@ -50,7 +50,7 @@ Una IA dibuja el ícono a partir del logo de la app, siguiendo [esta guía](AGEN
 icons/new        íconos de apps dibujados para este proyecto
 icons/restored   íconos de apps recuperados de packs anteriores
 icons/symbolic   íconos del menú y la bandeja, de un color
-upstream/        Breeze Chameleon, la base, y los íconos simbólicos de Breeze
+upstream/        Breeze Chameleon, la base, y los íconos simbólicos y de apps de KDE de Breeze
 docs/            imágenes de esta página
 scripts/         revisión, vistas previas, paquetes y sincronización
 install.sh       instalador

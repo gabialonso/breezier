@@ -6,5 +6,6 @@ Main work for the icon theme: Uri Herrera, Ken Vermette, Andrew Lake, Alexey Var
 
 Breezier is based on Breeze Chameleon by L4ki, changed since 2026-12-30 by gabialonso.
 Logos used as templates come mainly from Simple Icons (https://simpleicons.org).
-The launcher icons in icons/symbolic and the icons in upstream/breeze come from the original Breeze icons (https://invent.kde.org/frameworks/breeze-icons), LGPL-3.0-or-later.
+The launcher icons in icons/symbolic and the icons in upstream/breeze and upstream/breeze-dark come from the original Breeze icons (https://invent.kde.org/frameworks/breeze-icons), LGPL-3.0-or-later.
+The KDE Connect icon comes from KDE Connect (GPL-2.0-or-later), and the Haruna icon from Haruna by George Florea Bănuș (CC BY 4.0).
 The tray icons in icons/symbolic are adapted from each app's own artwork, under the license of that app: CopyQ, Cryptomator, Easy Effects and Nicotine+ (GPL-3.0), Input Leap and Remmina (GPL-2.0), and Solaar by Daniel Pavel (CC BY-SA 3.0). The batteries with a power mode are drawn for this project over Breeze's battery, LGPL-3.0-or-later. The tray icons of Deluge, OBS Studio and qBittorrent come from Simple Icons.
