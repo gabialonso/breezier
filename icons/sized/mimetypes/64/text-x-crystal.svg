@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="a" x2="0" y1="62" y2="2" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="b" x1="40" y1="17" x2="54" y2="31" gradientUnits="userSpaceOnUse"><stop/><stop offset="1" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path fill="#2f2f2f" d="M40 3H11Q10 3 10 4V60Q10 61 11 61H53Q54 61 54 60V17z"/>
+  <path fill="url(#a)" d="M40 3H11Q10 3 10 4V60Q10 61 11 61H53Q54 61 54 60V17z"/>
+  <path fill="#fff" fill-opacity=".5" d="M40 3H11Q10 3 10 4V5Q10 4 11 4H40z"/>
+  <path fill-opacity=".25" d="M10 59V60Q10 61 11 61H53Q54 61 54 60V59Q54 60 53 60H11Q10 60 10 59z"/>
+  <path fill="#fff" fill-opacity=".6" d="M40 3V17H54z"/>
+  <path fill="url(#b)" fill-opacity=".2" d="M40 17 54 31V17z"/>
+  <g fill="#fff" transform="translate(19.713 22.213) scale(1.02393)"><path d="M23.964 15.266l-8.687 8.669c-.034.035-.086.052-.121.035L3.29 20.79c-.052-.017-.087-.052-.087-.086L.007 8.856c-.018-.053 0-.087.035-.122L8.728.065c.035-.035.087-.052.121-.035l11.866 3.18c.052.017.087.052.087.086l3.18 11.848c.034.053.016.087-.018.122zm-11.64-9.433L.667 8.943c-.017 0-.035.034-.017.052l8.53 8.512c.017.017.052.017.052-.017l3.127-11.64c.017 0-.018-.035-.035-.017Z"/></g>
+</svg>

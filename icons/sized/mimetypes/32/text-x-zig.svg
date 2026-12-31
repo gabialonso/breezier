@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="a" x2="0" y1="30" y2="2" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="b" x1="20" y1="9" x2="27" y2="16" gradientUnits="userSpaceOnUse"><stop/><stop offset="1" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path fill="#f7a41d" d="M20 2H5.7Q5 2 5 2.7V29.3Q5 30 5.7 30H26.3Q27 30 27 29.3V9z"/>
+  <path fill="url(#a)" d="M20 2H5.7Q5 2 5 2.7V29.3Q5 30 5.7 30H26.3Q27 30 27 29.3V9z"/>
+  <path fill="#fff" fill-opacity=".5" d="M20 2H5.7Q5 2 5 2.7V3H20z"/>
+  <path fill-opacity=".25" d="M5 29V29.3Q5 30 5.7 30H26.3Q27 30 27 29.3V29z"/>
+  <path fill="#fff" fill-opacity=".6" d="M20 2V9H27z"/>
+  <path fill="url(#b)" fill-opacity=".2" d="M20 9 27 16V9z"/>
+  <g fill="#fff" transform="translate(9.158 11.158) scale(0.57017)"><path d="m23.53 1.02-7.686 3.45h-7.06l-2.98 3.452h7.173L.47 22.98l7.681-3.607h7.065v-.002l2.978-3.45-7.148-.001 12.482-14.9zM0 4.47v14.901h1.883l2.98-3.45H3.451v-8h.942l2.824-3.45H0zm22.117 0-2.98 3.608h1.412v7.844h-.942l-2.98 3.45H24V4.47h-1.883z"/></g>
+</svg>

@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="text/x-blood">
+    <comment>Blood file</comment>
+    <comment xml:lang="es">archivo de Blood</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.blood"/>
+  </mime-type>
+  <mime-type type="text/x-swift">
+    <comment>Swift file</comment>
+    <comment xml:lang="es">archivo de Swift</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.swift"/>
+  </mime-type>
+  <mime-type type="text/x-zig">
+    <comment>Zig file</comment>
+    <comment xml:lang="es">archivo de Zig</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.zig"/>
+    <glob pattern="*.zon"/>
+  </mime-type>
+  <mime-type type="text/x-vue">
+    <comment>Vue file</comment>
+    <comment xml:lang="es">archivo de Vue</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.vue"/>
+  </mime-type>
+  <mime-type type="text/x-svelte">
+    <comment>Svelte file</comment>
+    <comment xml:lang="es">archivo de Svelte</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.svelte"/>
+  </mime-type>
+  <mime-type type="text/x-astro">
+    <comment>Astro file</comment>
+    <comment xml:lang="es">archivo de Astro</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.astro"/>
+  </mime-type>
+  <mime-type type="application/x-react">
+    <comment>React file</comment>
+    <comment xml:lang="es">archivo de React</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.jsx"/>
+    <glob pattern="*.tsx"/>
+  </mime-type>
+  <mime-type type="text/x-mdx">
+    <comment>MDX file</comment>
+    <comment xml:lang="es">archivo de MDX</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.mdx"/>
+  </mime-type>
+  <mime-type type="application/typescript">
+    <glob pattern="*.ts"/>
+    <glob pattern="*.mts"/>
+  </mime-type>
+  <mime-type type="application/graphql">
+    <comment>GraphQL file</comment>
+    <comment xml:lang="es">archivo de GraphQL</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.graphql"/>
+    <glob pattern="*.gql"/>
+  </mime-type>
+  <mime-type type="text/x-prisma">
+    <comment>Prisma file</comment>
+    <comment xml:lang="es">archivo de Prisma</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.prisma"/>
+  </mime-type>
+  <mime-type type="text/x-gleam">
+    <comment>Gleam file</comment>
+    <comment xml:lang="es">archivo de Gleam</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.gleam"/>
+  </mime-type>
+  <mime-type type="text/x-odin">
+    <comment>Odin file</comment>
+    <comment xml:lang="es">archivo de Odin</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.odin"/>
+  </mime-type>
+  <mime-type type="text/x-clojure">
+    <comment>Clojure file</comment>
+    <comment xml:lang="es">archivo de Clojure</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.clj"/>
+    <glob pattern="*.cljs"/>
+    <glob pattern="*.cljc"/>
+    <glob pattern="*.edn"/>
+  </mime-type>
+  <mime-type type="text/x-fsharp">
+    <comment>F# file</comment>
+    <comment xml:lang="es">archivo de F#</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.fs"/>
+    <glob pattern="*.fsi"/>
+    <glob pattern="*.fsx"/>
+  </mime-type>
+  <mime-type type="text/x-racket">
+    <comment>Racket file</comment>
+    <comment xml:lang="es">archivo de Racket</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.rkt"/>
+  </mime-type>
+  <mime-type type="text/x-haxe">
+    <comment>Haxe file</comment>
+    <comment xml:lang="es">archivo de Haxe</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.hx"/>
+  </mime-type>
+  <mime-type type="text/x-r">
+    <comment>R file</comment>
+    <comment xml:lang="es">archivo de R</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.r"/>
+  </mime-type>
+  <mime-type type="text/x-kotlin">
+    <glob pattern="*.kts"/>
+  </mime-type>
+  <mime-type type="text/x-less">
+    <comment>Less file</comment>
+    <comment xml:lang="es">archivo de Less</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.less"/>
+  </mime-type>
+  <mime-type type="text/x-stylus">
+    <comment>Stylus file</comment>
+    <comment xml:lang="es">archivo de Stylus</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.styl"/>
+  </mime-type>
+  <mime-type type="text/x-pug">
+    <comment>Pug file</comment>
+    <comment xml:lang="es">archivo de Pug</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.pug"/>
+  </mime-type>
+  <mime-type type="text/x-solidity">
+    <comment>Solidity file</comment>
+    <comment xml:lang="es">archivo de Solidity</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.sol"/>
+  </mime-type>
+  <mime-type type="text/x-terraform">
+    <comment>Terraform file</comment>
+    <comment xml:lang="es">archivo de Terraform</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.tf"/>
+    <glob pattern="*.tfvars"/>
+    <glob pattern="*.hcl"/>
+  </mime-type>
+  <mime-type type="text/x-arduino">
+    <comment>Arduino file</comment>
+    <comment xml:lang="es">archivo de Arduino</comment>
+    <sub-class-of type="text/x-c++src"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.ino"/>
+  </mime-type>
+  <mime-type type="text/x-go-mod">
+    <comment>Go file</comment>
+    <comment xml:lang="es">archivo de Go</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="go.mod"/>
+    <glob pattern="go.sum"/>
+    <glob pattern="go.work"/>
+  </mime-type>
+  <mime-type type="text/x-dotenv">
+    <comment>dotenv file</comment>
+    <comment xml:lang="es">archivo de dotenv</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern=".env"/>
+    <glob pattern=".env.*"/>
+  </mime-type>
+  <mime-type type="text/x-editorconfig">
+    <comment>EditorConfig file</comment>
+    <comment xml:lang="es">archivo de EditorConfig</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern=".editorconfig"/>
+  </mime-type>
+  <mime-type type="text/x-git">
+    <comment>Git file</comment>
+    <comment xml:lang="es">archivo de Git</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern=".gitignore"/>
+    <glob pattern=".gitattributes"/>
+    <glob pattern=".gitmodules"/>
+  </mime-type>
+  <mime-type type="text/x-npm">
+    <comment>npm file</comment>
+    <comment xml:lang="es">archivo de npm</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern=".npmrc"/>
+    <glob pattern=".npmignore"/>
+  </mime-type>
+  <mime-type type="application/x-npm+json">
+    <comment>npm file</comment>
+    <comment xml:lang="es">archivo de npm</comment>
+    <sub-class-of type="application/json"/>
+    <glob pattern="package.json"/>
+    <glob pattern="package-lock.json"/>
+  </mime-type>
+  <mime-type type="text/x-bun">
+    <comment>Bun file</comment>
+    <comment xml:lang="es">archivo de Bun</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="bun.lock"/>
+  </mime-type>
+  <mime-type type="text/x-dockerfile">
+    <glob pattern="containerfile"/>
+  </mime-type>
+  <mime-type type="text/x-pkgbuild">
+    <comment>PKGBUILD file</comment>
+    <comment xml:lang="es">archivo de PKGBUILD</comment>
+    <sub-class-of type="application/x-shellscript"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="PKGBUILD"/>
+  </mime-type>
+  <mime-type type="text/x-jenkinsfile">
+    <comment>Jenkins file</comment>
+    <comment xml:lang="es">archivo de Jenkins</comment>
+    <sub-class-of type="text/x-groovy"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="jenkinsfile"/>
+  </mime-type>
+  <mime-type type="text/x-vagrantfile">
+    <comment>Vagrant file</comment>
+    <comment xml:lang="es">archivo de Vagrant</comment>
+    <sub-class-of type="application/x-ruby"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="vagrantfile"/>
+  </mime-type>
+  <mime-type type="application/toml">
+    <glob pattern="cargo.lock"/>
+  </mime-type>
+  <mime-type type="application/x-huggingface">
+    <comment>GGUF / safetensors file</comment>
+    <comment xml:lang="es">archivo de GGUF / safetensors</comment>
+    <glob pattern="*.gguf"/>
+    <glob pattern="*.safetensors"/>
+  </mime-type>
+  <mime-type type="application/x-onnx">
+    <comment>ONNX file</comment>
+    <comment xml:lang="es">archivo de ONNX</comment>
+    <glob pattern="*.onnx"/>
+  </mime-type>
+  <mime-type type="application/x-pytorch">
+    <comment>PyTorch file</comment>
+    <comment xml:lang="es">archivo de PyTorch</comment>
+    <glob pattern="*.pt"/>
+    <glob pattern="*.pth"/>
+  </mime-type>
+  <mime-type type="application/x-numpy">
+    <comment>NumPy file</comment>
+    <comment xml:lang="es">archivo de NumPy</comment>
+    <glob pattern="*.npy"/>
+    <glob pattern="*.npz"/>
+  </mime-type>
+  <mime-type type="application/x-duckdb">
+    <comment>DuckDB file</comment>
+    <comment xml:lang="es">archivo de DuckDB</comment>
+    <glob pattern="*.duckdb"/>
+  </mime-type>
+  <mime-type type="application/x-sketch">
+    <comment>Sketch file</comment>
+    <comment xml:lang="es">archivo de Sketch</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.sketch"/>
+  </mime-type>
+  <mime-type type="application/x-excalidraw">
+    <comment>Excalidraw file</comment>
+    <comment xml:lang="es">archivo de Excalidraw</comment>
+    <sub-class-of type="application/json"/>
+    <glob pattern="*.excalidraw"/>
+  </mime-type>
+  <mime-type type="application/x-drawio">
+    <comment>draw.io file</comment>
+    <comment xml:lang="es">archivo de draw.io</comment>
+    <sub-class-of type="application/xml"/>
+    <glob pattern="*.drawio"/>
+  </mime-type>
+  <mime-type type="application/x-unreal">
+    <comment>Unreal Engine file</comment>
+    <comment xml:lang="es">archivo de Unreal Engine</comment>
+    <glob pattern="*.uproject"/>
+    <glob pattern="*.uasset"/>
+    <glob pattern="*.umap"/>
+  </mime-type>
+  <mime-type type="application/x-unity">
+    <comment>Unity file</comment>
+    <comment xml:lang="es">archivo de Unity</comment>
+    <glob pattern="*.unity"/>
+    <glob pattern="*.unitypackage"/>
+    <glob pattern="*.prefab"/>
+  </mime-type>
+  <mime-type type="application/x-freecad">
+    <comment>FreeCAD file</comment>
+    <comment xml:lang="es">archivo de FreeCAD</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.fcstd"/>
+  </mime-type>
+  <mime-type type="application/x-openscad">
+    <comment>OpenSCAD file</comment>
+    <comment xml:lang="es">archivo de OpenSCAD</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.scad"/>
+  </mime-type>
+</mime-info>
