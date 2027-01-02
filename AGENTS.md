@@ -29,6 +29,7 @@
 
 ## Rules
 
+- Follow the KDE guidelines for [colorful icons](https://develop.kde.org/hig/icons/colorful/) and [application icons](https://develop.kde.org/hig/icons/colorful/application/): a base and a foreground, two or three layers at most, light from above, nothing in the top and bottom 4 px. A color change casts no shadow. A metaphor of what the app does is welcome, such as a database under a database tool, as long as the logo's symbol stays.
 - Redraw the logo the Breeze way. A flat logo on a circle with a shadow is not enough. Someone who knows the app must still recognise it at once: keep its symbol and its color family, and compare with the app's current logo, not an old one.
   - Build it as an object: two or three tones per shape, such as a fold down the middle, a lit and a shaded side, or a raised part that casts a shadow on a lower one.
   - Glyphs are off-white, `#fcfcfc` fading into a tint of the background, never flat white.
@@ -41,7 +42,7 @@
   - a 1 px white highlight on the top edge, 20 % opacity;
   - a copy of the shape 1 px lower, dark, 25 % opacity;
   - a long shadow at 45° towards the bottom right, `#292c2f`, that fades out.
-- The canvas is 48×48. The shape takes 40×40, from 4 to 44, as Chromium does. An irregular shape may take up to 42×42.
+- The canvas is 48×48. The shape takes 40×40, from 4 to 44, as Chromium does. An irregular shape may be up to 42 wide, but not taller than 40.
 - The long shadow comes from the real outline of the glyph, never from a hand-drawn hull. It must not cut across the inside of a ring: pass the outer contour.
 - Flatten double borders, bevels and glossy effects.
 - No Mac-style tiles, that is, a logo on a rounded square. If the logo has a shape of its own, that shape is the icon. If it needs a background, use a circle or a square with straight corners.
