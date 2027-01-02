@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <linearGradient id="a" x1="0" y1="4" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0096b0"/><stop offset="1" stop-color="#005a70"/></linearGradient>
+  <linearGradient id="w" x1="0" y1="11" x2="0" y2="139" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fcfcfc"/><stop offset="1" stop-color="#cfe3e8"/></linearGradient>
+  <linearGradient id="o" x1="0" y1="11" x2="0" y2="63" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb13d"/><stop offset="1" stop-color="#ee8206"/></linearGradient>
+  <linearGradient id="c" x1="19" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path d="M4 4h40v40H4z" fill="url(#a)"/>
+ <path d="M26.32 18.14L20.21 12.04L9.98 12.04L16.07 33.49L16.13 33.67L16.2 33.84L16.27 34.01L16.36 34.18L16.45 34.34L16.55 34.49L16.66 34.64L16.77 34.78L16.9 34.92L25.98 44L44 44L44 20.02L37.02 13.04L36.94 12.96L36.86 12.89L36.77 12.81L36.68 12.74L36.59 12.68L36.5 12.61L36.41 12.55L36.31 12.49L36.21 12.44L36.11 12.39L36.01 12.34L35.91 12.3L35.81 12.26L35.7 12.22L35.6 12.18L35.49 12.15L35.38 12.13L35.27 12.1L35.16 12.08L35.05 12.07L34.94 12.05L34.82 12.04L34.71 12.04L34.59 12.04L28.09 12.04L26.32 18.14z" fill="url(#c)" opacity="0.35"/>
+ <path d="M4 4h40v1H4z" fill="#fff" opacity=".2"/>
+ <path d="M4 43h40v1H4z" fill="#003c4b"/>
+ <path transform="matrix(0.187 0 0 0.187 9.98 9.980)" d="M149.968 80.1008H76.7538L64.764 121.459H50.2232C49.8724 121.459 49.5536 121.236 49.4579 120.885L23.2143 28.5383H41.486L51.148 62.5625H69.3878L54.7194 11H0L32.5893 125.7C34.8214 133.545 42.0599 139.029 50.2232 139.029H77.9656L89.9554 97.6709H132.462V120.694C132.462 120.917 132.398 121.108 132.239 121.268C132.079 121.427 131.888 121.491 131.665 121.491H101.276L96.1735 139.029H131.665C136.575 139.029 141.167 137.116 144.643 133.64C148.119 130.165 150 125.573 150 120.662V80.1008H149.968Z" fill="url(#w)"/>
+ <path transform="matrix(0.187 0 0 0.187 9.98 9.980)" d="M144.993 62.5625H149.968V29.3673C149.968 24.4566 148.054 19.8648 144.611 16.389C141.167 12.9133 136.543 11 131.632 11H96.8427L81.8555 62.5625H144.993ZM110.012 28.5383H131.664C131.887 28.5383 132.079 28.602 132.238 28.7615C132.398 28.9209 132.461 29.1122 132.461 29.3355V45.0242H105.229L110.044 28.5064L110.012 28.5383Z" fill="url(#o)"/>
+</svg>

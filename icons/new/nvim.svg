@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <linearGradient id="a" x1="0" y1="40" x2="60" y2="212" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#31a8e8"/><stop offset="1" stop-color="#0f5c94"/></linearGradient>
+  <linearGradient id="b" x1="150" y1="0" x2="150" y2="190" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6aa83c"/><stop offset="1" stop-color="#3a7329"/></linearGradient>
+  <linearGradient id="d" x1="20" y1="0" x2="140" y2="212" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#93cf5f"/><stop offset="1" stop-color="#4d9636"/></linearGradient>
+  <linearGradient id="c" x1="19" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path transform="matrix(0.189 0 0 0.189 7.4 4.900)" d="M0.0271406286,45.4585443 L7.656878,37.7553711 L45.2236471,93.6990026 L45.2236462,211.998335 L0.0271406286,166.893838 L0.0271406286,45.4585443 Z" fill="#292c2f" opacity=".25"/>
+ <path transform="matrix(0.189 0 0 0.189 7.4 4.900)" d="M45.1935106,-0.136678135 L162.699692,179.17338 L129.817917,212.054331 L12.2502441,33.141173 L45.1935106,-0.136678135 Z" fill="#292c2f" opacity=".25"/>
+ <path transform="matrix(0.189 0 0 0.189 7.4 4.900) translate(304 0) scale(-1 1)" d="M129.336706,45.889361 L175.152342,-0.148332039 L175.152343,117.719145 L136.823159,175.356734 C136.823159,175.356727 129.027141,166.893838 129.027141,166.893838 L129.336706,45.889361 Z" fill="#292c2f" opacity=".25"/>
+ <path transform="matrix(0.189 0 0 0.189 7.4 3.900)" d="M0.0271406286,45.4585443 L7.656878,37.7553711 L45.2236471,93.6990026 L45.2236462,211.998335 L0.0271406286,166.893838 L0.0271406286,45.4585443 Z" fill="url(#a)"/>
+ <path transform="matrix(0.189 0 0 0.189 7.4 3.900) translate(304 0) scale(-1 1)" d="M129.336706,45.889361 L175.152342,-0.148332039 L175.152343,117.719145 L136.823159,175.356734 C136.823159,175.356727 129.027141,166.893838 129.027141,166.893838 L129.336706,45.889361 Z" fill="url(#b)"/>
+ <path d="M40.45 28.38L31.75 19.68L31.75 26.15L39 37.04L39.06 36.97L39.13 36.89L39.23 36.79L39.34 36.67L39.46 36.54L39.6 36.39L39.73 36.24L39.87 36.09L40.13 35.81L40.24 35.69L40.33 35.59L40.41 35.51L40.47 35.44L40.45 28.38z" fill="url(#c)" opacity="0.45"/>
+ <path transform="matrix(0.189 0 0 0.189 7.4 3.900)" d="M45.1935106,-0.136678135 L162.699692,179.17338 L129.817917,212.054331 L12.2502441,33.141173 L45.1935106,-0.136678135 Z" fill="url(#d)"/>
+</svg>
