@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <linearGradient id="a" x1="0" y1="4" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff3743"/><stop offset="1" stop-color="#cf0a20"/></linearGradient>
+  <linearGradient id="b" x1="0" y1="4" x2="0" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#990010"/><stop offset="1" stop-color="#ff4a50"/></linearGradient>
+  <linearGradient id="c" x1="19" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path transform="matrix(1 0 0 1 0 1.000)" d="M4 24A20 20 0 1 1 44 24A20 20 0 1 1 4 24ZM13.7 24A10.3 14.7 0 1 0 34.3 24A10.3 14.7 0 1 0 13.7 24Z" fill="#292c2f" opacity="0.3"/>
+ <path d="M4 24A20 20 0 1 1 44 24A20 20 0 1 1 4 24ZM13.7 24A10.3 14.7 0 1 0 34.3 24A10.3 14.7 0 1 0 13.7 24Z" fill="#a80015"/>
+ <path transform="matrix(1 0 0 1 0 -0.800)" d="M4 24A20 20 0 1 1 44 24A20 20 0 1 1 4 24ZM13.7 24A10.3 14.7 0 1 0 34.3 24A10.3 14.7 0 1 0 13.7 24Z" fill="url(#a)"/>
+ <path transform="matrix(1.6667 0 0 1.6667 4 3.200)" d="M24 12c0 3.556-1.545 6.748-4.002 8.945-3.078 1.5-5.946.451-6.896-.205 3.023-.664 5.307-4.32 5.307-8.74 0-4.422-2.283-8.075-5.307-8.74.949-.654 3.818-1.703 6.896-.205C22.455 5.25 24 8.445 24 12z" fill="url(#b)"/>
+ <path d="M24 4A20 20 0 0 0 4 24.5A20 20 0 0 1 44 24.5A20 20 0 0 0 24 4Z" fill="#fff" opacity=".2"/>
+</svg>

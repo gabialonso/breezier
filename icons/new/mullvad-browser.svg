@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <linearGradient id="a" x1="0" y1="4" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2563a3"/><stop offset="1" stop-color="#071627"/></linearGradient>
+  <linearGradient id="y" x1="0" y1="101" x2="0" y2="416" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe21f"/><stop offset="1" stop-color="#f7b90c"/></linearGradient>
+  <linearGradient id="c" x1="19" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
+ </defs>
+ <circle cx="24" cy="24" r="20" fill="url(#a)"/>
+ <path d="M4.01 23.5C4 23.67 4 23.83 4 24C4 35.08 12.92 44 24 44S44 35.08 44 24C44 23.83 43.99 23.67 43.99 23.5C43.73 34.35 34.93 43 24 43S4.27 34.35 4.01 23.5Z" fill="#030a13"/>
+ <path d="M12.42 11.94L17.36 11.94L25.97 20.56L30.64 11.94L35.58 11.94L43.53 19.9L43.83 21.39L44 24L43.83 26.61L43.32 29.18L42.48 31.65L41.32 34L39.87 36.17L38.14 38.14L36.17 39.87L34 41.32L31.65 42.48L29.18 43.32L26.61 43.83L24 44L21.39 43.83L19.9 43.53L12.42 36.06L12.42 11.94z" fill="url(#c)" opacity="0.5"/>
+ <path d="M24 4A20 20 0 0 0 4 24.5A20 20 0 0 1 44 24.5A20 20 0 0 0 24 4Z" fill="#fff" opacity=".2"/>
+ <path transform="matrix(0.0685 0 0 0.0685 7.56 7.560)" d="M71 64L143 64L240 243L337 64L409 64L409 135L337 135L240 310L143 135L71 135Z" fill="#a87f35"/>
+ <path transform="matrix(0.0685 0 0 0.0685 7.56 8.160)" d="M71 101L143 101L240 283L337 101L409 101L409 416L338 416L338 234L288 326L192 326L143 234L143 416L71 416Z" fill="#292c2f" opacity="0.35"/>
+ <path transform="matrix(0.0685 0 0 0.0685 7.56 7.560)" d="M71 101L143 101L240 283L337 101L409 101L409 416L338 416L338 234L288 326L192 326L143 234L143 416L71 416Z" fill="url(#y)"/>
+ <path d="M24.00 26.95L24.00 26.95L30.64 14.48L35.58 14.48L35.58 36.06L30.71 36.06L30.71 23.59L27.29 29.89L24.00 29.89Z" fill="#e07b00" opacity=".22"/>
+</svg>
