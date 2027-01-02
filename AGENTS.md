@@ -29,6 +29,7 @@
 
 ## Rules
 
+- Do not redraw Breeze Chameleon wholesale. Redraw an inherited app icon only if it is a flat logo pasted on a background, if its logo is out of date, or if the app is popular and the icon looks out of place next to the new ones. A popular app with no icon comes before an old drawing. Folders, actions and status icons stay as they are.
 - Follow the KDE guidelines for [colorful icons](https://develop.kde.org/hig/icons/colorful/) and [application icons](https://develop.kde.org/hig/icons/colorful/application/): a base and a foreground, two or three layers at most, light from above, nothing in the top and bottom 4 px. A color change casts no shadow. A metaphor of what the app does is welcome, such as a database under a database tool, as long as the logo's symbol stays.
 - Redraw the logo the Breeze way. A flat logo on a circle with a shadow is not enough. Someone who knows the app must still recognise it at once: keep its symbol and its color family, and compare with the app's current logo, not an old one.
   - Build it as an object: two or three tones per shape, such as a fold down the middle, a lit and a shaded side, or a raised part that casts a shadow on a lower one.
