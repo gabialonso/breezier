@@ -1,14 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
  <defs>
-  <linearGradient id="a" x1="0" y1="4" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a329da"/><stop offset="1" stop-color="#4a0f6b"/></linearGradient>
-  <linearGradient id="w" x1="0" y1="2" x2="0" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fcfcfc"/><stop offset="1" stop-color="#e3d4f2"/></linearGradient>
+  <linearGradient id="a" x1="0" y1="4" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9a23d6"/><stop offset="1" stop-color="#54107c"/></linearGradient>
+  <linearGradient id="w" x1="0" y1="7" x2="0" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f8efff"/><stop offset="1" stop-color="#dcc6ee"/></linearGradient>
   <linearGradient id="c" x1="19" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
  </defs>
  <circle cx="24" cy="24" r="20" fill="url(#a)"/>
  <path d="M4.01 23.5C4 23.67 4 23.83 4 24C4 35.08 12.92 44 24 44S44 35.08 44 24C44 23.83 43.99 23.67 43.99 23.5C43.73 34.35 34.93 43 24 43S4.27 34.35 4.01 23.5Z" fill="#360a50"/>
- <path d="M39.12 17.74L39.81 19.76L40.23 21.86L40.37 24L40.23 26.14L39.81 28.24L39.12 30.26L38.17 32.18L36.98 33.96L35.57 35.57L33.96 36.98L32.18 38.17L30.26 39.12L28.24 39.81L26.14 40.23L24 40.37L27.32 43.69L29.18 43.32L31.65 42.48L34 41.32L36.17 39.87L38.14 38.14L39.87 36.17L41.32 34L42.48 31.65L43.32 29.18L43.83 26.61L44 24L43.9 22.52L39.12 17.74z" fill="url(#c)" opacity="0.34"/>
+ <path d="M24 7.13L26.14 7.27L28.24 7.688L30.27 8.376L32.19 9.323L33.97 10.51L35.58 11.93L43.53 19.88L43.83 21.39L44 24L43.83 26.61L43.32 29.18L42.48 31.65L41.32 34L39.87 36.17L38.14 38.14L36.17 39.87L34 41.32L31.65 42.48L29.18 43.32L27.74 43.61L24 39.87L24 37.43L25.82 37.31L27.23 37.03L24 33.8L24 31.38L25.03 31.31L26.04 31.11L27.02 30.78L24 27.75L24 19.25L24.55 19.29L25.1 19.39L25.63 19.57L26.12 19.82L26.59 20.13L27 20.5L31.68 25.17L31.81 24.53L31.88 23.5L24 15.62L24 13.2L25.34 13.29L26.67 13.55L27.94 13.98L28.87 14.44L24 9.57L24 7.13z" fill="url(#c)" opacity="0.5"/>
  <path d="M24 4A20 20 0 0 0 4 24.5A20 20 0 0 1 44 24.5A20 20 0 0 0 24 4Z" fill="#fff" opacity=".2"/>
- <path transform="matrix(1.66667 0 0 1.66667 4 4.000)" d="M12 2.18A9.82 9.82 0 0 0 12 21.82Z" fill="#fff" opacity=".09"/>
- <path transform="matrix(1.66667 0 0 1.66667 4 4.600)" d="M12 2.18A9.82 9.82 0 0 1 12 21.82V20.36A8.36 8.36 0 0 0 12 3.64ZM12 5.82A6.18 6.18 0 0 1 12 18.18V16.73A4.73 4.73 0 0 0 12 7.27ZM12 9.46A2.54 2.54 0 0 1 12 14.54Z" fill="#2a0640" opacity=".4"/>
- <path transform="matrix(1.66667 0 0 1.66667 4 4.000)" d="M12 2.18A9.82 9.82 0 0 1 12 21.82V20.36A8.36 8.36 0 0 0 12 3.64ZM12 5.82A6.18 6.18 0 0 1 12 18.18V16.73A4.73 4.73 0 0 0 12 7.27ZM12 9.46A2.54 2.54 0 0 1 12 14.54Z" fill="url(#w)"/>
+ <path d="M24 4A20 20 0 0 0 24 44Z" fill="#fff" opacity=".09"/>
+ <path transform="translate(0 1.1)" d="M24 7.129999999999999A16.37 16.37 0 0 1 24 39.870000000000005V37.43A13.93 13.93 0 0 0 24 9.57Z" fill="#292c2f" opacity="0.5"/>
+ <path d="M24 7.129999999999999A16.37 16.37 0 0 1 24 39.870000000000005V37.43A13.93 13.93 0 0 0 24 9.57Z" fill="#fff"/>
+ <path transform="translate(0 .45)" d="M24 7.129999999999999A16.37 16.37 0 0 1 24 39.870000000000005V37.43A13.93 13.93 0 0 0 24 9.57Z" fill="url(#w)"/>
+ <path transform="translate(0 1.1)" d="M24 13.2A10.3 10.3 0 0 1 24 33.8V31.38A7.88 7.88 0 0 0 24 15.620000000000001Z" fill="#292c2f" opacity="0.5"/>
+ <path d="M24 13.2A10.3 10.3 0 0 1 24 33.8V31.38A7.88 7.88 0 0 0 24 15.620000000000001Z" fill="#fff"/>
+ <path transform="translate(0 .45)" d="M24 13.2A10.3 10.3 0 0 1 24 33.8V31.38A7.88 7.88 0 0 0 24 15.620000000000001Z" fill="url(#w)"/>
+ <path transform="translate(0 1.1)" d="M24 19.25A4.25 4.25 0 0 1 24 27.75Z" fill="#292c2f" opacity="0.5"/>
+ <path d="M24 19.25A4.25 4.25 0 0 1 24 27.75Z" fill="#fff"/>
+ <path transform="translate(0 .45)" d="M24 19.25A4.25 4.25 0 0 1 24 27.75Z" fill="url(#w)"/>
 </svg>

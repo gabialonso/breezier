@@ -1,22 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <defs>
-    <linearGradient id="a" x1="10" x2="40.4" y1="0" y2="48" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#777"/>
-      <stop offset="1" stop-color="#292929"/>
-    </linearGradient>
-    <linearGradient id="b" x1="24" x2="39" y1="24" y2="39" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#1a1a1a"/>
-      <stop offset="1" stop-color="#1a1a1a" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="c" x1="24" x2="24" y1="36" y2="11" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#dedede"/>
-      <stop offset="1" stop-color="#fcfcfc"/>
-    </linearGradient>
-  </defs>
-  <circle cx="24" cy="25" r="21" opacity=".2"/>
-  <circle cx="24" cy="24" r="21" fill="url(#a)"/>
-  <path fill="#fff" d="M3 24.5a21 21 0 0 1 42 0 21 21 0 0 0-42 0z" opacity=".2"/>
-  <path fill="url(#b)" d="m34 11 10.894 10.894a21 21 0 0 1-21.919 23.081L14 36h20z" opacity=".5"/>
-  <path fill="#8a8a8a" d="M19 21h10v10H19z"/>
-  <path fill="url(#c)" fill-rule="evenodd" d="M14 11h20v25H14zm5 5v15h10V16z"/>
+ <defs>
+  <linearGradient id="a" x1="4" y1="0" x2="44" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#43454a"/><stop offset="1" stop-color="#1c1d20"/></linearGradient>
+  <linearGradient id="w" x1="0" y1="11" x2="0" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fcfcfc"/><stop offset="1" stop-color="#d8dade"/></linearGradient>
+  <linearGradient id="c" x1="19" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path d="M4 4H44V44H4Z" fill="url(#a)"/>
+ <path d="M14 11L34 11L44 21L44 44L22 44L14 36L14 11z" fill="url(#c)" opacity="0.6"/>
+ <path d="M4 4H44V8H4Z" fill="#fff" opacity=".18"/>
+ <path d="M4 43H44V44H4Z" fill="#000" opacity=".25"/>
+ <path transform="translate(0 1)" d="M14 11H34V36H14ZM19 16V31H29V16Z" fill="#292c2f" opacity="0.5"/>
+ <path d="M19 21H29V31H19Z" fill="#74767c"/>
+ <path transform="matrix(1 0 0 1 0 0)" d="M14 11H34V36H14ZM19 16V31H29V16Z" fill="url(#w)" fill-rule="evenodd"/>
 </svg>

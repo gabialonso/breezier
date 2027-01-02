@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <defs>
-    <linearGradient id="a" x1="24" y1="45" x2="24" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#008e70"/><stop offset="1" stop-color="#2cc7a3"/></linearGradient>
-    <linearGradient id="c" x1="26" y1="26" x2="39" y2="39" gradientUnits="userSpaceOnUse"><stop/><stop offset="1" stop-opacity="0"/></linearGradient>
-  </defs>
-  <circle cx="24" cy="25" r="21" opacity=".2"/>
-  <circle cx="24" cy="24" r="21" fill="url(#a)"/>
-  <path d="M32.81 15.19L44.76 27.13A21 21 0 0 1 19.90 44.60L11.65 36.35L19.54 33.05A10.61 10.61 0 0 0 31.88 16.12Z" fill="url(#c)" opacity=".25"/>
-  <path d="M24 3A21 21 0 0 0 3 24.5A21 21 0 0 1 45 24.5A21 21 0 0 0 24 3Z" fill="#fff" opacity=".2"/>
-  <path transform="translate(10.231 9.480) scale(1.1787)" d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="none" stroke="#0b0e0c" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+ <defs>
+  <linearGradient id="a" x1="0" y1="4" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00a07e"/><stop offset="1" stop-color="#006b55"/></linearGradient>
+  <linearGradient id="f" x1="0" y1="6" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#36d0ac"/><stop offset="1" stop-color="#00906f"/></linearGradient>
+  <linearGradient id="c" x1="19" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
+ </defs>
+ <circle cx="24" cy="24" r="20" fill="url(#a)"/>
+ <path d="M4.01 23.5C4 23.67 4 23.83 4 24C4 35.08 12.92 44 24 44S44 35.08 44 24C44 23.83 43.99 23.67 43.99 23.5C43.73 34.35 34.93 43 24 43S4.27 34.35 4.01 23.5Z" fill="#004a3b"/>
+ <path d="M24 4A20 20 0 0 0 4 24.5A20 20 0 0 1 44 24.5A20 20 0 0 0 24 4Z" fill="#fff" opacity=".2"/>
+ <path transform="translate(0 1)" d="M6.4 23.5A17.6 17.6 0 0 1 41.6 23.5A17.6 17.6 0 0 1 6.4 23.5Z" fill="#292c2f" opacity="0.3"/>
+ <path d="M6.4 23.5A17.6 17.6 0 0 1 41.6 23.5A17.6 17.6 0 0 1 6.4 23.5Z" fill="#55d9bc"/>
+ <path transform="translate(0 .6)" d="M6.4 23.5A17.6 17.6 0 0 1 41.6 23.5A17.6 17.6 0 0 1 6.4 23.5Z" fill="url(#f)"/>
+ <path d="M31.51 16.39L41.36 26.24L41 28.05L40.26 30.23L39.24 32.3L37.96 34.21L36.45 35.95L34.71 37.46L32.8 38.74L30.73 39.76L28.55 40.5L26.3 40.95L24 41.1L21.7 40.95L19.45 40.5L18.57 40.2L13.13 34.77L19.75 32.52L21.98 33.35L24.34 33.64L26.7 33.36L28.94 32.54L30.92 31.23L32.53 29.48L33.7 27.41L34.34 25.12L34.44 22.75L33.98 20.41L32.98 18.26L31.51 16.39z" fill="url(#c)" opacity="0.3"/>
+ <path transform="matrix(1.12258 0 0 1.12258 10.887 10.971)" d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="none" stroke="#292c2f" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" opacity=".3"/>
+ <path transform="matrix(1.12258 0 0 1.12258 10.887 10.071)" d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="none" stroke="#46524e" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+ <path transform="matrix(1.12258 0 0 1.12258 10.887 10.521)" d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="none" stroke="#0d100f" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
