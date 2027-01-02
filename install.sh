@@ -3,7 +3,9 @@ set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 
 name=breezier
-icons=${XDG_DATA_HOME:-$HOME/.local/share}/icons
+data=${XDG_DATA_HOME:-$HOME/.local/share}
+icons=$data/icons
+desktop=${XDG_CURRENT_DESKTOP:-}
 
 light_ink() {
     { find upstream/breeze -type f \( ! -path '*/apps/*' -o -name '*-symbolic.svg' \) -printf '%P\0' && find icons/symbolic -type f -printf 'categories/symbolic/%P\0' && find icons/sized -type f -printf '%P\0'; } |
@@ -50,6 +52,7 @@ if [[ ! -t 0 || ! -t 1 ]]; then
     exit 1
 fi
 
+locale=${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}
 export LC_ALL=C.UTF-8
 
 codes=(ᴇɴ ᴇꜱ ᴘᴛ ꜰʀ ᴅᴇ ɪᴛ ᴘʟ ᴛʀ ʀᴜ ᴢʜ ᴊᴀ)
@@ -57,19 +60,26 @@ languages=(English Español "Português (Brasil)" Français Deutsch Italiano Pol
 
 translate() {
     case $1 in
-        0) text=("Which version do you want?" "for dark color schemes" "for light color schemes" "Both" "Change language" "Use the icons now?" "Yes" "No, only install them" "Installed" "Icons applied. If an app still shows the old ones, open it again." "Choose them in System Settings → Icons." "Could not install the icons:" "move" "choose" "quit" "Add file types your system may not know yet?" "No") ;;
-        1) text=("¿Qué versión quieres?" "para esquemas de color oscuros" "para esquemas de color claros" "Las dos" "Cambiar idioma" "¿Usar los íconos ahora?" "Sí" "No, solo instalarlos" "Instalado" "Íconos aplicados. Si alguna app muestra los anteriores, vuelve a abrirla." "Elígelos en Preferencias del sistema → Iconos." "No se pudieron instalar los íconos:" "mover" "elegir" "salir" "¿Agregar tipos de archivo que tu sistema quizás no conoce?" "No") ;;
-        2) text=("Qual versão você quer?" "para esquemas de cores escuros" "para esquemas de cores claros" "As duas" "Mudar idioma" "Usar os ícones agora?" "Sim" "Não, só instalar" "Instalado" "Ícones aplicados. Se algum app ainda mostrar os antigos, abra-o de novo." "Escolha-os em Configurações do sistema → Ícones." "Não foi possível instalar os ícones:" "mover" "escolher" "sair" "Adicionar tipos de arquivo que o sistema talvez não conheça?" "Não") ;;
-        3) text=("Quelle version voulez-vous ?" "pour les couleurs sombres" "pour les couleurs claires" "Les deux" "Changer de langue" "Utiliser les icônes maintenant ?" "Oui" "Non, seulement les installer" "Installé" "Icônes appliquées. Si une application affiche encore les anciennes, rouvrez-la." "Choisissez-les dans Configuration du système → Icônes." "Impossible d'installer les icônes :" "déplacer" "choisir" "quitter" "Ajouter des types de fichiers que le système ne connaît peut-être pas ?" "Non") ;;
-        4) text=("Welche Version möchtest du?" "für dunkle Farbschemata" "für helle Farbschemata" "Beide" "Sprache ändern" "Symbole jetzt verwenden?" "Ja" "Nein, nur installieren" "Installiert" "Symbole angewendet. Zeigt eine App noch die alten, öffne sie neu." "Wähle sie unter Systemeinstellungen → Symbole." "Die Symbole konnten nicht installiert werden:" "bewegen" "wählen" "beenden" "Dateitypen hinzufügen, die dein System vielleicht nicht kennt?" "Nein") ;;
-        5) text=("Quale versione vuoi?" "per schemi di colore scuri" "per schemi di colore chiari" "Entrambe" "Cambia lingua" "Usare le icone adesso?" "Sì" "No, solo installarle" "Installato" "Icone applicate. Se un'app mostra ancora quelle vecchie, riaprila." "Sceglile in Impostazioni di sistema → Icone." "Impossibile installare le icone:" "sposta" "scegli" "esci" "Aggiungere tipi di file che il sistema forse non conosce?" "No") ;;
-        6) text=("Którą wersję chcesz?" "do ciemnych schematów kolorów" "do jasnych schematów kolorów" "Obie" "Zmień język" "Użyć ikon teraz?" "Tak" "Nie, tylko zainstaluj" "Zainstalowano" "Ikony zastosowane. Jeśli aplikacja pokazuje stare, otwórz ją ponownie." "Wybierz je w Ustawienia systemowe → Ikony." "Nie udało się zainstalować ikon:" "ruch" "wybierz" "wyjdź" "Dodać typy plików, których system może nie znać?" "Nie") ;;
-        7) text=("Hangi sürümü istiyorsunuz?" "koyu renk şemaları için" "açık renk şemaları için" "İkisi de" "Dili değiştir" "Simgeler şimdi kullanılsın mı?" "Evet" "Hayır, yalnızca kur" "Kuruldu" "Simgeler uygulandı. Bir uygulama eskileri gösteriyorsa yeniden açın." "Sistem Ayarları → Simgeler bölümünden seçin." "Simgeler kurulamadı:" "gezin" "seç" "çık" "Sisteminizin tanımayabileceği dosya türleri eklensin mi?" "Hayır") ;;
-        8) text=("Какую версию установить?" "для тёмных цветовых схем" "для светлых цветовых схем" "Обе" "Сменить язык" "Использовать значки сейчас?" "Да" "Нет, только установить" "Установлено" "Значки применены. Если приложение показывает старые, откройте его заново." "Выберите их в Параметры системы → Значки." "Не удалось установить значки:" "перемещение" "выбор" "выход" "Добавить типы файлов, которых система может не знать?" "Нет") ;;
-        9) text=("您想要哪个版本？" "适合深色配色方案" "适合浅色配色方案" "两个都要" "更改语言" "现在使用这些图标吗？" "是" "否，仅安装" "已安装" "图标已应用。如果某个应用仍显示旧图标，请重新打开它。" "请在 系统设置 → 图标 中选择。" "无法安装图标：" "移动" "选择" "退出" "添加系统可能还不认识的文件类型吗？" "否") ;;
-        10) text=("どのバージョンにしますか？" "暗い配色向け" "明るい配色向け" "両方" "言語を変更" "今すぐアイコンを使いますか？" "はい" "いいえ、インストールのみ" "インストール済み" "アイコンを適用しました。古いアイコンが残るアプリは開き直してください。" "システム設定 → アイコン で選択してください。" "アイコンをインストールできませんでした：" "移動" "選択" "終了" "システムが未対応かもしれないファイル形式を追加しますか？" "いいえ") ;;
+        0) text=("Install" "Update" "Uninstall" "Change language" "Quit" "Dark color scheme" "Light color scheme" "Installed" "Icons applied. If an app still shows the old ones, open it again." "Choose Breezier in your icon settings." "Could not install the icons:" "move" "choose" "quit" "Could not download the update. Installing the version in this folder." "Uninstall Breezier?" "Yes" "No" "Uninstalled" "File types") ;;
+        1) text=("Instalar" "Actualizar" "Desinstalar" "Cambiar idioma" "Salir" "Esquema de color oscuro" "Esquema de color claro" "Instalado" "Íconos aplicados. Si alguna app muestra los anteriores, vuelve a abrirla." "Elige Breezier en la configuración de íconos." "No se pudieron instalar los íconos:" "mover" "elegir" "salir" "No se pudo descargar la actualización. Se instala la versión de esta carpeta." "¿Desinstalar Breezier?" "Sí" "No" "Desinstalado" "Tipos de archivo") ;;
+        2) text=("Instalar" "Atualizar" "Desinstalar" "Mudar idioma" "Sair" "Esquema de cores escuro" "Esquema de cores claro" "Instalado" "Ícones aplicados. Se algum app ainda mostrar os antigos, abra-o de novo." "Escolha Breezier nas configurações de ícones." "Não foi possível instalar os ícones:" "mover" "escolher" "sair" "Não foi possível baixar a atualização. Instalando a versão desta pasta." "Desinstalar o Breezier?" "Sim" "Não" "Desinstalado" "Tipos de arquivo") ;;
+        3) text=("Installer" "Mettre à jour" "Désinstaller" "Changer de langue" "Quitter" "Couleurs sombres" "Couleurs claires" "Installé" "Icônes appliquées. Si une application affiche encore les anciennes, rouvrez-la." "Choisissez Breezier dans les réglages des icônes." "Impossible d'installer les icônes :" "déplacer" "choisir" "quitter" "Impossible de télécharger la mise à jour. Installation de la version de ce dossier." "Désinstaller Breezier ?" "Oui" "Non" "Désinstallé" "Types de fichiers") ;;
+        4) text=("Installieren" "Aktualisieren" "Deinstallieren" "Sprache ändern" "Beenden" "Dunkles Farbschema" "Helles Farbschema" "Installiert" "Symbole angewendet. Zeigt eine App noch die alten, öffne sie neu." "Wähle Breezier in den Symbol-Einstellungen." "Die Symbole konnten nicht installiert werden:" "bewegen" "wählen" "beenden" "Die Aktualisierung konnte nicht geladen werden. Die Version aus diesem Ordner wird installiert." "Breezier deinstallieren?" "Ja" "Nein" "Deinstalliert" "Dateitypen") ;;
+        5) text=("Installa" "Aggiorna" "Disinstalla" "Cambia lingua" "Esci" "Schema di colori scuro" "Schema di colori chiaro" "Installato" "Icone applicate. Se un'app mostra ancora quelle vecchie, riaprila." "Scegli Breezier nelle impostazioni delle icone." "Impossibile installare le icone:" "sposta" "scegli" "esci" "Impossibile scaricare l'aggiornamento. Installo la versione di questa cartella." "Disinstallare Breezier?" "Sì" "No" "Disinstallato" "Tipi di file") ;;
+        6) text=("Zainstaluj" "Zaktualizuj" "Odinstaluj" "Zmień język" "Wyjdź" "Ciemny schemat kolorów" "Jasny schemat kolorów" "Zainstalowano" "Ikony zastosowane. Jeśli aplikacja pokazuje stare, otwórz ją ponownie." "Wybierz Breezier w ustawieniach ikon." "Nie udało się zainstalować ikon:" "ruch" "wybierz" "wyjdź" "Nie udało się pobrać aktualizacji. Instaluję wersję z tego folderu." "Odinstalować Breezier?" "Tak" "Nie" "Odinstalowano" "Typy plików") ;;
+        7) text=("Kur" "Güncelle" "Kaldır" "Dili değiştir" "Çık" "Koyu renk şeması" "Açık renk şeması" "Kuruldu" "Simgeler uygulandı. Bir uygulama eskileri gösteriyorsa yeniden açın." "Simge ayarlarından Breezier'i seçin." "Simgeler kurulamadı:" "gezin" "seç" "çık" "Güncelleme indirilemedi. Bu klasördeki sürüm kuruluyor." "Breezier kaldırılsın mı?" "Evet" "Hayır" "Kaldırıldı" "Dosya türleri") ;;
+        8) text=("Установить" "Обновить" "Удалить" "Сменить язык" "Выход" "Тёмная цветовая схема" "Светлая цветовая схема" "Установлено" "Значки применены. Если приложение показывает старые, откройте его заново." "Выберите Breezier в настройках значков." "Не удалось установить значки:" "перемещение" "выбор" "выход" "Не удалось загрузить обновление. Устанавливается версия из этой папки." "Удалить Breezier?" "Да" "Нет" "Удалено" "Типы файлов") ;;
+        9) text=("安装" "更新" "卸载" "更改语言" "退出" "深色配色方案" "浅色配色方案" "已安装" "图标已应用。如果某个应用仍显示旧图标，请重新打开它。" "请在图标设置中选择 Breezier。" "无法安装图标：" "移动" "选择" "退出" "无法下载更新。将安装此文件夹中的版本。" "要卸载 Breezier 吗？" "是" "否" "已卸载" "文件类型") ;;
+        10) text=("インストール" "更新" "アンインストール" "言語を変更" "終了" "暗い配色" "明るい配色" "インストール済み" "アイコンを適用しました。古いアイコンが残るアプリは開き直してください。" "アイコン設定で Breezier を選択してください。" "アイコンをインストールできませんでした：" "移動" "選択" "終了" "更新をダウンロードできませんでした。このフォルダーの版をインストールします。" "Breezier をアンインストールしますか？" "はい" "いいえ" "アンインストールしました" "ファイル形式") ;;
     esac
 }
+
+prefixes=(en es pt fr de it pl tr ru zh ja)
+lang=0
+for i in "${!prefixes[@]}"; do
+    if [[ $locale == "${prefixes[i]}"* ]]; then lang=$i; fi
+done
+lang=${BREEZIER_LANG:-$lang}
 
 bold=$'\e[1m' dim=$'\e[38;2;127;140;141m' white=$'\e[38;2;252;252;252m'
 green=$'\e[38;2;46;204;113m' red=$'\e[38;2;237;21;21m' blue=$'\e[38;2;61;174;233m' off=$'\e[0m'
@@ -139,7 +149,7 @@ menu() {
                 screen+="  $color▌$off   ${*:i+1:1}"$'\e[K\n'
             fi
         done
-        printf '%s\e[K\n  %s\e[K\e[J' "$screen" "$dim↑ ↓ ${text[12]}   Enter ${text[13]}   q ${text[14]}$off"
+        printf '%s\e[K\n  %s\e[K\e[J' "$screen" "$dim↑ ↓ ${text[11]}   Enter ${text[12]}   q ${text[13]}$off"
 
         read_key || continue
         case $key in
@@ -154,8 +164,7 @@ menu() {
 
 choose_language() {
     local i color
-    translate 0
-    choice=0
+    choice=$lang
     while true; do
         header
         screen+="  $bold${white}Choose your language$off"$'\e[K\n\e[K\n '
@@ -168,7 +177,7 @@ choose_language() {
             fi
         done
         screen+=$'\e[K\n\e[K\n'"  ${hue[(choice * 6 + phase) % 72]}$bold❯ ${languages[choice]}$off"$'\e[K\n'
-        printf '%s\e[K\n  %s\e[K\e[J' "$screen" "$dim← → ${text[12]}   Enter ${text[13]}   q ${text[14]}$off"
+        printf '%s\e[K\n  %s\e[K\e[J' "$screen" "$dim← → ${text[11]}   Enter ${text[12]}   q ${text[13]}$off"
 
         read_key || continue
         case $key in
@@ -178,7 +187,8 @@ choose_language() {
             q | $'\e') exit 0 ;;
         esac
     done
-    translate "$choice"
+    lang=$choice
+    translate "$lang"
 }
 
 bar() {
@@ -202,74 +212,154 @@ copy() {
     error=$(mktemp)
     bar "$label" 0 "$total"
     if ! build "$1" "$icons" 2> "$error" | progress "$label" "$total"; then
-        printf '\r\e[K  %s\n\n%s\n' "$red✗ ${text[11]}$off" "$(< "$error")"
+        printf '\r\e[K  %s\n\n%s\n' "$red✗ ${text[10]}$off" "$(< "$error")"
         exit 1
     fi
     bar "$label" "$total" "$total"
-    printf '  %s\n' "$green✓ ${text[8]}$off"
+    printf '  %s\n' "$green✓ ${text[7]}$off"
 }
 
 add_types() {
-    local mime=${icons%/icons}/mime
+    local mime=$data/mime
+    command -v update-mime-database > /dev/null || return 0
     if mkdir -p "$mime/packages" && cp mime/breezier.xml "$mime/packages/" && update-mime-database "$mime"; then
-        printf '  %s\n' "$types  $green✓ ${text[8]}$off"
+        printf '  %s\n' "${text[19]}  $green✓ ${text[7]}$off"
     else
-        printf '  %s\n' "$red✗$off $types"
+        printf '  %s\n' "$red✗$off ${text[19]}"
     fi
 }
 
-apply() {
+# The portal answers on every desktop. Without a preference, Plasma's window color decides
+scheme() {
+    local reply rgb r g b
+    reply=$(gdbus call --session --timeout 2 --dest org.freedesktop.portal.Desktop --object-path /org/freedesktop/portal/desktop \
+        --method org.freedesktop.portal.Settings.Read org.freedesktop.appearance color-scheme 2> /dev/null) || reply=
+    case $reply in
+        *'uint32 1'*) echo dark && return ;;
+        *'uint32 2'*) echo light && return ;;
+    esac
+    rgb=$(kreadconfig6 --file kdeglobals --group Colors:Window --key BackgroundNormal 2> /dev/null) || rgb=
+    if [[ $rgb == *,*,* ]]; then
+        IFS=, read -r r g b _ <<< "$rgb"
+        if ((r * 3 + g * 6 + b < 1280)); then echo dark; else echo light; fi
+    elif [[ $reply ]]; then
+        echo light
+    else
+        echo dark
+    fi
+}
+
+current_theme() {
+    case $desktop in
+        *KDE*) kreadconfig6 --file kdeglobals --group Icons --key Theme ;;
+        *XFCE*) xfconf-query -c xsettings -p /Net/IconThemeName ;;
+        *Cinnamon* | *MATE* | *GNOME* | *Budgie* | *Unity* | *Pantheon*) gsettings get "$(settings_schema)" icon-theme | tr -d "'" ;;
+    esac 2> /dev/null || true
+}
+
+settings_schema() {
+    case $desktop in
+        *Cinnamon*) echo org.cinnamon.desktop.interface ;;
+        *MATE*) echo org.mate.interface ;;
+        *) echo org.gnome.desktop.interface ;;
+    esac
+}
+
+set_theme() {
     local tool
-    for tool in /usr/libexec/plasma-changeicons /usr/lib/plasma-changeicons /usr/lib/*/libexec/plasma-changeicons; do
-        if [[ -x $tool ]] && "$tool" "$name-$1" &> /dev/null; then
-            dbus-send --session --type=signal /KIconLoader org.kde.KIconLoader.iconChanged int32:0 2> /dev/null || true
-            return 0
-        fi
-    done
-    return 1
+    case $desktop in
+        *KDE*)
+            for tool in /usr/libexec/plasma-changeicons /usr/lib/plasma-changeicons /usr/lib/*/libexec/plasma-changeicons; do
+                if [[ -x $tool ]] && { [[ $(current_theme) == "$1" ]] || "$tool" "$1" &> /dev/null; }; then
+                    dbus-send --session --type=signal /KIconLoader org.kde.KIconLoader.iconChanged int32:0 2> /dev/null || true
+                    return 0
+                fi
+            done
+            return 1
+            ;;
+        *XFCE*) xfconf-query -c xsettings -p /Net/IconThemeName -s "$1" ;;
+        *Cinnamon* | *MATE* | *GNOME* | *Budgie* | *Unity* | *Pantheon*) gsettings set "$(settings_schema)" icon-theme "$1" ;;
+        *) return 1 ;;
+    esac 2> /dev/null
+}
+
+start_screen() {
+    header
+    printf '%s\e[J' "$screen"
+}
+
+install_theme() {
+    local variant look
+    look=$(scheme)
+    start_screen
+    if [[ ${BREEZIER_OFFLINE:-} ]]; then printf '  %s\n\n' "$red✗$off ${text[14]}"; fi
+    mkdir -p "$icons"
+    for variant in dark light; do copy "$variant"; done
+    add_types
+    if set_theme "$name-$look"; then
+        printf '\n  %s\n' "$green✓$off ${text[8]}"
+    else
+        printf '\n  %s\n' "$blue→$off ${text[9]}"
+    fi
+}
+
+# The installer that git brings does the rest
+update() {
+    local offline=
+    start_screen
+    git pull --ff-only --quiet &> /dev/null || offline=1
+    BREEZIER_LANG=$lang BREEZIER_OFFLINE=$offline exec ./install.sh --install
+}
+
+uninstall() {
+    local fallback=Adwaita mime=$data/mime
+    if [[ $desktop == *KDE* ]]; then
+        fallback=breeze
+        if [[ $(scheme) == dark ]]; then fallback=breeze-dark; fi
+    fi
+    if [[ $(current_theme) == "$name"-* ]]; then set_theme "$fallback" || true; fi
+    rm -rf "$icons/$name-dark" "$icons/$name-light"
+    if [[ -e $mime/packages/breezier.xml ]]; then
+        rm "$mime/packages/breezier.xml"
+        update-mime-database "$mime" || true
+    fi
+    start_screen
+    printf '  %s\n' "$green✓$off ${text[18]}"
 }
 
 trap 'printf "%s\e[?25h\n" "$off"' EXIT
 trap 'exit 130' INT
 printf '\e[?25l\e[2J'
 
-choose_language
+translate "$lang"
+if [[ ${1:-} == --install ]]; then
+    install_theme
+    exit
+fi
+
 while true; do
-    menu "${text[0]}" "Dark    $dim${text[1]}$off" "Light   $dim${text[2]}$off" "${text[3]}" "${text[4]}"
-    case $choice in
-        0) variants=(dark) ;;
-        1) variants=(light) ;;
-        2) variants=(dark light) ;;
-        3) choose_language; continue ;;
+    actions=(install) labels=("${text[0]}")
+    if [[ -d $icons/$name-dark || -d $icons/$name-light ]]; then
+        if [[ -d .git ]] && command -v git > /dev/null; then actions=(update) labels=("${text[1]}"); fi
+        actions+=(uninstall) labels+=("${text[2]}")
+    fi
+    actions+=(choose_language quit) labels+=("${text[3]}" "${text[4]}")
+    title=${text[5]}
+    if [[ $(scheme) == light ]]; then title=${text[6]}; fi
+
+    menu "$title" "${labels[@]}"
+    case ${actions[choice]} in
+        install) install_theme ;;
+        update) update ;;
+        uninstall)
+            menu "${text[15]}" "${text[17]}" "${text[16]}"
+            if ((!choice)); then continue; fi
+            uninstall
+            ;;
+        choose_language)
+            choose_language
+            continue
+            ;;
     esac
     break
 done
-
-if ((${#variants[@]} == 2)); then
-    menu "${text[5]}" "Dark" "Light" "${text[7]}"
-    answers=(dark light "")
-else
-    menu "${text[5]}" "${text[6]}" "${text[7]}"
-    answers=("${variants[0]}" "")
-fi
-use=${answers[choice]}
-
-# Without the type, the icon of these files is never asked for
-types=
-if command -v update-mime-database > /dev/null; then
-    mapfile -t globs < <(grep -oP 'pattern="\*\K[^"]+' mime/breezier.xml)
-    types="${globs[*]:0:6} … +$((${#globs[@]} - 6))"
-    menu "${text[15]}" "${text[6]}   $dim$types → ${icons%/icons}/mime$off" "${text[16]}"
-    if ((choice)); then types=; fi
-fi
-
-header
-printf '%s\e[J' "$screen"
-mkdir -p "$icons"
-for variant in "${variants[@]}"; do copy "$variant"; done
-if [[ $types ]]; then add_types; fi
-if [[ $use ]] && apply "$use"; then
-    printf '\n  %s\n' "$green✓$off ${text[9]}"
-else
-    printf '\n  %s\n' "$blue→$off ${text[10]}"
-fi

@@ -26,17 +26,17 @@ cd breezier
 ```
 
 <div align="center">
-<img src="docs/install.gif" width="680" alt="The installer in Konsole: choose a language, choose Dark, Light or both, and watch the icons install">
+<img src="docs/install.gif" width="680" alt="The installer in Konsole: press Enter and watch the icons install">
 </div>
 
-The installer speaks 11 languages and never asks for root. It copies the icons to `~/.local/share/icons` and, if you want, applies them. As an optional step, it adds file types that your system may not know yet, such as `.swift`, `.vue` or `.blood`, to `~/.local/share/mime`, so that they get their icon.
+The installer speaks 11 languages, takes yours from the system and never asks for root. It copies Dark and Light to `~/.local/share/icons` and applies the one that matches your color scheme. It also adds file types that your system may not know yet, such as `.swift`, `.vue` or `.blood`, to `~/.local/share/mime`, so that they get their icon. If you switch between light and dark later, run it again or choose the other Breezier in your icon settings.
 
 > [!NOTE]
-> Tested on Plasma 6.8 (Fedora 45). Other 6.x versions should work, but are untested.
+> Tested on Plasma 6.8 (Fedora 45). Other 6.x versions should work, but are untested. The installer also applies the theme on GNOME, Cinnamon, XFCE and MATE, which is untested too.
 
-**Update:** run `git pull && ./install.sh` in the same folder.
+**Update:** run `./install.sh` in the same folder and choose Update. It runs `git pull` and installs again.
 
-**Uninstall:** open System Settings → Icons, choose another theme and delete this one there. If you added the file types, remove them too: delete `~/.local/share/mime/packages/breezier.xml` and run `update-mime-database ~/.local/share/mime`.
+**Uninstall:** run `./install.sh` and choose Uninstall. It removes both themes and the file types.
 
 ## Request an icon
 

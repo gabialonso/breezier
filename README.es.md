@@ -26,17 +26,17 @@ cd breezier
 ```
 
 <div align="center">
-<img src="docs/install.gif" width="680" alt="El instalador en Konsole: eliges el idioma, eliges Dark, Light o las dos, y ves cómo se instalan los íconos">
+<img src="docs/install.gif" width="680" alt="El instalador en Konsole: pulsas Enter y ves cómo se instalan los íconos">
 </div>
 
-El instalador está en 11 idiomas y nunca pide permisos de administrador. Copia los íconos a `~/.local/share/icons` y, si quieres, los aplica. Como paso opcional, agrega a `~/.local/share/mime` tipos de archivo que tu sistema quizás no conoce todavía, como `.swift`, `.vue` o `.blood`, para que tengan su ícono.
+El instalador está en 11 idiomas, toma el tuyo del sistema y nunca pide permisos de administrador. Copia Dark y Light a `~/.local/share/icons` y aplica la que coincide con tu esquema de colores. También agrega a `~/.local/share/mime` tipos de archivo que tu sistema quizás no conoce todavía, como `.swift`, `.vue` o `.blood`, para que tengan su ícono. Si después cambias entre claro y oscuro, vuelve a correrlo o elige el otro Breezier en la configuración de íconos.
 
 > [!NOTE]
-> Probado en Plasma 6.8 (Fedora 45). Otras versiones 6.x deberían funcionar, pero no están probadas.
+> Probado en Plasma 6.8 (Fedora 45). Otras versiones 6.x deberían funcionar, pero no están probadas. El instalador también aplica el tema en GNOME, Cinnamon, XFCE y MATE, que tampoco está probado.
 
-**Actualizar:** ejecuta `git pull && ./install.sh` en la misma carpeta.
+**Actualizar:** ejecuta `./install.sh` en la misma carpeta y elige Actualizar. Corre `git pull` y vuelve a instalar.
 
-**Desinstalar:** abre Preferencias del sistema → Iconos, elige otro tema y borra este desde ahí. Si agregaste los tipos de archivo, quítalos también: borra `~/.local/share/mime/packages/breezier.xml` y ejecuta `update-mime-database ~/.local/share/mime`.
+**Desinstalar:** ejecuta `./install.sh` y elige Desinstalar. Quita los dos temas y los tipos de archivo.
 
 ## Pedir un ícono
 

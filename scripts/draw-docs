@@ -233,13 +233,13 @@ def installer():
     def array(pattern):
         return shlex.split(re.search(pattern + r"=?\(([^\n]*?|\n.*?\n)\)( ;;)?\n", source, re.S)[1])
 
-    codes, languages, art = array("codes"), array("languages"), array("art")
+    art = array("art")
     label = array(r" 0\) text")
     stops = array("stops")
     colors = [f'rgb({",".join(stops[i:i + 3])})' for i in range(0, len(stops), 3)]
     white, dim, green = "#fcfcfc", "#7f8c8d", "#2ecc71"
     cell, line, left, top = 8.4, 19, 32, 58
-    pace, frames = .12, 144  # The pace of install.sh, two turns of the colors
+    pace, frames = .12, 72  # The pace of install.sh, one turn of the colors
     seconds = pace * frames
     body, scenes = "", []
 
@@ -255,7 +255,7 @@ def installer():
         scenes.append((start, end, content))
 
     gradients = ""
-    for name, column, row, across, down in ("art", 2, 1, 1, 2), ("codes", 2, 11, 1.5, 0), ("items", 2, 11, 0, 6), ("bar", 9, 9, 2, 0):
+    for name, column, row, across, down in ("art", 2, 1, 1, 2), ("items", 2, 11, 0, 6), ("bar", 9, 9, 2, 0):
         dx, dy = across / cell / 72, down / line / 72
         dx, dy = dx / (dx * dx + dy * dy), dy / (dx * dx + dy * dy)
         x, y = left + column * cell, top + row * line
@@ -271,7 +271,7 @@ def installer():
         for i, (item, note) in enumerate(items):
             content += put(6, 11 + i, item, white) + put(6 + len(item), 11 + i, note, dim)
             content += blocks(2, 11 + i, .5, "url(#items)")
-        content += put(2, 12 + len(items), f"↑ ↓ {label[12]}   Enter {label[13]}   q {label[14]}", dim)
+        content += put(2, 12 + len(items), f"↑ ↓ {label[11]}   Enter {label[12]}   q {label[13]}", dim)
         show(start, end, content)
         for i, duration in states:
             show(start, start + duration, blocks(2, 11 + i, 60, "#232629", 1) + blocks(2, 11 + i, .5, "url(#items)")
@@ -289,19 +289,7 @@ def installer():
     body += f'<path fill="url(#art)" transform="translate(0 {first - first * stretch:.3f}) scale(1 {stretch:.4f})" d="{glyphs}"/>'
     body += put(2, 7, "Breeze icons for KDE Plasma, expanded for 3rd-party apps", dim)
 
-    content = put(2, 9, "Choose your language", white, 700)
-    content += "".join(put(2 + i * 4, 11, code, "url(#codes)") for i, code in enumerate(codes))
-    content += put(2, 15, f"← → {label[12]}   Enter {label[13]}   q {label[14]}", dim)
-    now = 0
-    states = (0, 1.1), (1, .5), (2, .5), (3, .5), (2, .3), (1, .3), (0, .7)
-    show(0, sum(duration for _, duration in states), content)
-    for i, duration in states:
-        show(now, now + duration, blocks(1 + i * 4, 11, 4, "url(#codes)") + put(2 + i * 4, 11, codes[i], "#232629", 700)
-             + put(2, 13, f"❯ {languages[i]}", "url(#codes)", 700))
-        now += duration
-    now = menu(now, label[0], [("Dark    ", label[1]), ("Light   ", label[2]), (label[3], ""), (label[4], "")],
-               [(0, .9), (1, .5), (2, .9)])
-    now = menu(now, label[5], [("Dark", ""), ("Light", ""), (label[7], "")], [(0, 1.2)])
+    now = menu(0, label[5], [(label[0], ""), (label[3], ""), (label[4], "")], [(0, 2.0)])
     for row, variant in enumerate(("Dark", "Light"), 9):
         show(now, seconds, put(2, row, variant, white))
         for step in range(13):
@@ -310,9 +298,10 @@ def installer():
             show(now, end, (blocks(9, row, filled, "url(#bar)") if filled else "")
                  + (blocks(9 + filled, row, 32 - filled, dim, .3) if filled < 32 else "")
                  + put(42, row, f"{100 * step // 12:3}%", white)
-                 + (put(48, row, f"✓ {label[8]}", green) if step == 12 else ""))
+                 + (put(48, row, f"✓ {label[7]}", green) if step == 12 else ""))
             now += .14
-    show(now + .3, seconds, put(2, 12, "✓", green) + put(4, 12, label[9], white))
+    show(now + .1, seconds, put(2, 11, label[19], white) + put(4 + len(label[19]), 11, f"✓ {label[7]}", green))
+    show(now + .3, seconds, put(2, 13, "✓", green) + put(4, 13, "Icons applied.", white))
 
     chrome = window(20, 14, 640, 388, "breezier : install.sh — Konsole", "utilities-terminal", DARK)
     chrome += '<path fill="#232629" d="M20 45h640v352a5 5 0 0 1-5 5h-630a5 5 0 0 1-5-5z"/>'
