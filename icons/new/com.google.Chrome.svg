@@ -1,16 +1,16 @@
 <svg width="48" xmlns="http://www.w3.org/2000/svg" height="48" xmlns:xlink="http://www.w3.org/1999/xlink">
  <defs>
   <linearGradient id="a" y1="44" x1="44" y2="24" x2="24" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#caa435"/>
-   <stop offset="1" stop-color="#d4b55c"/>
+   <stop stop-color="#cba63b"/>
+   <stop offset="1" stop-color="#d3b256"/>
   </linearGradient>
   <linearGradient id="b" y1="44" x1="4" y2="24" x2="24" gradientUnits="userSpaceOnUse" gradientTransform="translate(384.57 499.86)">
-   <stop stop-color="#248840"/>
-   <stop offset="1" stop-color="#2eae51"/>
+   <stop stop-color="#23863f"/>
+   <stop offset="1" stop-color="#2fb052"/>
   </linearGradient>
   <linearGradient id="c" y1="4" x1="44" y2="24" x2="24" gradientUnits="userSpaceOnUse" gradientTransform="translate(384.57 499.8)">
-   <stop stop-color="#c93e35"/>
-   <stop offset="1" stop-color="#d1594e"/>
+   <stop stop-color="#ac352d"/>
+   <stop offset="1" stop-color="#d9746b"/>
   </linearGradient>
   <linearGradient id="d" y1="520.8" x1="403.57" y2="537.8" x2="420.57" gradientUnits="userSpaceOnUse" gradientTransform="translate(-384.57-499.8)">
    <stop stop-color="#292c2f"/>
@@ -18,8 +18,8 @@
   </linearGradient>
   <linearGradient xlink:href="#d" id="e" y1="517.8" x1="402.57" y2="538.8" x2="423.57" gradientUnits="userSpaceOnUse" gradientTransform="translate(-384.57-499.8)"/>
   <linearGradient id="f" y1="530.8" y2="516.8" x2="0" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#3776cb"/>
-   <stop offset="1" stop-color="#618dd5"/>
+   <stop stop-color="#3877cb"/>
+   <stop offset="1" stop-color="#608cd5"/>
   </linearGradient>
   <linearGradient xlink:href="#b" id="g" y1="542.8" y2="503.85" x2="0" gradientUnits="userSpaceOnUse"/>
  </defs>
