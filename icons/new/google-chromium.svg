@@ -1,16 +1,16 @@
 <svg width="48" xmlns="http://www.w3.org/2000/svg" height="48" xmlns:xlink="http://www.w3.org/1999/xlink">
  <defs>
   <linearGradient id="a" y1="44" x1="44" y2="24" x2="24" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#548eb5"/>
-   <stop offset="1" stop-color="#68a0c4"/>
+   <stop stop-color="#3d92cc"/>
+   <stop offset="1" stop-color="#59a3d3"/>
   </linearGradient>
   <linearGradient id="b" y1="44" x1="4" y2="24" x2="24" gradientUnits="userSpaceOnUse" gradientTransform="translate(384.57 499.86)">
-   <stop stop-color="#79a8ca"/>
-   <stop offset="1" stop-color="#9ecbda"/>
+   <stop stop-color="#6baad8"/>
+   <stop offset="1" stop-color="#95d0e3"/>
   </linearGradient>
   <linearGradient id="c" y1="4" x1="44" y2="24" x2="24" gradientUnits="userSpaceOnUse" gradientTransform="translate(384.57 499.8)">
-   <stop stop-color="#41759c"/>
-   <stop offset="1" stop-color="#7faac8"/>
+   <stop stop-color="#2e77af"/>
+   <stop offset="1" stop-color="#6eadd9"/>
   </linearGradient>
   <linearGradient id="d" y1="520.8" x1="403.57" y2="537.8" x2="420.57" gradientUnits="userSpaceOnUse" gradientTransform="translate(-384.57-499.8)">
    <stop stop-color="#292c2f"/>
@@ -18,14 +18,14 @@
   </linearGradient>
   <linearGradient xlink:href="#d" id="e" y1="517.8" x1="402.57" y2="538.8" x2="423.57" gradientUnits="userSpaceOnUse" gradientTransform="translate(-384.57-499.8)"/>
   <linearGradient id="f" y1="530.8" y2="516.8" x2="0" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#8bb3d0"/>
-   <stop offset="1" stop-color="#a9cfe4"/>
+   <stop stop-color="#7eb5dd"/>
+   <stop offset="1" stop-color="#a6d0e7"/>
   </linearGradient>
   <linearGradient xlink:href="#b" id="g" y1="542.8" y2="503.85" x2="0" gradientUnits="userSpaceOnUse"/>
  </defs>
  <g transform="translate(-384.57-499.8)">
   <rect width="38" x="389.57" y="504.8" fill="url(#g)" rx="19" height="38"/>
-  <path opacity=".8" fill="#649cc1" d="m24.473 14.699c-.262 0-.473.211-.473.473 0 .262.211.473.473.473h17.05c.034 0 .065-.013.098-.02l.232-.625-.857-.301z" transform="translate(384.57 499.8)"/>
+  <path opacity=".8" fill="#53a0d2" d="m24.473 14.699c-.262 0-.473.211-.473.473 0 .262.211.473.473.473h17.05c.034 0 .065-.013.098-.02l.232-.625-.857-.301z" transform="translate(384.57 499.8)"/>
   <g fill-rule="evenodd">
    <path fill="url(#b)" d="m392.58 511.8c-2.504 3.34-4 7.548-4 12.06 0 11.08 8.92 19.938 20 19.938l7-14.337-13-2.663z"/>
    <path fill="url(#a)" d="m25 15l6 14.6-7 14.4c11.08 0 20-8.92 20-20 0-3.245-.782-6.295-2.143-9z" transform="translate(384.57 499.8)"/>

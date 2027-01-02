@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
  <defs>
-  <linearGradient id="a" x1="17" y1="43" x2="36" y2="8" gradientUnits="userSpaceOnUse"><stop stop-color="#db3636"/><stop offset="1" stop-color="#e98080"/></linearGradient>
-  <linearGradient id="b" x1="10" y1="36" x2="26" y2="5" gradientUnits="userSpaceOnUse"><stop stop-color="#2b0808"/><stop offset="1" stop-color="#6a1313"/></linearGradient>
-  <linearGradient id="c" x1="22" y1="27" x2="30" y2="19" gradientUnits="userSpaceOnUse"><stop stop-color="#a11c1c"/><stop offset="1" stop-color="#c52323"/></linearGradient>
+  <linearGradient id="a" x1="17" y1="43" x2="36" y2="8" gradientUnits="userSpaceOnUse"><stop stop-color="#ce4343"/><stop offset="1" stop-color="#e08989"/></linearGradient>
+  <linearGradient id="b" x1="10" y1="36" x2="26" y2="5" gradientUnits="userSpaceOnUse"><stop stop-color="#280b0b"/><stop offset="1" stop-color="#631a1a"/></linearGradient>
+  <linearGradient id="c" x1="22" y1="27" x2="30" y2="19" gradientUnits="userSpaceOnUse"><stop stop-color="#962727"/><stop offset="1" stop-color="#b83030"/></linearGradient>
   <linearGradient id="d" x1="21" y1="21" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-opacity="0"/></linearGradient>
  </defs>
  <path d="M33.489 7.564A19 19 0 0 1 14.511 40.436z" fill="url(#a)"/>
