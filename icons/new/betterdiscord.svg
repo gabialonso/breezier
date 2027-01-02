@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <linearGradient id="c" x1="0" y1="5" x2="0" y2="32" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a2c36"/><stop offset="1" stop-color="#0d0e12"/></linearGradient>
+  <linearGradient id="l" x1="0" y1="24" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4b4f60"/><stop offset="1" stop-color="#2f3240"/></linearGradient>
+  <linearGradient id="r" x1="0" y1="24" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#343746"/><stop offset="1" stop-color="#1f212b"/></linearGradient>
+  <linearGradient id="b" x1="0" y1="10" x2="0" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#69a6ff"/><stop offset="1" stop-color="#2a66cf"/></linearGradient>
+  <linearGradient id="c" x1="19" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#292c2f"/><stop offset="1" stop-color="#292c2f" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path transform="translate(0 1)" d="M7 25L24 30.5L41 25V37L24 44L7 37Z" fill="#292c2f" opacity="0.35"/>
+ <path d="M7 25L24 19.5L41 25L24 30.5Z" fill="#14151b"/>
+ <path transform="translate(0 1)" d="M12 5H36V32H12Z" fill="#292c2f" opacity="0.3"/>
+ <path d="M12 5H36V32H12Z" fill="url(#c)"/>
+ <path d="M12 5H36V6H12Z" fill="#fff" opacity=".25"/>
+ <path d="M16.5 8.54L16.5 14.29L21.82 19.61L16.5 19.61L16.5 22.46L26.04 32L36 32L36 15.74L30.22 9.96L29.86 9.66L29.47 9.39L29.05 9.16L28.6 8.97L28.13 8.81L27.65 8.69L27.14 8.61L26.63 8.56L26.11 8.54L25.5 8.54L27.5 10.54L27.54 10.62L27.59 10.74L27.64 10.87L27.68 10.99L27.76 11.25L27.79 11.38L27.83 11.52L26.03 9.73L25.7 9.47L25.34 9.25L24.94 9.06L24.52 8.9L24.07 8.77L23.6 8.67L23.11 8.6L22.6 8.56L22.06 8.54L16.5 8.54z" fill="url(#c)" opacity="0.5"/>
+ <path transform="matrix(0.625 0 0 0.625 16.5 8.000)" d="M0.0000 0.8670L0.0000 10.0640L5.6930 15.1910L5.6930 5.4400L9.0030 5.4400C12.5400 5.4400 12.5400 9.8840 9.0030 9.8840L6.8170 9.8840L6.8170 14.1280L9.0050 14.1280C12.5410 14.1280 12.5410 18.5690 9.0050 18.5690L0.0000 18.5690L0.0000 23.1390L8.9040 23.1390C13.4940 23.1390 17.0550 21.3030 17.1820 16.7510C17.1820 14.6570 16.6080 13.0910 15.5980 12.0030C16.6080 10.9160 17.1820 9.3510 17.1820 7.2570C17.0570 2.7040 13.4950 0.8670 8.9040 0.8670Z" fill="url(#b)"/>
+ <path transform="matrix(0.625 0 0 0.625 16.5 8.000)" d="M14.3930 0.8610Q14.9070 1.1190 15.3570 1.4310A6.6 6.6 0 0 1 17.479 3.818C17.9920 4.8050 18.2710 5.9510 18.3070 7.2270L18.3070 16.7830C18.2720 18.0580 17.9940 19.2050 17.4790 20.1910A6.6 6.6 0 0 1 15.357 22.578A8 8 0 0 1 14.424 23.133L15.3570 23.1330C19.8170 23.1570 24.0000 20.9280 24.0000 15.8180L24.0000 8.3520C24.0240 3.1420 19.8400 0.8620 15.3800 0.8620Z" fill="#fcfcfc"/>
+ <path d="M7 25L24 30.5V44L7 37Z" fill="url(#l)"/>
+ <path d="M24 30.5L41 25V37L24 44Z" fill="url(#r)"/>
+ <path d="M7 25L24 30.5L19.5 35L3.5 29.5Z" fill="#555a6d"/>
+ <path d="M41 25L24 30.5L28.5 35L44.5 29.5Z" fill="#3f4354"/>
+ <path d="M3.5 29.5L19.5 35V36L3.5 30.5Z" fill="#1a1c24"/>
+ <path d="M44.5 29.5L28.5 35V36L44.5 30.5Z" fill="#14161d"/>
+</svg>
